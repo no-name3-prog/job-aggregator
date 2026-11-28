@@ -1,22 +1,76 @@
 [
   {
-    "id": "jobicy:164604",
-    "externalId": "164604",
+    "id": "arbeitnow:analytics-engineer-protect-support-amsterdam-430563",
+    "externalId": "analytics-engineer-protect-support-amsterdam-430563",
+    "source": "arbeitnow",
+    "title": "Analytics Engineer, Protect & Support",
+    "company": "Vinteden",
+    "location": "Amsterdam",
+    "remote": false,
+    "url": "https://www.arbeitnow.nl/jobs/companies/vinteden/analytics-engineer-protect-support-amsterdam-430563",
+    "description": "<div class=\"content-intro\"><h2><strong>Brief info about Vinted&nbsp;</strong></h2>\n<p data-renderer-start-pos=\"1\"><span data-sheets-root=\"1\">Our mission is to make second-hand the first choice, and we're looking for people who want to help us get there. Every day, we work together to help our members buy and sell pre-loved clothing and lifestyle items, giving each piece a second life – or even a third. <br>The Vinted Group is made up of three business units that support this mission:<br><br><strong><a href=\"https://careers.vinted.com/marketplace\" target=\"_blank\">Vinted Marketplace</a></strong> is Europe’s leading platform for second-hand fashion and a go-to destination for all kinds of pre-loved items, with a growing range of categories. Our platform connects millions of members across 20+ markets, helping great items find a new life.<br><br><a href=\"https://careers.vinted.com/vintedgo\" target=\"_blank\"><strong>Vinted Go</strong></a> enhances the shipping experience with a vast network of over 500,000 pick-up and drop-off points, partnering with more than 60 carriers across Europe, with added services like item verification for peace of mind on high-value pieces.<br><br><a href=\"https://careers.vinted.com/vintedpay\" target=\"_blank\"><strong>Vinted Pay</strong></a> is the newest part of the Vinted Group, dedicated to bringing secure, reliable payments to buyers and sellers across Europe. Seamlessly integrated into the Vinted app, it helps keep every transaction safe, efficient, and easy for our members.<br><br>Founded in 2008 in Lithuania, Vinted began as a way for friends to find new homes for clothes they no longer needed. In 2019, we became Lithuania's first unicorn! Today, our headquarters remain in Vilnius, and we've grown with offices across Europe, supported by a team of over 2,000 people.&nbsp;</span></p></div><h2><strong>Information about the position&nbsp;</strong></h2>\n<p>As an Analytics Engineer in the Protect &amp; Support area, you will be responsible fo…",
+    "tags": [
+      "Data Science & Analytics"
+    ],
+    "postedAt": "2026-11-28T15:55:18.000Z",
+    "scrapedAt": "2026-11-28T19:30:09.748Z"
+  },
+  {
+    "id": "jobicy:164686",
+    "externalId": "164686",
     "source": "jobicy",
-    "title": "Staff Data Engineer",
-    "company": "Twilio",
-    "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2020/10/WRILS-201023175858-722503.jpg",
-    "location": "Ireland",
+    "title": "Senior Data Engineer - Real Estate - Brazil",
+    "company": "Truelogic",
+    "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/e7ae6cb6-221-1.png",
+    "location": "Brazil",
     "remote": true,
-    "url": "https://jobicy.com/jobs/164604-staff-data-engineer-6",
-    "description": "Who we are\n At Twilio , we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences.\n Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.\n.\n Hiring and how we work\n We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!\n Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.\n.\n See yourself at Twilio\n Join the team as Twilio’s next Staff Data Engineer.\n About the job\n This position is needed to design, build, and optimize Twilio's next-generation unified data platforms and services to power strategic, data-driven business decisions.\n As a senior technical leader on our Enterprise Data Engineering team, you will drive a massive, highly visible transformation to unify disparate data lakes into a single, high-performance platform. By combining classic dimensional modeling with cutting-edge AI, you will accelerate data delivery at an immense scale. This is your chance to solve complex architectural challenges, mentor rising talent, and directly influence Twilio’s strategic direction.\n Responsibilities\n In this role, you’ll:\n Architect and scale high-performance data platforms to unify acquired data lakes, improving delivery speed by leveraging AI-driven workflows.\n Design robust ETL pipelines and data integration frameworks using Spark, dbt, and AWS to support rapidly grow…",
+    "url": "https://jobicy.com/jobs/164686-senior-data-engineer-real-estate-brazil",
+    "description": "About Truelogic\n At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we’ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals.\n Our team of 600+ highly skilled tech professionals, based in Latin America, drives digital disruption by partnering with U.S. companies on their most impactful projects. Whether collaborating with Fortune 500 giants or scaling startups, we deliver results that make a difference.\n By applying for this position, you’re taking the first step in joining a dynamic team that values your expertise and aspirations. We aim to align your skills with opportunities that foster exceptional career growth and success while contributing to transformative projects that shape the future.\n Our Client\n A tech-forward real estate brokerage headquartered in New York that grew from a top-ranked sales team into a full-service firm. The company combines traditional brokerage services with in-house media production, branding and a proprietary marketing technology platform, redefining how listings reach buyers in a fast-changing market.\n Job Summary\n We’re looking for a hands-on Senior Data Engineer to build the pipelines behind our client’s data advantage: listing data from dozens of MLS feeds, conversations from its AI assistant, and the deal outcomes that tie them together. Reporting to the Principal Data Engineer in a small, growing and AI-forward data team, you’ll own the ingestion of new data sources, make the listings pipeline failover-safe, and backfill years of listing history into the lakehouse. This is a hands-on individual contributor role for someone who enjoys building reliable systems from messy real-world data and uses AI tools to do it faster.\n Responsibilities\n Build and run ingestion for new data sources, including additional MLS feeds, listing data…",
     "tags": [
       "Data Science & Analytics",
       "Senior"
     ],
     "jobType": "Full-Time",
-    "postedAt": "2026-11-28T04:08:14.000Z",
-    "scrapedAt": "2026-11-28T11:18:34.811Z"
+    "postedAt": "2026-11-28T14:42:16.000Z",
+    "scrapedAt": "2026-11-28T19:30:10.004Z"
+  },
+  {
+    "id": "jobicy:164664",
+    "externalId": "164664",
+    "source": "jobicy",
+    "title": "Data Engineer, AI & Analytics (Remote - Contractor)",
+    "company": "Masabi",
+    "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/f2355465-221.png",
+    "location": "Poland",
+    "remote": true,
+    "url": "https://jobicy.com/jobs/164664-data-engineer-ai-analytics-remote-contractor",
+    "description": "About Us_\n// At Masabi , we’re driving the fare payment revolution, powering the journeys of millions all over the world. We build fare collection platforms that allow riders to seamlessly buy and present tickets for public transport either on their mobile phones, from a ticket machine, or even by tapping their bank card to travel.\n Our Justride platform is used in over 250 locations globally, including some of the largest cities in the world. With our industry-first mobile ticketing SDK, we’ve partnered with large players in the transport space, including Uber, Moovit and Transit.\n Your own journey is important to us too. Choosing a role here means joining a network of innovators from all walks of life; a group of passionate individuals who consistently deliver. Here, you’ll find the tools you need to build the career you want. Whether you’re taking the direct route or trying a new path, we’ll support you no matter what.\n The Role_\n // We're looking for a Data Engineer to shape the data and insights behind Masabi's AI and Data Analytic product suite. This is a 12-month fixed-term contract , with potential for extension.\n Every AI feature we build depends on good data: fares, journeys, accounts and transactions from transit agencies across several continents. You'll build the curated datasets and business metrics our analytics and AI products are built on, with definitions that hold across every agency, so agencies can get answers they trust and our products have what they need to work well.\n You'll help agencies get to insight faster. Our AI analytics assistant is the first example of this: it lets agency teams ask questions of their data in plain language, and it's where much of the early work will focus. It's one part of a wider, AI-driven analytics product suite, so we care as much about the strength of your data foundations as about any one tool. You'll make sure the assistant has well-modelled data, clear metric definitions and the context it needs to answer…",
+    "tags": [
+      "Data Science & Analytics",
+      "Any"
+    ],
+    "jobType": "Contract",
+    "postedAt": "2026-11-28T13:13:11.000Z",
+    "scrapedAt": "2026-11-28T19:30:10.004Z"
+  },
+  {
+    "id": "jobicy:164661",
+    "externalId": "164661",
+    "source": "jobicy",
+    "title": "Data Engineer, AI & Analytics (FTC)",
+    "company": "Masabi",
+    "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/f2355465-221.png",
+    "location": "UK",
+    "remote": true,
+    "url": "https://jobicy.com/jobs/164661-data-engineer-ai-analytics-ftc",
+    "description": "About Us_\n// At Masabi , we’re driving the fare payment revolution, powering the journeys of millions all over the world. We build fare collection platforms that allow riders to seamlessly buy and present tickets for public transport either on their mobile phones, from a ticket machine, or even by tapping their bank card to travel.\n Our Justride platform is used in over 250 locations globally, including some of the largest cities in the world. With our industry-first mobile ticketing SDK, we’ve partnered with large players in the transport space, including Uber, Moovit and Transit.\n Your own journey is important to us too. Choosing a role here means joining a network of innovators from all walks of life; a group of passionate individuals who consistently deliver. Here, you’ll find the tools you need to build the career you want. Whether you’re taking the direct route or trying a new path, we’ll support you no matter what.\n The Role_\n // We're looking for a Data Engineer to shape the data and insights behind Masabi's AI and Data Analytic product suite. This is a 12-month fixed-term contract , with potential for extension.\n Every AI feature we build depends on good data: fares, journeys, accounts and transactions from transit agencies across several continents. You'll build the curated datasets and business metrics our analytics and AI products are built on, with definitions that hold across every agency, so agencies can get answers they trust and our products have what they need to work well.\n You'll help agencies get to insight faster. Our AI analytics assistant is the first example of this: it lets agency teams ask questions of their data in plain language, and it's where much of the early work will focus. It's one part of a wider, AI-driven analytics product suite, so we care as much about the strength of your data foundations as about any one tool. You'll make sure the assistant has well-modelled data, clear metric definitions and the context it needs to answer…",
+    "tags": [
+      "Data Science & Analytics",
+      "Any"
+    ],
+    "jobType": "Full-Time",
+    "postedAt": "2026-11-28T13:12:50.000Z",
+    "scrapedAt": "2026-11-28T19:30:10.004Z"
   },
   {
     "id": "arbeitnow:interim-senior-analytics-engineer-powerbi-databricks-leiden-36214",
@@ -34,7 +88,7 @@
     ],
     "jobType": "Experienced",
     "postedAt": "2026-11-28T03:31:23.000Z",
-    "scrapedAt": "2026-11-28T11:18:34.568Z"
+    "scrapedAt": "2026-11-28T19:30:09.748Z"
   },
   {
     "id": "arbeitnow:senior-data-engineer-berlin-334230",
@@ -53,7 +107,7 @@
     ],
     "jobType": "Experienced",
     "postedAt": "2026-11-28T03:31:18.000Z",
-    "scrapedAt": "2026-11-28T11:18:34.568Z"
+    "scrapedAt": "2026-11-28T19:30:09.748Z"
   },
   {
     "id": "arbeitnow:data-engineer-intern-zurich-496199",
@@ -69,7 +123,34 @@
       "Platform"
     ],
     "postedAt": "2026-11-28T03:07:39.000Z",
-    "scrapedAt": "2026-11-28T11:18:34.568Z"
+    "scrapedAt": "2026-11-28T19:30:09.748Z"
+  },
+  {
+    "id": "remoteok:1138229",
+    "externalId": "1138229",
+    "source": "remoteok",
+    "title": "Senior Data Engineer",
+    "company": "Lemon.io",
+    "location": "Remote",
+    "remote": true,
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-lemon-io-1138229",
+    "description": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. Weâve been doing this since 2015, and more than 1,500 companies have hired engineers through us.\n Currently, we have three open Senior Data Engineer positions with two clients:\n A U.S.-based software company that helps schools and other organizations manage, schedule, and rent out their facilities. Youâll design and optimize production data systems that connect multiple applications and power reporting and analytics. Link\n A global home-appliance manufacturer building scalable data pipelines and modern data architecture on Azure. Its domain teams use data products for reporting, operations, analytics, and AI across multiple international markets.\n Link\n A finance data team within a global enterprise. Its platform serves thousands of users, runs pipelines around the clock, and processes roughly 3 billion records. Youâll improve monitoring, data quality, and delivery speed while introducing AI-assisted automation into an established platform. Link\n Who theyâre looking for\n Requirements for Data Engineers with MongoDB\n Senior-level Data Engineering experience At least 3 years of recent hands-on experience with MongoDB Strong Snowflake experience Practical experience with Sigma for business intelligence Strong understanding of database architecture, query optimization, and performance troubleshooting Experience building and maintaining production-grade data systems with multiple integrations A track record of long-term ownership and stable project involvement Availability to overlap with the team until 12 p.m. Pacific Time daily and until 2 p.m. Pacific Time on 2â3 days per week Requirements for Data Engineers with Databricks (Europe preferred)\n 5+ years of hands-on Data Engineering experience; Strong Databricks experience with large-scale, Spark-based workloads Strong SQL and dbt experience in data modelling and transfor…",
+    "tags": [
+      "engineer",
+      "dev",
+      "full time",
+      "python",
+      "git",
+      "architecture",
+      "sql",
+      "mongo",
+      "remote",
+      "remote work",
+      "apache"
+    ],
+    "salary": "USD 50000 – 140000",
+    "postedAt": "2026-11-27T13:32:52.000Z",
+    "scrapedAt": "2026-11-28T19:30:10.448Z"
   },
   {
     "id": "greenhouse:twilio-8393933",
@@ -85,7 +166,7 @@
       "Engineering"
     ],
     "postedAt": "2026-11-26T07:20:26.000Z",
-    "scrapedAt": "2026-11-28T11:18:35.282Z"
+    "scrapedAt": "2026-11-28T19:30:10.457Z"
   },
   {
     "id": "greenhouse:discord-8942144002",
@@ -101,70 +182,6 @@
       "Data Science & Engineering"
     ],
     "postedAt": "2026-11-26T01:13:44.000Z",
-    "scrapedAt": "2026-11-28T11:18:35.282Z"
-  },
-  {
-    "id": "greenhouse:stripe-8415333",
-    "externalId": "stripe:8415333",
-    "source": "greenhouse",
-    "title": "Analytics Engineer",
-    "company": "Stripe",
-    "location": "New York",
-    "remote": false,
-    "url": "https://stripe.com/jobs/search?gh_jid=8415333",
-    "description": "Who we are\n About Privy\n Our mission is to make privacy and user ownership the default online. We build simple, flexible developer tooling that make it easy to build products that put users first. By leveraging modern cryptography, we shift the status quo around digital ownership and protect the accounts and assets of millions of users.\n Learn more about Privy: Privy and Stripe: Bringing crypto to everyone\n About the Team\n Data at Privy is not just about running queries or building reports. We transform messy, high-volume data into scalable systems and clear insights that guide product decisions and business strategy. We design pipelines that are resilient, models that are intuitive, and tools that make data accessible and trustworthy for everyone across the company. We believe in clean abstractions, transparency, and sharing our work so teammates can build on top of it. We push each other to ask sharper questions, test bold ideas, and follow the signal in the data so we can shape better products and empower our customers.\n What you’ll do\n In this role you’ll partner deeply with product, engineering, and GTM teams across Privy to ensure that our users, our products, and our business have the models, data products, and insights needed to make decisions and grow responsibly. You’ll work daily with partners across the Privy business to extract insights and build pipelines from the rich and complex Privy data set which is a unique combination of SaaS and blockchain data. You’ll build data products, metrics, scalable data pipelines, dashboards and reports to inform and run the business. You’ll deliver actionable business recommendations through analyses and data storytelling while also providing data infrastructure that allows users and stakeholders to self serve their own analyses.\n Who you are\n 5+ years in an analytics engineering or data analyst role, preferably in a SaaS or developer tools environment.\n Proficiency in SQL and data modeling techniques.\n Experience wi…",
-    "tags": [
-      "9003 Privy - S&O"
-    ],
-    "postedAt": "2026-11-24T22:35:42.000Z",
-    "scrapedAt": "2026-11-28T11:18:35.282Z"
-  },
-  {
-    "id": "greenhouse:cloudflare-8395358",
-    "externalId": "cloudflare:8395358",
-    "source": "greenhouse",
-    "title": "Senior Data Engineer, Cloudforce One",
-    "company": "Cloudflare",
-    "location": "Hybrid",
-    "remote": false,
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/8395358?gh_jid=8395358",
-    "description": "About Us\n At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and accelerates any Internet application online without adding hardware, installing software, or changing a line of code. Internet properties powered by Cloudflare all have web traffic routed through its intelligent global network, which gets smarter with every request. As a result, they see significant improvement in performance and a decrease in spam and other attacks. Cloudflare was named to Entrepreneur Magazine’s Top Company Cultures list and ranked among the World’s Most Innovative Companies by Fast Company.\n At Cloudflare, we’re not looking for people who wait for a polished roadmap; we’re looking for the builders who see the cracks in the Internet that everyone else has simply learned to live with. We value candidates who have the instinct to spot a \"normalized\" problem and the AI-native curiosity to create a solution using the latest tools. Our culture is built on iteration, leveraging AI to ship faster today to make it better tomorrow, while ensuring that every improvement, no matter how small, is shared across the team to lift everyone up. If you’re the type of person who values curiosity over bureaucracy, and that AI is a partner in solving tough problems to keep the Internet moving forward, you’ll fit right in.\n Available Locations: London, UK\n About the role\n Cloudforce One is Cloudflare’s threat operations and research team, responsible for identifying and disrupting cyber threats ranging from sophisticated cyber criminal activity to nation-state sponsored advanced persistent threats (APTs). Members of Cloudforce One are at the helm of leveraging an incredibly vast and varied set of data points that only one of the world’s largest global networks can prov…",
-    "tags": [
-      "Security"
-    ],
-    "postedAt": "2026-11-17T21:48:13.000Z",
-    "scrapedAt": "2026-11-28T11:18:35.282Z"
-  },
-  {
-    "id": "greenhouse:lyft-8940409002",
-    "externalId": "lyft:8940409002",
-    "source": "greenhouse",
-    "title": "Data Engineer, Marketplace",
-    "company": "Lyft",
-    "location": "Ukraine Anywhere",
-    "remote": true,
-    "url": "https://app.careerpuck.com/job-board/lyft/job/8940409002?gh_jid=8940409002",
-    "description": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.\n Here at Lyft, data is at the core of every decision we make. It powers our business — helping us create great transportation experiences for our customers and providing insights into the effectiveness of our product launches and features.\n As a Data Engineer on Lyft’s Marketplace – Decision Apps team, you will own and evolve the data pipelines that power our top-line financial, pricing, and driver-related metrics. You will collaborate with Analytics, Data Science, and Engineering partners to design data models and architectures — proposing innovative ideas, evaluating multiple approaches, and implementing solutions grounded in fundamental engineering principles and rigorous data analysis. Your work will provide seamless access to the insights that drive Lyft’s success.\n Responsibilities:\n Take ownership of core data pipelines, ensuring resilience, optimal performance, timely delivery, data quality, and seamless onboarding of new features\n Continuously evolve data models and schemas to meet business and engineering requirements\n Implement and maintain systems to monitor and enhance data quality and consistency\n Develop tools that support self-service management of data pipelines (ETL) and perform SQL tuning to optimize data processing performance\n Contribute to the Data Engineering team’s technical roadmap, ensuring alignment with team and stakeholder goals\n Write clean, well-tested, and maintainable code, prioritizing scalability and cost efficiency\n Conduct code reviews to uphold code quality standards and facilitate knowledge sharing\n Participate in on-call rotations to maintain high availability and reliability of workflows and data pipelines\n Collaborate with internal and external partners to remove blockers, provide support, and achieve results\n Experience:\n 5+ years of professional experience…",
-    "tags": [
-      "Marketplace"
-    ],
-    "postedAt": "2026-11-13T09:17:01.000Z",
-    "scrapedAt": "2026-11-28T11:18:35.282Z"
-  },
-  {
-    "id": "greenhouse:block-5473605008",
-    "externalId": "block:5473605008",
-    "source": "greenhouse",
-    "title": "Staff Data Engineer, Advanced Insights & Modeling",
-    "company": "Block",
-    "location": "Bay Area, CA, United States of America",
-    "remote": false,
-    "url": "http://block.xyz/careers/jobs/5473605008?gh_jid=5473605008",
-    "description": "It all started with an idea at Block in 2013. Initially built to take the pain out of peer-to-peer payments, Cash App has gone from a simple product with a single purpose to a dynamic ecosystem, developing unique financial products, including Afterpay/Clearpay, to provide a better way to send, spend, invest, borrow and save to our 50+ million monthly active customers. We want to redefine the world’s relationship with money to make it more relatable, instantly available, and universally accessible.\nToday, Cash App has thousands of employees working globally across office and remote locations, with a culture geared toward innovation, collaboration and impact. We’ve been a distributed team since day one, and many of our roles can be done remotely from the countries where Cash App operates. No matter the location, we tailor our experience to ensure our employees are creative, productive, and happy.\n The Role\n The Advanced Insights and Modeling (AIM) team is a high-impact, business-savvy group of builders: machine learning engineers, data scientists, data engineers, and business strategists who combine technical skills with deep product and financial expertise. We hold high standards, move fast, and own our models end to end. AIM runs on curiosity, bold thinking, and collaboration, and we keep the culture decidedly non-corporate. Teams across Block come to us when they need insight, speed, and real business impact.\n AIM sits within Block’s Foundational organization and is sponsored directly by the CFO, but our mandate runs well beyond Finance. We own most of the measurement and predictive modeling at Block: forecasting across Cash App, Square, and Afterpay, customer lifetime value, marketing incrementality and spend optimization, sales pipeline and prospect value, and actives and network-effect measurement. Finance, Marketing, Sales, Product, and Risk all plan against numbers we produce. We also own the data foundations those models run on, and corporate functions inclu…",
-    "tags": [
-      "30403 Foundational - Guidance - Corporate Finance & Strategy"
-    ],
-    "postedAt": "2026-11-12T21:53:17.000Z",
-    "scrapedAt": "2026-11-28T11:18:35.282Z"
+    "scrapedAt": "2026-11-28T19:30:10.457Z"
   }
 ]

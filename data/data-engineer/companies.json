@@ -217,29 +217,6 @@
     ]
   },
   {
-    "company": "Twilio",
-    "jobCount": 3,
-    "sources": [
-      "greenhouse",
-      "jobicy"
-    ],
-    "locations": [
-      "Ireland",
-      "Remote - Ireland",
-      "Remote - US"
-    ],
-    "sampleTitles": [
-      "Staff Data Engineer",
-      "Staff Data Engineer",
-      "Senior Analytics Engineer"
-    ],
-    "officialUrls": [
-      "https://jobicy.com/jobs/164604-staff-data-engineer-6",
-      "https://job-boards.greenhouse.io/twilio/jobs/8393933",
-      "https://job-boards.greenhouse.io/twilio/jobs/8044650"
-    ]
-  },
-  {
     "company": "Brex",
     "jobCount": 2,
     "sources": [
@@ -277,6 +254,45 @@
     ]
   },
   {
+    "company": "Lemon.io",
+    "jobCount": 2,
+    "sources": [
+      "remoteok",
+      "remotive"
+    ],
+    "locations": [
+      "Remote",
+      "LATAM, Europe, USA, Canada, APAC"
+    ],
+    "sampleTitles": [
+      "Senior Data Engineer",
+      "Senior Data Engineer"
+    ],
+    "officialUrls": [
+      "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-lemon-io-1138229",
+      "https://remotive.com/remote-jobs/data/senior-data-engineer-2091137"
+    ]
+  },
+  {
+    "company": "Masabi",
+    "jobCount": 2,
+    "sources": [
+      "jobicy"
+    ],
+    "locations": [
+      "Poland",
+      "UK"
+    ],
+    "sampleTitles": [
+      "Data Engineer, AI & Analytics (Remote - Contractor)",
+      "Data Engineer, AI & Analytics (FTC)"
+    ],
+    "officialUrls": [
+      "https://jobicy.com/jobs/164664-data-engineer-ai-analytics-remote-contractor",
+      "https://jobicy.com/jobs/164661-data-engineer-ai-analytics-ftc"
+    ]
+  },
+  {
     "company": "Stripe",
     "jobCount": 2,
     "sources": [
@@ -293,6 +309,25 @@
     "officialUrls": [
       "https://stripe.com/jobs/search?gh_jid=8415333",
       "https://stripe.com/jobs/search?gh_jid=8112043"
+    ]
+  },
+  {
+    "company": "Twilio",
+    "jobCount": 2,
+    "sources": [
+      "greenhouse"
+    ],
+    "locations": [
+      "Remote - Ireland",
+      "Remote - US"
+    ],
+    "sampleTitles": [
+      "Staff Data Engineer",
+      "Senior Analytics Engineer"
+    ],
+    "officialUrls": [
+      "https://job-boards.greenhouse.io/twilio/jobs/8393933",
+      "https://job-boards.greenhouse.io/twilio/jobs/8044650"
     ]
   },
   {
@@ -357,22 +392,6 @@
     ],
     "officialUrls": [
       "https://www.arbeitnow.ch/jobs/companies/gravis-robotics/data-engineer-intern-zurich-496199"
-    ]
-  },
-  {
-    "company": "Lemon.io",
-    "jobCount": 1,
-    "sources": [
-      "remotive"
-    ],
-    "locations": [
-      "LATAM, Europe, USA, Canada, APAC"
-    ],
-    "sampleTitles": [
-      "Senior Data Engineer"
-    ],
-    "officialUrls": [
-      "https://remotive.com/remote-jobs/data/senior-data-engineer-2091137"
     ]
   },
   {
@@ -469,6 +488,38 @@
     ],
     "officialUrls": [
       "https://jobs.lever.co/spotify/204f6cd7-98a3-4360-87e3-8876adf087da"
+    ]
+  },
+  {
+    "company": "Truelogic",
+    "jobCount": 1,
+    "sources": [
+      "jobicy"
+    ],
+    "locations": [
+      "Brazil"
+    ],
+    "sampleTitles": [
+      "Senior Data Engineer - Real Estate - Brazil"
+    ],
+    "officialUrls": [
+      "https://jobicy.com/jobs/164686-senior-data-engineer-real-estate-brazil"
+    ]
+  },
+  {
+    "company": "Vinteden",
+    "jobCount": 1,
+    "sources": [
+      "arbeitnow"
+    ],
+    "locations": [
+      "Amsterdam"
+    ],
+    "sampleTitles": [
+      "Analytics Engineer, Protect & Support"
+    ],
+    "officialUrls": [
+      "https://www.arbeitnow.nl/jobs/companies/vinteden/analytics-engineer-protect-support-amsterdam-430563"
     ]
   },
   {
