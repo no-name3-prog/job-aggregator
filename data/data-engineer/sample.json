@@ -1,186 +1,183 @@
 [
   {
-    "id": "jobicy:158115",
-    "externalId": "158115",
-    "source": "jobicy",
-    "title": "Senior Data Engineer - Data Infra (Ontario, Canada)",
-    "company": "Dandy",
-    "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/2321b7db-221-1.jpeg",
-    "location": "Canada",
-    "remote": true,
-    "url": "https://jobicy.com/jobs/158115-senior-data-engineer-data-infra-ontario-canada",
-    "description": "Dandy is transforming the massive and antiquated dental industry—an industry worth over $400B. Backed by some of the world’s leading venture capital firms, we’re on an ambitious mission to simplify and modernize every function of the dental practice through technology. As we expand our reach globally, Dandy is building the operating system for dental offices around the world—empowering clinicians and their teams with technology, innovation, and world-class support to achieve more for their practices, their people, and their patients.\n About the Role\n Dandy is hiring a hands-on Senior Data Engineer to join our rapidly growing venture-backed company. The Data Infrastructure team owns the data platform — ingestion, pipelines, and the warehouse feeding downstream tools like Looker and Hex — that Sales, Marketing, Manufacturing, People, Finance, and ML teams rely on every day. In this role, you'll build and scale the infrastructure that turns raw data into trusted, self-serve data products, and help lay the foundation for an AI/agent-ready data platform. It's a rare chance to have outsized, ground-floor impact on how the entire company works with data. This role will be remote based in Ontario, Canada.\n What You'll Do\n Design, build, and operate ingestion pipelines and connectors (e.g., Fivetran, dbt, BigQuery) that reliably land data from disparate source systems into our warehouse\n Own and evolve core platform components — dbt models and the semantic layer, data quality/observability, and orchestration — that power our BI tools and internal analytics apps\n Partner directly with stakeholders across Finance, GTM, Manufacturing, and ML to translate business needs into governed, self-serve data products\n Help extend the platform to support AI and agent-based workflows — governed data access, semantic layers usable by LLMs/agents, and the guardrails to keep that safe at scale\n What We're Looking For\n 5+ years of experience in a data engineering, data platform, or SQL-heavy…",
-    "tags": [
-      "Data Science & Analytics",
-      "Senior"
-    ],
-    "jobType": "Full-Time",
-    "postedAt": "2026-11-30T03:40:40.000Z",
-    "scrapedAt": "2026-11-30T12:53:57.360Z"
-  },
-  {
-    "id": "arbeitnow:senior-staff-data-engineer-levallois-perret-203374",
-    "externalId": "senior-staff-data-engineer-levallois-perret-203374",
+    "id": "arbeitnow:senior-data-engineer-amsterdam-358318",
+    "externalId": "senior-data-engineer-amsterdam-358318",
     "source": "arbeitnow",
-    "title": "Senior/Staff Data Engineer (x/f/m)",
-    "company": "Doctolib",
-    "location": "Paris",
+    "title": "Senior Data Engineer",
+    "company": "Datasnipper",
+    "location": "Amsterdam",
     "remote": false,
-    "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/senior-staff-data-engineer-levallois-perret-203374",
-    "description": "Senior/Staff Data Engineer (x/f/m) Set a new pulse for healthcare! We’re hiring a Senior or Staff Data Engineer for the Analytics Platform team in the Business Performance domain.\n We’re building the data platform we’d want to use ourselves. Anyone at Doctolib can ask a question about their product, their market or their team, and get an answer they can trust, with its source attached, in the time it takes to ask.\n Agents will take on more and more of the modelling work, and data engineers will design how the whole system runs: how data gets modelled, what each metric means, which checks every change goes through, and which decisions stay with a person. Doctolib handles sensible data, so this has to be done carefully, and done well.\n What you'll do Your responsibilities include but are not limited to:\n Design our AI-native data development lifecycle. Agents turn a feature team’s or analyst’s need into dbt models, tests and documentation, then open a pull request. You define the conventions they follow and review what matters.\n Build and evolve core data products on BigQuery, dbt and Dagster: standard product datamarts (entities, users, usage), certified company KPIs and the semantic layer behind them. Each one has an owner, freshness SLAs, lineage, tests and monitoring from day one.\n Capture what our data means (definitions, ontology, metadata, modelling conventions) as machine-readable context that people and agents can both rely on.\n Turn rules into enforcement: data contracts with source-owning teams, trust tiers, privacy classification, and CI checks that make violations impossible.\n Bring data in from day one (“Data First”). Join feature teams during tech scoping so data is designed, classified and available on the day a feature ships.\n Keep the platform lean and reliable. Own BigQuery performance and cost, detect when sources change, and retire unused assets, increasingly through maintenance agents you design.\n Turn every incident into a new test, a new guard…",
+    "url": "https://www.arbeitnow.nl/jobs/companies/datasnipper/senior-data-engineer-amsterdam-358318",
+    "description": "We are looking for a Senior Data Engineer to join the Data Platform team at DataSnipper.\n Every decision DataSnipper makes about its products - which features land, which customers are getting value, what we bill for, what we fix next, which AI capabilities add the most value - runs through the data platform. You will own the systems that make that possible: how usage events get captured across a growing set of products, how they become trustworthy models in Snowflake, and how every other team such as Customer Success, Product, and GTM teams get to the answers without waiting on us.\n This is a hands-on, high-ownership role in a small team . We are a handful of people serving the whole company, so your judgment about what not to build matters as much as what you ship. You will set the technical direction for ingestion and modeling, and you will be the person other engineering teams come to when they need to instrument something new.\n About DataSnipper\n DataSnipper is the driving force behind an intelligent automation platform that’s transforming the world of audit and finance.\n Founded in 2017, DataSnipper has skyrocketed and is now OFFICIALLY the fastest-growing software company in the Netherlands according to Deloitte Fast50 and recently achieved Unicorn status in our latest funding round. With over 400.000 users in 125+ countries and a second base in the heart of New York City, DataSnipper is shaking things up. And we’re not stopping there. At DataSnipper, we’re always on the lookout for innovators who think outside of the box. New ideas aren’t just welcomed at DataSnipper–they’re essential.\n What You Will Own\n The Data Platform team works across three areas, and this role sits closest to the first two:\n Data Platform - reliable, scalable infrastructure that gets the right data to the right place\n Internal Analytics - a self-service platform so every team can be data-informed without a ticket\n Customer-facing Analytics - the dashboards and exports customers use t…",
     "tags": [
       "Engineering",
       "Full Time"
     ],
     "jobType": "Full Time",
-    "postedAt": "2026-11-30T00:40:11.000Z",
-    "scrapedAt": "2026-11-30T12:53:57.286Z"
+    "postedAt": "2026-12-01T03:43:00.000Z",
+    "scrapedAt": "2026-12-01T05:28:29.817Z"
   },
   {
-    "id": "arbeitnow:bioprocess-data-engineer-hamburg-366232",
-    "externalId": "bioprocess-data-engineer-hamburg-366232",
+    "id": "arbeitnow:azure-data-platform-engineer-amsterdam-113054",
+    "externalId": "azure-data-platform-engineer-amsterdam-113054",
     "source": "arbeitnow",
-    "title": "Bioprocess Data Engineer",
-    "company": "MicroHarvest",
-    "location": "Hamburg",
+    "title": "Azure Data Platform Engineer",
+    "company": "Athora Netherlands",
+    "location": "Amsterdam, Noord-Holland, Nederland",
     "remote": false,
-    "url": "https://www.arbeitnow.com/jobs/companies/microharvest/bioprocess-data-engineer-hamburg-366232",
-    "description": "At MicroHarvest, we’re reinventing how the world produces protein — fast, sustainably, and at scale. By harnessing the power of microorganisms, we create nutritious proteins that can be made anywhere, helping solve one of humanity’s biggest challenges: feeding a growing world sustainably.\n We’re now looking for a Bioprocess Data Engineer to connect the dots between biotechnology, engineering, and data — and help us build the digital backbone of our fermentation processes.\n In this hands-on role, you’ll turn complex process data into meaningful insights, connect equipment and systems, and develop smart solutions that make our operations more efficient, reliable, and scalable. From solving everyday data challenges to shaping our long-term digitalization strategy, you'll play a key role in bringing our bioprocesses into the digital future.\n What you’ll be doing: Connect the dots: Structure and standardize process data across our pilot plant, I&D activities, and other locations — creating a reliable foundation for data-driven decisions.\n Make data flow: Connect equipment, sensors, and systems (such as bioreactors, scales, and gas analyzers) to enable reliable, real-time data collection and integration.\n Turn data into insights: Develop automated calculations, reporting tools, data pipelines, and dashboards using Python, SQL, Power BI, or similar tools.\n Build smarter processes: Bridge the gap between bioprocess engineering, instrumentation, data engineering, and automation to improve how we capture, manage, and use process data.\n Shape our digital future: Help develop our long-term digitalization and automation roadmap, using our pilot plant as a testing ground for solutions that can scale to future industrial operations.\n Bring processes to life digitally: Work towards developing digital twin capabilities, kinetic models, and process simulations to improve fermentation process understanding, optimization, and scale-up.\n Collaborate across disciplines: Work closely wit…",
+    "url": "https://www.arbeitnow.nl/jobs/companies/athora-netherlands/azure-data-platform-engineer-amsterdam-113054",
+    "description": "Ben jij een ervaren Data platform Engineer met een passie voor Microsoft Azure en Databricks? Wil je werken in een organisatie waar data een sleutelrol speelt in strategische besluitvorming? Dan is dit jouw kans om écht impact te maken.\n Bij Athora/Zwitserleven bouwen we aan een robuust, schaalbaar en toekomstbestendig Microsoft Azure Data Platform. Dit platform stelt onze organisatie in staat om sneller, slimmer en datagedreven te opereren. We zoeken een hands-on engineer die het platform verder helpt ontwikkelen én optimaliseren.\n Wat je over ons moet weten? Wij zijn Athora Netherlands, een verzekeringsbedrijf met de bekende merken Zwitserleven en Reaal. Wij houden ons voornamelijk bezig met pensioenen en levensverzekeringen op de Nederlandse markt. Dat doen wij als onderdeel van een Europese groep met vestigingen in Ierland, het Verenigd Koninkrijk, België, Duitsland en Italië. Wij zijn een sterk bedrijf met ruim één miljoen klanten en wij willen de komende jaren doorgroeien tot een van de belangrijkste spelers in de snel veranderende pensioenmarkt. Daarom zoeken wij mensen die niet terugdeinzen voor verandering, die van aanpakken weten, die de ambitie hebben om resultaten neer te zetten en die daarom het beste uit zichzelf en hun team weten te halen. Slimmer samen, noemen wij dat.\n Wat ga je doen? Als Data Platform Engineer werk je aan de kern van ons datalandschap. Je:\n Ontwerpt, bouwt en beheert ons Microsoft Azure Data Platform\n Ontwikkelt schaalbare data pipelines met Databricks\n Zorgt voor een goed ingerichte en beheerde Power BI-omgeving\n Draagt bij aan data governance, waaronder security, monitoring en compliance\n Werkt nauw samen met data scientists, analisten en business stakeholders\n Automatiseert deployments via CI/CD en Infrastructure-as-Code (Terraform)\n En daarnaast krijg je alle ruimte voor opleidingen en certificeringen om de benodigde kennis up-to-date te houden of te verbeteren.\n Wat vragen we van jou? Je bent een teamspeler met een oplossings…",
     "tags": [
-      "Data Processing",
-      "Data Engineer",
-      "Permanent employment (unbefristeter arbeitsvertrag)",
-      "professional / experienced"
+      "Technology",
+      "Experienced",
+      "fulltime fixed term"
     ],
-    "jobType": "Permanent employment (unbefristeter arbeitsvertrag)",
-    "postedAt": "2026-11-29T22:30:47.000Z",
-    "scrapedAt": "2026-11-30T12:53:57.286Z"
+    "jobType": "Experienced",
+    "postedAt": "2026-12-01T03:31:54.000Z",
+    "scrapedAt": "2026-12-01T05:28:29.817Z"
   },
   {
-    "id": "arbeitnow:senior-data-engineer-rotterdam-308115",
-    "externalId": "senior-data-engineer-rotterdam-308115",
+    "id": "arbeitnow:senior-data-engineer-f-h-rennes-272502",
+    "externalId": "senior-data-engineer-f-h-rennes-272502",
     "source": "arbeitnow",
-    "title": "Senior Data Engineer",
-    "company": "Thermeleon B.V.",
-    "location": "Rotterdam",
+    "title": "Senior Data Engineer (F/H) - Rennes",
+    "company": "SFEIR",
+    "location": "Rennes",
     "remote": false,
-    "url": "https://www.arbeitnow.nl/jobs/companies/thermeleon-bv/senior-data-engineer-rotterdam-308115",
-    "description": "Wil jij vanaf de grond af aan het data-platform bouwen van een ambitieuze hardware-startup die de glastuinbouw verduurzaamt? Als Senior Data Engineer bouw en beheer je onze data-infrastructuur, en begeleid je een junior Data Analyst/Scientist in het opzetten van betrouwbare, schaalbare data-oplossingen.\n THERMELEON | Richting klimaatneutrale glastuinbouw\n Ons product – de Thermeleon Warmtebatterij – is een innovatieve etmaalbuffer voor kassen. Het verbetert de energie-efficiëntie van kassen door de overtollige warmte strategisch te hergebruiken tijdens de dag-nachtcyclus. Zo verlagen we het aardgasgebruik substantieel en is er een hogere klimaatgelijkheid over de kas heen. In deze rol bouw je het fundament waarop al onze data-analyses en optimalisaties (waaronder klimaatsetpoint-optimalisatie) rusten: van data-ophaling en storage tot een betrouwbaar, schaalbaar data warehouse. Je werkt zelfstandig, maar denkt ook mee over de opzet van het team en begeleidt een junior collega.\n Taken\n WAT GA JE DOEN\n Je zet ons data warehouse op: van data-ophaling (data factory) tot storage en verwerking naar betrouwbare, geteste output\n Je bouwt en bewaakt infrastructure-as-code (versiecontrole via Git, uitrollen en monitoren)\n Je zorgt voor netwerkbeveiliging en data-veiligheid — hier kunnen geen concessies op gedaan worden\n Je richt batch processing en IoT-data-ingestion in\n Je maakt keuzes in tooling (bijvoorbeeld Databricks, Snowflake, Azure Data Factory) die passen bij onze schaal en toekomstplannen\n Je begeleidt een junior Data Analyst/Scientist en zorgt dat kennis geborgd blijft binnen het team\n Je denkt mee over de vertaling van business-requirements naar technische requirements\n Je legt de basis voor toekomstige analyses, waaronder het optimaliseren van klimaatsetpoints\n Vereisten\n WAT WE ZOEKEN\n Je hebt ruime ervaring met het opzetten van data warehouses en de bijbehorende componenten (data factory, storage, transformatie)\n Je hebt ervaring met tools zoals Databricks, Sno…",
+    "url": "https://www.arbeitnow.fr/jobs/companies/sfeir/senior-data-engineer-f-h-rennes-272502",
+    "description": "🚀 Senior Data Engineer (F/H) – Création d'agence Rennes\n 👾 Tu as l'âme d'un vibe coder ?\n Tu développes avec Claude Code ouvert en permanence, tu prompts plus vite que ton ombre et tu penses que l’IA va profondément transformer le métier de Data Engineer ?\n Bienvenue chez SFEIR Rennes.\n 🤔 C’est quoi SFEIR ?\n SFEIR, c’est avant tout une communauté de 900 techs en France, Belgique et Luxembourg, réunis autour d’une même passion : construire des solutions modernes, apprendre et transmettre.\n Nous accompagnons nos clients sur :\n 🔹 Le développement d’applications web & mobiles ;\n🔹 Les architectures Cloud, Platform Engineering et Data ;\n🔹 L’IA générative et les nouveaux usages augmentés ;\n🔹 Les meilleures pratiques Software Engineering et Cloud Native.\n 🚀 Pourquoi les ingénieurs rejoignent aussi SFEIR aujourd’hui\n SFEIR est partenaire officiel d'Anthropic et également partenaire Premium Google Cloud.\n Pour nos ingénieurs, cela signifie être au plus près des évolutions du Cloud et de l'IA générative, développer une expertise concrète sur les nouveaux usages de l'IA appliqués à l'ingénierie logicielle et expérimenter les outils qui transforment déjà le métier.\n Nous sommes convaincus que les profils les plus recherchés dans les années à venir seront ceux capables de combiner excellence technique, culture Data et maîtrise des outils d'IA.\n Chez SFEIR, nous t'accompagnons dans cette évolution grâce à une communauté qui expérimente déjà ces nouveaux usages au quotidien.\n Une opportunité unique d'évoluer dans un environnement où innovation, Data Engineering, Cloud et IA avancent ensemble.\n 🌊 Et Rennes dans tout ça ?\n SFEIR ouvre une nouvelle page de son histoire à Rennes 🚀\n L'objectif ?\n Construire une communauté Data, Cloud et IA de référence en Bretagne.\n Rejoindre SFEIR Rennes aujourd'hui, c'est :\n 🔹 Participer à la création et au développement d'une nouvelle agence ;\n🔹 Avoir un impact direct sur les orientations techniques locales ;\n🔹 Contribuer à bâtir une co…",
     "tags": [
-      "Data Processing",
-      "Data Engineer",
-      "Vast dienstverband (onbepaalde tijd)",
-      "professional / ervaren"
+      "Data",
+      "CDI"
     ],
-    "jobType": "Vast dienstverband (onbepaalde tijd)",
-    "postedAt": "2026-11-29T19:00:49.000Z",
-    "scrapedAt": "2026-11-30T12:53:57.286Z"
+    "jobType": "CDI",
+    "postedAt": "2026-12-01T03:08:19.000Z",
+    "scrapedAt": "2026-12-01T05:28:29.817Z"
   },
   {
-    "id": "remoteok:1138237",
-    "externalId": "1138237",
-    "source": "remoteok",
-    "title": "Senior Data Engineer - Real Estate",
-    "company": "Truelogic Software",
-    "location": "Latin America",
-    "remote": true,
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-real-estate-truelogic-software-1138237",
-    "description": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, weâve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals.\n Our team of 600+ highly skilled tech professionals, based in Latin America, drives digital disruption by partnering with U.S. companies on their most impactful projects. Whether collaborating with Fortune 500 giants or scaling startups, we deliver results that make a difference.\n By applying for this position, youâre taking the first step in joining a dynamic team that values your expertise and aspirations. We aim to align your skills with opportunities that foster exceptional career growth and success while contributing to transformative projects that shape the future.\n Â  Our Client A tech-forward real estate brokerage headquartered in New York that grew from a top-ranked sales team into a full-service firm. The company combines traditional brokerage services with in-house media production, branding and a proprietary marketing technology platform, redefining how listings reach buyers in a fast-changing market.\n Job Summary Weâre looking for a hands-on Senior Data Engineer to build the pipelines behind our clientâs data advantage: listing data from dozens of MLS feeds, conversations from its AI assistant, and the deal outcomes that tie them together. Reporting to the Principal Data Engineer in a small, growing and AI-forward data team, youâll own the ingestion of new data sources, make the listings pipeline failover-safe, and backfill years of listing history into the lakehouse. This is a hands-on individual contributor role for someone who enjoys building reliable systems from messy real-world data and uses AI tools to do it faster.\n Â  Responsibilities Build and run ingestion for new data sources, including additional MLS feeds, l…",
-    "tags": [
-      "exec"
-    ],
-    "postedAt": "2026-11-28T01:20:38.000Z",
-    "scrapedAt": "2026-11-30T12:53:57.732Z"
-  },
-  {
-    "id": "remoteok:1138236",
-    "externalId": "1138236",
-    "source": "remoteok",
-    "title": "Senior Data Engineer - Real Estate - Brazil",
-    "company": "Truelogic Software",
-    "location": "Latin America",
-    "remote": true,
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-real-estate-brazil-truelogic-software-1138236",
-    "description": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, weâve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals.\n Our team of 600+ highly skilled tech professionals, based in Latin America, drives digital disruption by partnering with U.S. companies on their most impactful projects. Whether collaborating with Fortune 500 giants or scaling startups, we deliver results that make a difference.\n By applying for this position, youâre taking the first step in joining a dynamic team that values your expertise and aspirations. We aim to align your skills with opportunities that foster exceptional career growth and success while contributing to transformative projects that shape the future.\n Â  Our Client A tech-forward real estate brokerage headquartered in New York that grew from a top-ranked sales team into a full-service firm. The company combines traditional brokerage services with in-house media production, branding and a proprietary marketing technology platform, redefining how listings reach buyers in a fast-changing market.\n Job Summary Weâre looking for a hands-on Senior Data Engineer to build the pipelines behind our clientâs data advantage: listing data from dozens of MLS feeds, conversations from its AI assistant, and the deal outcomes that tie them together. Reporting to the Principal Data Engineer in a small, growing and AI-forward data team, youâll own the ingestion of new data sources, make the listings pipeline failover-safe, and backfill years of listing history into the lakehouse. This is a hands-on individual contributor role for someone who enjoys building reliable systems from messy real-world data and uses AI tools to do it faster.\n Â  Responsibilities Build and run ingestion for new data sources, including additional MLS feeds, l…",
-    "tags": [
-      "exec"
-    ],
-    "postedAt": "2026-11-28T01:00:48.000Z",
-    "scrapedAt": "2026-11-30T12:53:57.732Z"
-  },
-  {
-    "id": "remoteok:1138229",
-    "externalId": "1138229",
-    "source": "remoteok",
-    "title": "Senior Data Engineer",
-    "company": "Lemon.io",
-    "location": "Remote",
-    "remote": true,
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-lemon-io-1138229",
-    "description": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. Weâve been doing this since 2015, and more than 1,500 companies have hired engineers through us.\n Currently, we have three open Senior Data Engineer positions with two clients:\n A U.S.-based software company that helps schools and other organizations manage, schedule, and rent out their facilities. Youâll design and optimize production data systems that connect multiple applications and power reporting and analytics. Link\n A global home-appliance manufacturer building scalable data pipelines and modern data architecture on Azure. Its domain teams use data products for reporting, operations, analytics, and AI across multiple international markets.\n Link\n A finance data team within a global enterprise. Its platform serves thousands of users, runs pipelines around the clock, and processes roughly 3 billion records. Youâll improve monitoring, data quality, and delivery speed while introducing AI-assisted automation into an established platform. Link\n Who theyâre looking for\n Requirements for Data Engineers with MongoDB\n Senior-level Data Engineering experience At least 3 years of recent hands-on experience with MongoDB Strong Snowflake experience Practical experience with Sigma for business intelligence Strong understanding of database architecture, query optimization, and performance troubleshooting Experience building and maintaining production-grade data systems with multiple integrations A track record of long-term ownership and stable project involvement Availability to overlap with the team until 12 p.m. Pacific Time daily and until 2 p.m. Pacific Time on 2â3 days per week Requirements for Data Engineers with Databricks (Europe preferred)\n 5+ years of hands-on Data Engineering experience; Strong Databricks experience with large-scale, Spark-based workloads Strong SQL and dbt experience in data modelling and transfor…",
-    "tags": [
-      "engineer",
-      "dev",
-      "full time",
-      "python",
-      "git",
-      "architecture",
-      "sql",
-      "mongo",
-      "remote",
-      "remote work",
-      "apache"
-    ],
-    "salary": "USD 50000 – 140000",
-    "postedAt": "2026-11-27T13:32:52.000Z",
-    "scrapedAt": "2026-11-30T12:53:57.732Z"
-  },
-  {
-    "id": "greenhouse:twilio-8393933",
-    "externalId": "twilio:8393933",
-    "source": "greenhouse",
-    "title": "Staff Data Engineer",
-    "company": "Twilio",
-    "location": "Remote - Ireland",
-    "remote": true,
-    "url": "https://job-boards.greenhouse.io/twilio/jobs/8393933",
-    "description": "Who we are\n At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences.\n Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.\n .\n Hiring and how we work\n We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!\n Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.\n .\n See yourself at Twilio\n Join the team as Twilio’s next Staff Data Engineer.\n About the job\n This position is needed to design, build, and optimize Twilio's next-generation unified data platforms and services to power strategic, data-driven business decisions.\n As a senior technical leader on our Enterprise Data Engineering team, you will drive a massive, highly visible transformation to unify disparate data lakes into a single, high-performance platform. By combining classic dimensional modeling with cutting-edge AI, you will accelerate data delivery at an immense scale. This is your chance to solve complex architectural challenges, mentor rising talent, and directly influence Twilio’s strategic direction.\n Responsibilities\n In this role, you’ll:\n Architect and scale high-performance data platforms to unify acquired data lakes, improving delivery speed by leveraging AI-driven workflows.\n Design robust ETL pipelines and data integration frameworks using Spark, dbt, and AWS to support rapidly gro…",
-    "tags": [
-      "Engineering"
-    ],
-    "postedAt": "2026-11-26T07:20:26.000Z",
-    "scrapedAt": "2026-11-30T12:53:57.742Z"
-  },
-  {
-    "id": "greenhouse:discord-8942144002",
-    "externalId": "discord:8942144002",
-    "source": "greenhouse",
-    "title": "Data Engineer",
-    "company": "Discord",
-    "location": "San Francisco Bay Area",
+    "id": "arbeitnow:senior-data-engineer-f-h-niort-52759",
+    "externalId": "senior-data-engineer-f-h-niort-52759",
+    "source": "arbeitnow",
+    "title": "Senior Data Engineer (F/H) - Niort",
+    "company": "SFEIR",
+    "location": "Niort",
     "remote": false,
-    "url": "https://job-boards.greenhouse.io/discord/jobs/8942144002",
-    "description": "Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: play video games. Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to hang out before, during, and after playing games.\n Discord is looking for a Data Engineer to join our Data Engineering team and help build the trusted data foundations that power decisions across the company. Data Engineering is the foundational layer between Discord's raw data and the teams that depend on it: Data Science, ML, Product, Engineering, and business stakeholders. You'll design, build, and maintain clean, tested, well-documented datasets that those teams can discover, trust, and self-serve from.\n You'll join one of two squads, Gaming or Ads , working alongside experienced data engineers and data scientists. This is a growth role: you'll take on well-scoped problems with guidance from senior teammates, and build toward owning a data domain end to end.\n If you enjoy data modeling, SQL, and making reliable data easy for other teams to use, read on.\n What You Will Be Doing\n Build and maintain well-modeled, tested, and documented datasets in BigQuery using dbt, with guidance from senior data engineers\n Take ownership of scoped pipelines, tables, and metric improvements within your squad, from requirements through delivery and documentation\n Write accurate, efficient SQL and Python to transform structured and unstructured data into curated datasets for analytics, experimentation, and ML\n Improve the reliability, freshness, and quality of existing datasets by adding tests, monitoring, and documentation\n Partner with data scientists, product managers, and engineers to turn clear requests into concrete data models, and ask good questions when requests are ambiguous\n Follow team standards for modeling, naming, version control, and CI/CD, and contrib…",
+    "url": "https://www.arbeitnow.fr/jobs/companies/sfeir/senior-data-engineer-f-h-niort-52759",
+    "description": "🚀 Senior Data Engineer (F/H)\n 👾 Tu as l'âme d'un vibe coder ?\n Tu développes avec Claude Code ouvert en permanence, tu prompts plus vite que ton ombre et tu penses que l’IA va profondément transformer le métier de Data Engineer ?\n Bienvenue chez SFEIR Niort.\n 🤔 C’est quoi SFEIR ?\n SFEIR, c’est avant tout une communauté de 900 techs en France, Belgique et Luxembourg, réunis autour d’une même passion : construire des solutions modernes, apprendre et transmettre.\n Nous accompagnons nos clients sur :\n 🔹 Le développement d’applications web & mobiles ;\n🔹 Les architectures Cloud, Platform Engineering et Data ;\n🔹 L’IA générative et les nouveaux usages augmentés ;\n🔹 Les meilleures pratiques Software Engineering et Cloud Native.\n 🚀 Pourquoi les ingénieurs rejoignent aussi SFEIR aujourd’hui\n SFEIR est partenaire officiel d'Anthropic et également partenaire Premium Google Cloud.\n Pour nos ingénieurs, cela signifie être au plus près des évolutions du Cloud et de l'IA générative, développer une expertise concrète sur les nouveaux usages de l'IA appliqués au développement logiciel et expérimenter les outils qui transforment déjà le métier d'ingénieur.\n Nous sommes convaincus que, dans les années à venir, les profils les plus recherchés seront ceux capables de combiner excellence technique et maîtrise des outils d'IA. D'ici quelques années, les Data Engineers augmentés et les AI Engineers seront au cœur des transformations du secteur.\n Chez SFEIR, nous t'accompagnons dans cette évolution grâce aux meilleurs outils du marché, à nos expertises terrain et à une communauté qui expérimente déjà ces nouveaux usages au quotidien.\n Une opportunité unique d'évoluer dans un environnement où innovation, Data Engineering et IA avancent ensemble.\n 🌊 Et Niort dans tout ça ?\n SFEIR ouvre une nouvelle aventure à Niort 🚀\n L’objectif ?\n Construire une vraie communauté tech locale autour de la Data, du Cloud et de l’IA.\n Rejoindre SFEIR Niort aujourd’hui, c’est :\n 🔹 Participer à la créati…",
     "tags": [
-      "Data Science & Engineering"
+      "Data",
+      "CDI"
     ],
-    "postedAt": "2026-11-26T01:13:44.000Z",
-    "scrapedAt": "2026-11-30T12:53:57.742Z"
+    "jobType": "CDI",
+    "postedAt": "2026-12-01T03:08:19.000Z",
+    "scrapedAt": "2026-12-01T05:28:29.817Z"
   },
   {
-    "id": "greenhouse:stripe-8415333",
-    "externalId": "stripe:8415333",
-    "source": "greenhouse",
-    "title": "Analytics Engineer",
-    "company": "Stripe",
-    "location": "New York",
+    "id": "arbeitnow:senior-data-engineer-f-h-nantes-471627",
+    "externalId": "senior-data-engineer-f-h-nantes-471627",
+    "source": "arbeitnow",
+    "title": "Senior Data Engineer (F/H) - Nantes",
+    "company": "SFEIR",
+    "location": "Nantes",
     "remote": false,
-    "url": "https://stripe.com/jobs/search?gh_jid=8415333",
-    "description": "Who we are\n About Privy\n Our mission is to make privacy and user ownership the default online. We build simple, flexible developer tooling that make it easy to build products that put users first. By leveraging modern cryptography, we shift the status quo around digital ownership and protect the accounts and assets of millions of users.\n Learn more about Privy: Privy and Stripe: Bringing crypto to everyone\n About the Team\n Data at Privy is not just about running queries or building reports. We transform messy, high-volume data into scalable systems and clear insights that guide product decisions and business strategy. We design pipelines that are resilient, models that are intuitive, and tools that make data accessible and trustworthy for everyone across the company. We believe in clean abstractions, transparency, and sharing our work so teammates can build on top of it. We push each other to ask sharper questions, test bold ideas, and follow the signal in the data so we can shape better products and empower our customers.\n What you’ll do\n In this role you’ll partner deeply with product, engineering, and GTM teams across Privy to ensure that our users, our products, and our business have the models, data products, and insights needed to make decisions and grow responsibly. You’ll work daily with partners across the Privy business to extract insights and build pipelines from the rich and complex Privy data set which is a unique combination of SaaS and blockchain data. You’ll build data products, metrics, scalable data pipelines, dashboards and reports to inform and run the business. You’ll deliver actionable business recommendations through analyses and data storytelling while also providing data infrastructure that allows users and stakeholders to self serve their own analyses.\n Who you are\n 5+ years in an analytics engineering or data analyst role, preferably in a SaaS or developer tools environment.\n Proficiency in SQL and data modeling techniques.\n Experience wi…",
+    "url": "https://www.arbeitnow.fr/jobs/companies/sfeir/senior-data-engineer-f-h-nantes-471627",
+    "description": "👾 Tu as l’âme d’un vibe coder ?\n Tu développes avec Claude Code ouvert en permanence, tu prompts plus vite que ton ombre et tu penses que l’IA va complètement transformer le métier de Data Engineer ?\n Welcome chez SFEIR Nantes.\n 🧠 Ce qu’on recherche chez toi\n Tu n’as pas peur de :\n architecturer des pipelines data robustes avec Python, SQL, dbt et Airflow,\n jongler entre BigQuery, Snowflake, Databricks, Kafka ou les outils MLOps,\n penser Data Quality, gouvernance, observabilité, orchestration et optimisation des coûts,\n transformer des datasets complexes en plateformes réellement exploitables,\n expérimenter avec l’IA générative pour réinventer les workflows data.\n Tu veux comprendre ce qu’il se passe sous le capot.\nPas juste lancer des jobs.\n 🛠️ Les projets sur lesquels tu pourrais t’éclater\n Construire des plateformes Data & AI cloud-native sur Google Cloud,\n Développer des pipelines temps réel pour piloter des activités critiques,\n Industrialiser des architectures MLOps et LLMOps,\n Concevoir des systèmes RAG connectés aux données métiers,\n Intégrer l’IA générative dans des workflows analytics et data engineering,\n Participer à des projets mêlant Data, IA, Cloud et software engineering,\n 🚀 Pourquoi rejoindre SFEIR Nantes ?\n Parce qu’ici, la tech passe avant le bullshit.\n Tu rejoins une communauté où les décisions techniques sont prises par des engineers et où le partage de connaissances fait partie du quotidien.\n Chez SFEIR Nantes :\n ton Engineering Manager code,\n les architectes restent proches du terrain,\n les talks sont animés par les équipes,\n et les communautés tech vivent toute l’année.\n Tu évolues dans une vraie “Skill-Based Organization” :\nta progression dépend de ce que tu sais construire, transmettre et faire grandir.\n 🚀 Ce que tu trouveras chez nous\n Un vrai management technique,\n Une communauté active autour de la Data, de l’IA et du Cloud,\n Des meetups, labs, talks et formations internes toute l’année,\n Un accès à SFEIR Institute et aux certifica…",
     "tags": [
-      "9003 Privy - S&O"
+      "Data",
+      "CDI"
     ],
-    "postedAt": "2026-11-24T22:35:42.000Z",
-    "scrapedAt": "2026-11-30T12:53:57.742Z"
+    "jobType": "CDI",
+    "postedAt": "2026-12-01T03:08:19.000Z",
+    "scrapedAt": "2026-12-01T05:28:29.817Z"
+  },
+  {
+    "id": "arbeitnow:lead-data-engineer-gcp-paris-388809",
+    "externalId": "lead-data-engineer-gcp-paris-388809",
+    "source": "arbeitnow",
+    "title": "Lead Data Engineer GCP",
+    "company": "SFEIR",
+    "location": "Paris",
+    "remote": false,
+    "url": "https://www.arbeitnow.fr/jobs/companies/sfeir/lead-data-engineer-gcp-paris-388809",
+    "description": "Chez SFEIR, l’IA est notre accélérateur dans tous nos métiers — du Cloud AI-Ready aux plateformes Data modernes, en passant par le développement augmenté.\n SFEIR en 30 secondes\n 950 consultants passionnés par la tech et augmentés par l'IA\n 8 agences en France, au Luxembourg et à Bruxelles\n Partenaire Anthropic Preferred (+ 170 certifiés)\n 15 ans de partenariat Google Cloud + AWS, Scaleway, S3NS, Databricks, Snowflake, Confluent, DBT\n +90 clients actifs et +5 000 personnes formées par an via SFEIR Institute\n +150 certifiés Google Cloud, 30 Google Authorized Trainers, 7 Google Developer Experts\n Ta mission\n Concevoir des architectures data de bout en bout (Lakehouse, Mesh) robustes, sécurisées et scalables sur Google Cloud\n Piloter l'implémentation de solutions ETL/ELT complexes avec dbt sur BigQuery, et orchestrer les workflows via Cloud Composer\n Définir les bonnes pratiques de développement (CI/CD, tests, Data Quality) et assurer le monitoring / l'observabilité des plateformes\n Faire grandir les profils plus juniors : revues de code, pair-programming, montée en compétences — et être le référent technique auprès des clients\n Moderniser les stacks de nos clients et intégrer les services GenAI (Vertex AI) dans les pipelines de production\n Ton terrain de jeu\n Stack : Google Cloud (BigQuery, Cloud Storage, Dataflow, Cloud Composer), Python, SQL, dbt, Terraform, Vertex AI\n SFEIR AI : un parcours dédié pour maîtriser l'IA générative et le coding agentique — et pour l'enseigner à ton équipe\n Ce qu'on cherche chez toi\n 5 ans minimum d'expérience en tant que Data Engineer\n Une expérience professionnelle confirmée sur Google Cloud\n Tu sais prendre du recul sur une architecture et justifier tes choix technologiques face à des enjeux business complexes\n Tu as l'âme d'un mentor : tu aimes transmettre, faire des revues de code qui apprennent quelque chose\n Ton évolution\n Un Engineering Manager dédié qui t'accompagne\n Une trajectoire au choix : Data Architect / Senior Staff Engin…",
+    "tags": [
+      "Data",
+      "CDI"
+    ],
+    "jobType": "CDI",
+    "postedAt": "2026-12-01T03:08:18.000Z",
+    "scrapedAt": "2026-12-01T05:28:29.817Z"
+  },
+  {
+    "id": "arbeitnow:data-engineer-gcp-paris-170718",
+    "externalId": "data-engineer-gcp-paris-170718",
+    "source": "arbeitnow",
+    "title": "Data Engineer GCP",
+    "company": "SFEIR",
+    "location": "Paris",
+    "remote": false,
+    "url": "https://www.arbeitnow.fr/jobs/companies/sfeir/data-engineer-gcp-paris-170718",
+    "description": "Chez SFEIR, l’IA est notre accélérateur dans tous nos métiers — du Cloud AI-Ready aux plateformes Data modernes, en passant par le développement augmenté.\n SFEIR en 30 secondes\n 950 consultants passionnés par la tech et augmentés par l'IA\n 8 agences en France, au Luxembourg et à Bruxelles\n Partenaire Anthropic Preferred (+ 170 certifiés)\n 15 ans de partenariat Google Cloud + AWS, Scaleway, S3NS, Databricks, Snowflake, Confluent, DBT\n +90 clients actifs et +5 000 personnes formées par an via SFEIR Institute\n +150 certifiés Google Cloud, 30 Google Authorized Trainers, 7 Google Developer Experts\n Ta mission\n Concevoir et développer des pipelines de données robustes et scalables sur GCP\n Implémenter des solutions ETL/ELT avec dbt sur BigQuery, en mode ingénierie logicielle : versionné, testé, revu\n Orchestrer des workflows data avec Cloud Composer\n Mettre en place le monitoring, l'observabilité et la Data Quality des plateformes data\n Participer à la modernisation des architectures data de nos clients — et à l'intégration des services GenAI (Vertex AI) dans les pipelines de production\n Ton terrain de jeu\n Stack : Google Cloud (BigQuery, Cloud Storage, Dataflow, Cloud Composer), Python, SQL, dbt, Terraform\n SFEIR AI : un parcours dédié pour maîtriser l'IA générative et le coding agentique — écrire du dbt et du SQL complexe assisté par IA, ça se travaille\n Des sujets GenAI concrets : brancher Vertex AI et des LLMs sur des pipelines de production.\n Ce qu'on cherche chez toi\n 3 ans minimum d'expérience en tant que Data Engineer\n Une expérience professionnelle confirmée sur Google Cloud\n Un vrai niveau en Python et SQL — et l'envie d'écrire de la data comme on écrit du code\n Tu es passionné(e) par la Data et l'IA : tu fais de la veille, tu as des projets perso\n Ton évolution\n Un Engineering Manager dédié qui t'accompagne\n Une trajectoire claire : Lead Data Engineer → Data Architect\n Formation continue avec accès à Google Cloud Skills Boost et aux certifications\n Google Clou…",
+    "tags": [
+      "Data",
+      "CDI"
+    ],
+    "jobType": "CDI",
+    "postedAt": "2026-12-01T03:08:18.000Z",
+    "scrapedAt": "2026-12-01T05:28:29.817Z"
+  },
+  {
+    "id": "arbeitnow:data-engineer-experimentee-lille-295032",
+    "externalId": "data-engineer-experimentee-lille-295032",
+    "source": "arbeitnow",
+    "title": "Data Engineer expérimenté(e)",
+    "company": "SFEIR",
+    "location": "Lille",
+    "remote": false,
+    "url": "https://www.arbeitnow.fr/jobs/companies/sfeir/data-engineer-experimentee-lille-295032",
+    "description": "LILLE | AI-Native Group 🤖\n Sharp Tech. Real Impact.\n 🧠 Ce qu'on recherche chez toi\nTu n'as pas peur de :\n- Architecturer des pipelines data robustes avec Python, SQL, dbt et Airflow ;\n- Jongler entre BigQuery, Snowflake, Databricks et les outils MLOps ;\n- Penser Data Quality, gouvernance, orchestration et optimisation de coûts ;\n- Transformer la donnée brute en insights business qui comptent ;\n- Expérimenter avec l'IA générative pour révolutionner tes workflows data.\nTu veux comprendre comment ça marche, pas juste faire tourner des scripts.\n 🛠️ Les projets sur lesquels tu pourrais t'amuser\n- Construire des plateformes MLOps complètes sur Google Cloud ou Azure ;\n- Créer des algorithmes de machine learning pour optimiser les campagnes retail ;\n- Développer des pipelines temps réel pour le pilotage business de grands groupes ;\n- Intégrer l'IA générative dans tes workflows data pour automatiser et accélérer ;\n- Concevoir des architectures data cloud-native scalables.\nBref, du concret, pas des ETL qui finissent par planter en prod.\n 🤜🤛 Pourquoi nous rejoindre ?\n Management technique : ton Engineering Manager code aussi, sur de vrais projets clients.\n Recrutement exigeant : nos tests \"PlayOffs\" te positionnent expert·e dès ta première mission — et fixent ton salaire sur tes skills réels ( le process ).\n Apprentissage à fond : SFEIR Institute, 15 ans avec Google Cloud (Partner of the Year), AWS, Microsoft, Databricks, Snowflake… certifs et labs inclus.\n Culture libre : agile, décentralisée, sans chichis.\n Communauté qui vit : événements tech chaque semaine, 71 groupes thématiques, cercles engagés (Inclusivité, Green IT…).\n Ta trajectoire, ton choix : IC, management, Trainer, Speaker, Évaluateur·trice PlayOffs, Comité carrière annuel.\n L'après SFEIR : 83 % de nos alumni filent dans des boîtes où la tech compte.\n 💰 Combien tu vas gagner chez SFEIR ?\nÀ l’issue des PlayOffs, nos tests techniques, on sera en mesure de déterminer tes compétences, et surtout ton potentiel…",
+    "tags": [
+      "Data",
+      "CDI"
+    ],
+    "jobType": "CDI",
+    "postedAt": "2026-12-01T03:08:18.000Z",
+    "scrapedAt": "2026-12-01T05:28:29.817Z"
+  },
+  {
+    "id": "arbeitnow:data-engineer-confirmee-lille-214503",
+    "externalId": "data-engineer-confirmee-lille-214503",
+    "source": "arbeitnow",
+    "title": "Data Engineer Confirmé(e)",
+    "company": "SFEIR",
+    "location": "Lille",
+    "remote": false,
+    "url": "https://www.arbeitnow.fr/jobs/companies/sfeir/data-engineer-confirmee-lille-214503",
+    "description": "LILLE | AI-Native Group 🤖\nSharp Tech. Real Impact.\n 🧠 Ce qu'on recherche chez toi\n Tu n'as pas peur de :\n- Construire des pipelines data solides avec Python, SQL, FastAPI, Apache Spark…;\n- Maîtriser BigQuery, Dataflow, Composer et l'écosystème Google Cloud ;\n- Penser architecture data, monitoring, optimisation et scalabilité ;\n- Migrer des stacks legacy vers le cloud sans casser la prod ;\n- Expérimenter avec l'IA générative pour booster tes workflows data.\n Tu veux comprendre les enjeux business, pas juste faire tourner des ETL.\n 🛠️ Les projets sur lesquels tu pourrais t'amuser\n - Développer des applications de pilotage retail avec impact business direct ;\n- Migrer des infrastructures Hadoop vers Google Cloud en mode Lift & Shift ;\n- Créer des algorithmes ML temps réel pour optimiser la supply chain ;\n- Construire des dashboards Looker Studio qui changent la donne ;\n- Orchestrer des workflows complexes avec Airflow et Terraform.\n Bref, du concret, pas des PoC qui finissent au placard.\n 🤜🤛 Pourquoi nous rejoindre ?\n Management technique : ton Engineering Manager code aussi, sur de vrais projets clients.\n Recrutement exigeant : nos tests \"PlayOffs\" te positionnent expert·e dès ta première mission — et fixent ton salaire sur tes skills réels (le process).\n Apprentissage à fond : SFEIR Institute, 15 ans avec Google Cloud (Partner of the Year), AWS, Microsoft, Databricks, Snowflake… certifs et labs inclus.\n Culture libre : agile, décentralisée, sans chichis.\n Communauté qui vit : événements tech chaque semaine, 71 groupes thématiques, cercles engagés (Inclusivité, Green IT…).\n Ta trajectoire, ton choix : IC, management, Trainer, Speaker, Évaluateur·trice PlayOffs, Comité carrière annuel.\n L'après SFEIR : 83 % de nos alumni filent dans des boîtes où la tech compte.\n 💰 Combien tu vas gagner chez SFEIR ?\n À l’issue des PlayOffs, nos tests techniques, on sera en mesure de déterminer tes compétences, et surtout ton potentiel afin de te proposer une rémunération adaptée…",
+    "tags": [
+      "Data",
+      "CDI"
+    ],
+    "jobType": "CDI",
+    "postedAt": "2026-12-01T03:08:18.000Z",
+    "scrapedAt": "2026-12-01T05:28:29.817Z"
+  },
+  {
+    "id": "arbeitnow:data-engineer-b-toulouse-448368",
+    "externalId": "data-engineer-b-toulouse-448368",
+    "source": "arbeitnow",
+    "title": "Data Engineer (F/H/NB)",
+    "company": "SFEIR",
+    "location": "Toulouse",
+    "remote": false,
+    "url": "https://www.arbeitnow.fr/jobs/companies/sfeir/data-engineer-b-toulouse-448368",
+    "description": "SFEIR est un cabinet d'expertise technologique spécialisé dans la conception, l'architecture et l'industrialisation de solutions numériques sur-mesure. Nous accompagnons les organisations dans leurs transformations les plus complexes en combinant la rigueur du Software Craftsmanship avec la maîtrise des technologies d'avenir. Convaincus que la souveraineté numérique est un enjeu stratégique majeur, nous concevons des architectures sécurisées, performantes et indépendantes, portées par des partenariats solides avec des acteurs clés comme SENS et Scaleway . Acteur de référence sur l'intelligence artificielle, nous faisons évoluer les standards d'ingénierie modernes. À travers notre plateforme GenAI RAISE et notre statut de partenaire Anthropic Preferred (au sein du Claude Partner Network ), nous plaçons le Context Engineering et l'IA générative au cœur de nos pratiques.\n Nos chiffres clés :\n 950 consultants passionnés par la tech et augmentés par l’IA\n 8 agences en France, au Luxembourg et en Belgique\n Partenaire Anthropic Select au sein du Claude Partner Network\n 15 ans de partenariat avec Google Cloud, AWS, Microsoft, Databricks, Confluent...\n +5000 personnes formées par an via le SFEIR Institute\n Rejoindre SFEIR, c'est intégrer un collectif où la culture technique prévaut. Nous offrons des trajectoires de carrière dédiées aux experts ( Individual Contributor / IC ), te permettant de progresser en haute maîtrise technique sans devoir basculer vers du management organisationnel. Nous intégrons l'IA à nos propres pratiques d'ingénierie (utilisation quotidienne de RAISE et Claude Code) pour automatiser les tâches répétitives et concentrer nos efforts sur la conception d'architectures résilientes.\n ▪️ À propos de la mission\n Pour accompagner la forte croissance de notre collectif Sud-Ouest, nous recherchons notre futur Data Engineer confirmé (F/H/NB). Au cœur de nos projets clients les plus ambitieux, ton objectif principal sera de donner de la valeur à la donnée et d'…",
+    "tags": [
+      "Data",
+      "CDI"
+    ],
+    "jobType": "CDI",
+    "postedAt": "2026-12-01T03:08:18.000Z",
+    "scrapedAt": "2026-12-01T05:28:29.817Z"
   }
 ]

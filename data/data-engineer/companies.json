@@ -1,5 +1,38 @@
 [
   {
+    "company": "SFEIR",
+    "jobCount": 10,
+    "sources": [
+      "arbeitnow"
+    ],
+    "locations": [
+      "Rennes",
+      "Niort",
+      "Nantes",
+      "Paris",
+      "Lille",
+      "Toulouse",
+      "Strasbourg"
+    ],
+    "sampleTitles": [
+      "Senior Data Engineer (F/H) - Rennes",
+      "Senior Data Engineer (F/H) - Niort",
+      "Senior Data Engineer (F/H) - Nantes",
+      "Lead Data Engineer GCP",
+      "Data Engineer GCP",
+      "Data Engineer expérimenté(e)",
+      "Data Engineer Confirmé(e)",
+      "Data Engineer (F/H/NB)"
+    ],
+    "officialUrls": [
+      "https://www.arbeitnow.fr/jobs/companies/sfeir/senior-data-engineer-f-h-rennes-272502",
+      "https://www.arbeitnow.fr/jobs/companies/sfeir/senior-data-engineer-f-h-niort-52759",
+      "https://www.arbeitnow.fr/jobs/companies/sfeir/senior-data-engineer-f-h-nantes-471627",
+      "https://www.arbeitnow.fr/jobs/companies/sfeir/lead-data-engineer-gcp-paris-388809",
+      "https://www.arbeitnow.fr/jobs/companies/sfeir/data-engineer-gcp-paris-170718"
+    ]
+  },
+  {
     "company": "Anthropic",
     "jobCount": 6,
     "sources": [
@@ -278,7 +311,7 @@
       "greenhouse"
     ],
     "locations": [
-      "New York",
+      "New York or San Francisco",
       "Toronto"
     ],
     "sampleTitles": [
@@ -286,7 +319,7 @@
       "Staff Software Engineer, Risk Data Engineering"
     ],
     "officialUrls": [
-      "https://stripe.com/jobs/search?gh_jid=8415333",
+      "https://stripe.com/jobs/search?gh_jid=8430938",
       "https://stripe.com/jobs/search?gh_jid=8112043"
     ]
   },
@@ -328,35 +361,35 @@
     ]
   },
   {
-    "company": "Dandy",
-    "jobCount": 1,
-    "sources": [
-      "jobicy"
-    ],
-    "locations": [
-      "Canada"
-    ],
-    "sampleTitles": [
-      "Senior Data Engineer - Data Infra (Ontario, Canada)"
-    ],
-    "officialUrls": [
-      "https://jobicy.com/jobs/158115-senior-data-engineer-data-infra-ontario-canada"
-    ]
-  },
-  {
-    "company": "Doctolib",
+    "company": "Athora Netherlands",
     "jobCount": 1,
     "sources": [
       "arbeitnow"
     ],
     "locations": [
-      "Paris"
+      "Amsterdam, Noord-Holland, Nederland"
     ],
     "sampleTitles": [
-      "Senior/Staff Data Engineer (x/f/m)"
+      "Azure Data Platform Engineer"
     ],
     "officialUrls": [
-      "https://www.arbeitnow.fr/jobs/companies/doctolib/senior-staff-data-engineer-levallois-perret-203374"
+      "https://www.arbeitnow.nl/jobs/companies/athora-netherlands/azure-data-platform-engineer-amsterdam-113054"
+    ]
+  },
+  {
+    "company": "Datasnipper",
+    "jobCount": 1,
+    "sources": [
+      "arbeitnow"
+    ],
+    "locations": [
+      "Amsterdam"
+    ],
+    "sampleTitles": [
+      "Senior Data Engineer"
+    ],
+    "officialUrls": [
+      "https://www.arbeitnow.nl/jobs/companies/datasnipper/senior-data-engineer-amsterdam-358318"
     ]
   },
   {
@@ -392,19 +425,19 @@
     ]
   },
   {
-    "company": "MicroHarvest",
+    "company": "Jobgether",
     "jobCount": 1,
     "sources": [
       "arbeitnow"
     ],
     "locations": [
-      "Hamburg"
+      "Germany"
     ],
     "sampleTitles": [
-      "Bioprocess Data Engineer"
+      "AI/Data Engineer"
     ],
     "officialUrls": [
-      "https://www.arbeitnow.com/jobs/companies/microharvest/bioprocess-data-engineer-hamburg-366232"
+      "https://www.arbeitnow.com/jobs/companies/jobgether/ai-data-engineer-germany-212042"
     ]
   },
   {
@@ -488,19 +521,19 @@
     ]
   },
   {
-    "company": "Thermeleon B.V.",
+    "company": "SumUp",
     "jobCount": 1,
     "sources": [
       "arbeitnow"
     ],
     "locations": [
-      "Rotterdam"
+      "Berlin, Germany"
     ],
     "sampleTitles": [
-      "Senior Data Engineer"
+      "Data Platform Engineer (Mid-Level)"
     ],
     "officialUrls": [
-      "https://www.arbeitnow.nl/jobs/companies/thermeleon-bv/senior-data-engineer-rotterdam-308115"
+      "https://www.arbeitnow.com/jobs/companies/sumup/data-platform-engineer-mid-level-berlin-107330"
     ]
   }
 ]
