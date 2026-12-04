@@ -1,7 +1,7 @@
 {
-  "lastRunAt": "2026-12-04T14:16:15.200Z",
-  "durationMs": 42458,
-  "totalJobs": 3070,
+  "lastRunAt": "2026-12-04T22:18:24.342Z",
+  "durationMs": 42059,
+  "totalJobs": 2979,
   "sources": [
     {
       "source": "remotive",
@@ -25,13 +25,13 @@
     },
     {
       "source": "greenhouse",
-      "fetched": 1973,
-      "kept": 1973
+      "fetched": 1976,
+      "kept": 1976
     },
     {
       "source": "workday",
-      "fetched": 300,
-      "kept": 300
+      "fetched": 206,
+      "kept": 206
     },
     {
       "source": "lever",
