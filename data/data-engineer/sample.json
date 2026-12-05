@@ -1,19 +1,75 @@
 [
   {
-    "id": "arbeitnow:data-engineer-h-f-169945",
-    "externalId": "data-engineer-h-f-169945",
+    "id": "arbeitnow:senior-data-engineer-data-platform-london-43656",
+    "externalId": "senior-data-engineer-data-platform-london-43656",
     "source": "arbeitnow",
-    "title": "Data Engineer H/F",
-    "company": "capco",
+    "title": "Senior Data Engineer - Data Platform",
+    "company": "Spotify",
+    "location": "London",
+    "remote": false,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/spotify/senior-data-engineer-data-platform-london-43656",
+    "description": "The Platform team creates the technology that enables Spotify to learn quickly and scale easily, enabling rapid growth in our users and our business around the globe. Spanning many disciplines, we work to make the business work; creating the infrastructure, tooling, frameworks, and capabilities needed to welcome a billion customers.\n The Data Platform team develops and maintains the infrastructure that supports Spotify’s data ecosystem. Within Data Platform, the Data Collection product area builds infrastructure that makes it easier to collect and consume data at scale. You’ll join a team focused on making user behaviour data seamless and reliable for data teams across Spotify.\n What You'll Do\n Collaborate with product and engineering teams to build and support critical data infrastructure and datasets.\n Build systems that collect and process user behaviour data at scale.\n Help power Spotify’s personalization and recommendation systems, as well as the tools teams use to build and test new features.\n Design and evolve data architectures that support high data volumes and a broad range of internal users.\n Improve the reliability, scalability, and usability of our data infrastructure.\n Work across disciplines to solve complex data challenges and make an impact across Spotify.\n Who You Are\n You are an experienced Data Engineer, and proficient in backend development using Java.\n You are comfortable working with large-scale datasets using SQL and platforms such as BigQuery.\n You have experience with JVM-based data processing frameworks such as Flink, Beam, Dataflow, or Spark.\n You are familiar with DevOps practices, cloud infrastructure, containerized applications, and Kubernetes fundamentals.\n You have experience with data modeling and schema design.\n You care about high-quality code and engineering practices such as continuous delivery and automated testing.\n You value experimentation, iterative development, and collaborative software development practices.\n You are co…",
+    "tags": [
+      "Platform",
+      "Permanent"
+    ],
+    "jobType": "Permanent",
+    "postedAt": "2026-12-05T03:07:27.000Z",
+    "scrapedAt": "2026-12-05T05:50:59.653Z"
+  },
+  {
+    "id": "arbeitnow:senior-data-platform-engineer-77860",
+    "externalId": "senior-data-platform-engineer-77860",
+    "source": "arbeitnow",
+    "title": "Senior Data Platform Engineer",
+    "company": "shifttechnology",
     "location": "Unknown",
     "remote": false,
-    "url": "https://www.arbeitnow.fr/jobs/companies/capco/data-engineer-h-f-169945",
-    "description": "<p></p>\n<p data-pm-slice=\"1 1 []\">Capco France recherche des <strong>Data Engineers</strong> pour accompagner les acteurs majeurs des services financiers dans la conception et la mise en œuvre de plateformes et solutions data modernes, robustes et évolutives.</p>\n<p>Au sein de notre Practice <strong>Data &amp; Analytics</strong>, vous interviendrez sur des projets de transformation à fort impact, de la conception des architectures et pipelines de données jusqu’à leur mise en production et leur optimisation.</p>\n<h2><strong>Ce que vous ferez</strong></h2>\n<p></p>\n<ul>\n<li>Concevoir, développer et maintenir des pipelines de données robustes et évolutifs permettant d’ingérer, transformer et mettre à disposition des données issues de sources multiples.</li>\n<li>Participer à la conception et à l’évolution d’architectures data modernes, notamment dans des environnements Cloud, en tenant compte des enjeux de performance, de sécurité et de scalabilité.</li>\n<li>Garantir la qualité, la fiabilité et l’observabilité des données grâce à des pratiques de tests, monitoring, documentation et automatisation.</li>\n<li>Collaborer avec les équipes Data, Cloud, Architecture et métiers afin de transformer les besoins fonctionnels en solutions techniques performantes et maintenables.</li>\n<li>Utiliser de manière responsable les outils d’IA et d’automatisation approuvés pour accélérer le développement, les tests, la documentation ou l’analyse des incidents, avec revue humaine et respect des standards de sécurité et de gouvernance</li>\n</ul>\n<p></p>\n<h2><strong>Ce que nous recherchons</strong></h2>\n<ul>\n<li>Une expérience significative en <strong>Data Engineering, minimum 5 ans</strong>, avec une bonne maîtrise de Python et SQL et une expérience dans la conception de pipelines de données.</li>\n<li>Une expérience des technologies et architectures data modernes, ainsi que d’au moins un environnement Cloud tel qu’AWS, Azure ou GCP.</li>\n<li>Une bonne compréhension des problématiques de modél…",
+    "url": "https://www.arbeitnow.fr/jobs/companies/shifttechnology/senior-data-platform-engineer-77860",
+    "description": "<div class=\"content-intro\"><p><span style=\"font-size: 12pt; font-family: arial, helvetica, sans-serif;\">Shift delivers AI agents that transform insurers' most critical work. By combining deep industry expertise and unmatched data resources, Shift provides proven results that have earned the trust of hundreds of the world's leading insurers. Our insurance-grade AI is accurate, explainable, and secure—empowering human experts to move with unmatched speed, total confidence, and a renewed focus on the people they serve.</span></p>\n<p>&nbsp;</p>\n<p><video poster=\"https://8595762.fs1.hubspotusercontent-na1.net/hubfs/8595762/2026%20Website%20Refresh/2026%20Shift%20Brand%20Video/thumbnail-violet.jpg\" controls=\"controls\" width=\"300\" height=\"150\">\n&nbsp;&nbsp;<source src=\"https://8595762.fs1.hubspotusercontent-na1.net/hubfs/8595762/2026%20Website%20Refresh/2026%20Shift%20Brand%20Video/2026%20Shift%20Brand%20Video%20(English).mp4\" type=\"video/mp4\">\n&nbsp;&nbsp;Your browser does not support the video tag.</video></p>\n<p><span style=\"font-size: 12pt; font-family: arial, helvetica, sans-serif;\">Our culture is built on innovation, trust, and a drive to transform the insurance industry through our SaaS platform. We come from more than 50 different countries and cultures and together we are creating the future of insurance.</span></p>\n<p><span style=\"font-family: arial, helvetica, sans-serif;\">Learn more at <a href=\"http://www.shift-technology.com\" target=\"_blank\">www.shift-technology.com</a></span></p>\n<p>&nbsp;</p></div><h2><strong>About the Position</strong></h2>\n<p>Our Data Platform team builds and runs the foundations that our data engineers and data scientists rely on, from the infrastructure and tools to the governance that keeps data trustworthy. As a Senior Data Platform Engineer, you will set the approach for new platform challenges, including how we scale data mesh and make data easy to find, use, and share safely. You will work across teams with data scientists, product…",
     "tags": [
-      "Tech & Engineering"
+      "Technology - Software Engineering",
+      "Infrastructure",
+      "and Security"
     ],
-    "postedAt": "2026-12-04T15:55:25.000Z",
-    "scrapedAt": "2026-12-04T22:18:25.180Z"
+    "postedAt": "2026-12-05T00:55:21.000Z",
+    "scrapedAt": "2026-12-05T05:50:59.653Z"
+  },
+  {
+    "id": "arbeitnow:senior-data-engineer-databricks-spark-283629",
+    "externalId": "senior-data-engineer-databricks-spark-283629",
+    "source": "arbeitnow",
+    "title": "Senior Data Engineer - Databricks & Spark",
+    "company": "shifttechnology",
+    "location": "Unknown",
+    "remote": false,
+    "url": "https://www.arbeitnow.fr/jobs/companies/shifttechnology/senior-data-engineer-databricks-spark-283629",
+    "description": "<div class=\"content-intro\"><p><span style=\"font-size: 12pt; font-family: arial, helvetica, sans-serif;\">Shift delivers AI agents that transform insurers' most critical work. By combining deep industry expertise and unmatched data resources, Shift provides proven results that have earned the trust of hundreds of the world's leading insurers. Our insurance-grade AI is accurate, explainable, and secure—empowering human experts to move with unmatched speed, total confidence, and a renewed focus on the people they serve.</span></p>\n<p>&nbsp;</p>\n<p><video poster=\"https://8595762.fs1.hubspotusercontent-na1.net/hubfs/8595762/2026%20Website%20Refresh/2026%20Shift%20Brand%20Video/thumbnail-violet.jpg\" controls=\"controls\" width=\"300\" height=\"150\">\n&nbsp;&nbsp;<source src=\"https://8595762.fs1.hubspotusercontent-na1.net/hubfs/8595762/2026%20Website%20Refresh/2026%20Shift%20Brand%20Video/2026%20Shift%20Brand%20Video%20(English).mp4\" type=\"video/mp4\">\n&nbsp;&nbsp;Your browser does not support the video tag.</video></p>\n<p><span style=\"font-size: 12pt; font-family: arial, helvetica, sans-serif;\">Our culture is built on innovation, trust, and a drive to transform the insurance industry through our SaaS platform. We come from more than 50 different countries and cultures and together we are creating the future of insurance.</span></p>\n<p><span style=\"font-family: arial, helvetica, sans-serif;\">Learn more at <a href=\"http://www.shift-technology.com\" target=\"_blank\">www.shift-technology.com</a></span></p>\n<p>&nbsp;</p></div><h2><strong>About the Position</strong></h2>\n<p>We are looking for an experienced, hands-on Senior Data Engineer, someone who is passionate about building data systems that are fast, reliable, and trusted at scale, and who takes pride in owning their work from design to production.</p>\n<p>This is a high-impact role at the heart of Shift's US healthcare claims platform. Health insurers receive millions of claims, and some contain errors or fraudulent billing patter…",
+    "tags": [
+      "Technology - Software Engineering",
+      "Infrastructure",
+      "and Security"
+    ],
+    "postedAt": "2026-12-05T00:55:21.000Z",
+    "scrapedAt": "2026-12-05T05:50:59.653Z"
+  },
+  {
+    "id": "arbeitnow:engineering-manager-data-engineering-paris-61138",
+    "externalId": "engineering-manager-data-engineering-paris-61138",
+    "source": "arbeitnow",
+    "title": "Engineering Manager - Data Engineering - Paris",
+    "company": "shifttechnology",
+    "location": "Unknown",
+    "remote": false,
+    "url": "https://www.arbeitnow.fr/jobs/companies/shifttechnology/engineering-manager-data-engineering-paris-61138",
+    "description": "<div class=\"content-intro\"><p><span style=\"font-size: 12pt; font-family: arial, helvetica, sans-serif;\">Shift delivers AI agents that transform insurers' most critical work. By combining deep industry expertise and unmatched data resources, Shift provides proven results that have earned the trust of hundreds of the world's leading insurers. Our insurance-grade AI is accurate, explainable, and secure—empowering human experts to move with unmatched speed, total confidence, and a renewed focus on the people they serve.</span></p>\n<p>&nbsp;</p>\n<p><video poster=\"https://8595762.fs1.hubspotusercontent-na1.net/hubfs/8595762/2026%20Website%20Refresh/2026%20Shift%20Brand%20Video/thumbnail-violet.jpg\" controls=\"controls\" width=\"300\" height=\"150\">\n&nbsp;&nbsp;<source src=\"https://8595762.fs1.hubspotusercontent-na1.net/hubfs/8595762/2026%20Website%20Refresh/2026%20Shift%20Brand%20Video/2026%20Shift%20Brand%20Video%20(English).mp4\" type=\"video/mp4\">\n&nbsp;&nbsp;Your browser does not support the video tag.</video></p>\n<p><span style=\"font-size: 12pt; font-family: arial, helvetica, sans-serif;\">Our culture is built on innovation, trust, and a drive to transform the insurance industry through our SaaS platform. We come from more than 50 different countries and cultures and together we are creating the future of insurance.</span></p>\n<p><span style=\"font-family: arial, helvetica, sans-serif;\">Learn more at <a href=\"http://www.shift-technology.com\" target=\"_blank\">www.shift-technology.com</a></span></p>\n<p>&nbsp;</p></div><h2><strong>About the Position</strong></h2>\n<p>Our Data Platform is being restarted, and this is a chance for the new Engineering Manager to shape it from the start.&nbsp;</p>\n<p>As Engineering Manager in Paris, you will lead a small, very collaborative team of 4 people, including Software and Data Engineers. You will act as a technical manager, balancing architecture, critical technical choices, and hands-on work, while helping engineers grow and building your o…",
+    "tags": [
+      "Technology - Software Engineering",
+      "Infrastructure",
+      "and Security"
+    ],
+    "postedAt": "2026-12-05T00:55:21.000Z",
+    "scrapedAt": "2026-12-05T05:50:59.653Z"
   },
   {
     "id": "arbeitnow:data-engineer-analyst-218518",
@@ -29,7 +85,7 @@
       "Data & Analytics"
     ],
     "postedAt": "2026-12-04T15:55:25.000Z",
-    "scrapedAt": "2026-12-04T22:18:25.180Z"
+    "scrapedAt": "2026-12-05T05:50:59.653Z"
   },
   {
     "id": "greenhouse:lyft-8971624002",
@@ -45,84 +101,7 @@
       "Corporate Engineering & IT"
     ],
     "postedAt": "2026-12-04T15:26:20.000Z",
-    "scrapedAt": "2026-12-04T22:18:25.740Z"
-  },
-  {
-    "id": "arbeitnow:ai-data-engineer-6-to-12-months-contract-veldhoven-482975",
-    "externalId": "ai-data-engineer-6-to-12-months-contract-veldhoven-482975",
-    "source": "arbeitnow",
-    "title": "AI Data Engineer - 6 to 12 Months Contract",
-    "company": "Belmont Lavan Ltd",
-    "location": "Veldhoven, Netherlands",
-    "remote": false,
-    "url": "https://www.arbeitnow.nl/jobs/companies/belmont-lavan-ltd/ai-data-engineer-6-to-12-months-contract-veldhoven-482975",
-    "description": "We are looking for an experienced Data Engineer with a strong focus on data governance. The role combines hands-on data engineering (around 60%) with data governance (around 40%). You will own enterprise data sources end to end, from ingestion and transformation through to production deployment, monitoring and documentation.\n This role suits someone who is governance-minded, works independently, and is comfortable representing the team to senior IT and business stakeholders.\n Requirements\n Build and maintain Databricks/Azure data pipelines using a Bronze/Silver/Gold (medallion) architecture. Own enterprise data sources end to end: ingestion, transformation, deployment, monitoring and documentation. Take datasets through internal trusted-dataset certification, including data contracts and data catalogue administration. Define authorisation models together with data owners, architects and security stakeholders. Take ownership of production incidents, security alerts and cloud-policy compliance. Represent the team towards engineering, governance, IT and business stakeholders. Must-have skills\n Databricks Microsoft Azure: Azure Data Factory, Azure SQL, Key Vault and Azure DevOps Strong Python Delta/Lakehouse architecture Incremental data processing and change-data handling Strong enterprise data governance experience: dataset certification, data contracts, data ownership and data classification Experience with data catalogue tooling (e.g. Collibra) Working knowledge of SAP/HANA data landscapes and syncing them to cloud platforms Proven production-grade data engineering experience Able to manage both technical delivery and governance approvals independently Nice to have\n PII detection and redaction Unit and integration test automation Pipeline monitoring and observability (e.g. Grafana) Document extraction tooling for unstructured data Dutch language skills Find more English Speaking Jobs in Netherlands on Arbeitnow",
-    "tags": [
-      "Information Technology",
-      "Information Technology and Services",
-      "Contract",
-      "mid-senior"
-    ],
-    "jobType": "Contract",
-    "postedAt": "2026-12-04T07:20:13.000Z",
-    "scrapedAt": "2026-12-04T22:18:25.180Z"
-  },
-  {
-    "id": "arbeitnow:junior-data-engineer-utrecht-217872",
-    "externalId": "junior-data-engineer-utrecht-217872",
-    "source": "arbeitnow",
-    "title": "Junior Data Engineer",
-    "company": "IG&H",
-    "location": "Utrecht, Utrecht, Nederland",
-    "remote": false,
-    "url": "https://www.arbeitnow.nl/jobs/companies/igh/junior-data-engineer-utrecht-217872",
-    "description": "Bij IG&H helpen we onze klanten om voorop te blijven lopen in hun markt. Dat doen we door slimme technologie, data en consultancy te combineren in een wereld die continu verandert. We werken samen, doorbreken silo’s en bouwen oplossingen waar organisaties écht verder mee komen. Sta jij aan het begin van je carrière als Data Engineer en wil je hieraan bijdragen? Dan maken we graag kennis met je.\n We zijn op zoek naar een Data Engineer om datagedreven producten te ontwerpen, te bouwen en een nieuwe databackbone te creëren voor onze data science-projecten. De Data Engineer zal de lead nemen om onze klanten naar het volgende niveau van datahandling en data-automatiseringsmogelijkheden te brengen. Verder zal je (technische) leiderschapsvaardigheden, ervaring en visie toepassen om efficiënte datatoepassingen te creëren.\n Wij zoeken iemand die:\n Onder begeleiding meewerkt aan het ontwerpen en bouwen van herbruikbare datamodellen en data-oplossingen\n Datapijplijnen ontwikkelt of onderhoudt (zoals ETL/ELT-processen) en meewerkt aan het opzetten van data lakes en data warehouses\n Interesse heeft in het toepassen van analysemethoden en deze stap voor stap in de praktijk leert gebruiken\n Wil leren werken met cloudinfrastructuur en bijbehorende data-platformen\n Zich wil ontwikkelen binnen een commercieel gerichte en/of consultingomgeving\n Graag samenwerkt in teamverband met collega’s met verschillende expertises\n Zich prettig voelt in een omgeving met gemotiveerde mensen die samen streven naar hoge kwaliteit voor klanten\n Over het Data & AI team\n Wij helpen onze klanten innoveren en gebruikmaken van de nieuwste data- en AI-technologie. Het Data & AI-team bestaat uit 30 data-experts (Data Scientisten, Analisten en Consultants) die nauw samenwerken met de 30 engineers in ons Technology-team en nog eens 20 datawetenschappers bij de zusterbedrijven van IG&H. Het team levert data science en analytische projecten en heeft in de afgelopen twee jaar meer dan 40 (Gen)AI-projecten gereal…",
-    "tags": [
-      "Data & AI",
-      "Entry",
-      "fulltime fixed term"
-    ],
-    "jobType": "Entry",
-    "postedAt": "2026-12-04T06:31:12.000Z",
-    "scrapedAt": "2026-12-04T22:18:25.180Z"
-  },
-  {
-    "id": "arbeitnow:senior-data-engineer-utrecht-397531",
-    "externalId": "senior-data-engineer-utrecht-397531",
-    "source": "arbeitnow",
-    "title": "Senior Data Engineer",
-    "company": "IG&H",
-    "location": "Utrecht, Utrecht, Nederland",
-    "remote": false,
-    "url": "https://www.arbeitnow.nl/jobs/companies/igh/senior-data-engineer-utrecht-397531",
-    "description": "Bij IG&H helpen we onze klanten om koplopers in hun markt te worden door de business technology expert te zijn waarop ze kunnen vertrouwen in de voortdurend veranderende digitale wereld. We doorbreken silo’s en brengen consultingvaardigheden samen met diepgaande expertise in data, technologie en organisatieverandering om organisaties succesvol te transformeren.\n Wil jij verantwoordelijkheid dragen voor complexe dataplatformen, technische richting bepalen binnen projecten en klanten helpen bij het vertalen van data-architectuur naar schaalbare oplossingen?\n Dan is deze Senior Data Engineer positie iets voor jou.\n We zijn op zoek naar een Senior Data Engineer om datagedreven producten te ontwerpen, te bouwen en richting te geven aan een schaalbare en toekomstbestendige data backbone voor onze data science- en analytics-projecten. De Senior Data Engineer neemt een leidende rol in het naar een hoger niveau brengen van de data-architectuur, datahandling en data-automatiseringsmogelijkheden van onze klanten. Daarnaast pas je jouw technische leiderschap, ervaring en visie toe om robuuste, efficiënte en herbruikbare data-oplossingen te realiseren en collega’s hierin mee te nemen.\n Wij zoeken iemand die:\n De lead neemt in het ontwerpen, bouwen en bewaken van herbruikbare datamodellen en data-architecturen.\n Complexe datapijplijnen ontwikkelt, waaronder ETL/ELT-processen\n Data lakes en data warehouses ontwerpt en optimaliseert.\n Analysemethoden en data science-oplossingen operationaliseert en vertaalt naar productieklare toepassingen.\n De benodigde cloudinfrastructuur ontwerpt, inricht en beheert, inclusief aandacht voor performance, security en schaalbaarheid.\n Ervaring heeft met werken in een commercieel gerichte en/of consulting organisatie en klanten kan adviseren op strategisch en technisch niveau.\n Graag werkt in een teamsetting met collega’s met verschillende vaardigheden en actief bijdraagt aan kennisdeling en coaching.\n Zich thuis voelt in een omgeving met zeer gemo…",
-    "tags": [
-      "Data & AI",
-      "Experienced",
-      "fulltime permanent"
-    ],
-    "jobType": "Experienced",
-    "postedAt": "2026-12-04T06:31:12.000Z",
-    "scrapedAt": "2026-12-04T22:18:25.180Z"
-  },
-  {
-    "id": "arbeitnow:medior-data-engineer-utrecht-137954",
-    "externalId": "medior-data-engineer-utrecht-137954",
-    "source": "arbeitnow",
-    "title": "Medior Data Engineer",
-    "company": "IG&H",
-    "location": "Utrecht, Utrecht, Nederland",
-    "remote": false,
-    "url": "https://www.arbeitnow.nl/jobs/companies/igh/medior-data-engineer-utrecht-137954",
-    "description": "Bij IG&H helpen we onze klanten om koplopers in hun markt te worden door de business technology expert te zijn waarop ze kunnen vertrouwen in de voortdurend veranderende digitale wereld. We doorbreken silo’s en brengen consultingvaardigheden samen met diepgaande expertise in data, technologie en organisatieverandering om organisaties succesvol te transformeren. Wil jij hierin de lead nemen als Data Engineer?\n We zijn op zoek naar een Data Engineer om datagedreven producten te ontwerpen, te bouwen en een nieuwe databackbone te creëren voor onze data science-projecten. De Data Engineer zal de lead nemen om onze klanten naar het volgende niveau van datahandling en data-automatiseringsmogelijkheden te brengen. Verder zal je (technische) leiderschapsvaardigheden, ervaring en visie toepassen om efficiënte datatoepassingen te creëren.\n Wij zoeken iemand die:\n De lead neemt in het ontwerpen en bouwen van herbruikbare datamodellen en -oplossingen.\n Datapijplijnen ontwikkelt, inclusief ETL-processen, en data lakes en data warehouses opzet.\n Analysemethoden operationaliseert en toepast in de praktijk.\n De benodigde cloudinfrastructuur inricht en beheert.\n Gewend is om te werken in een commercieel gerichte en/of consulting organisatie.\n Graag werkt in een teamsetting met collega’s met verschillende vaardigheden.\n Zich thuis voelt in een omgeving met zeer gemotiveerde mensen die zich richten op het leveren van de hoogste kwaliteit aan klanten.\n Over het Data & AI team\n Wij helpen onze klanten innoveren en gebruikmaken van de nieuwste data- en AI-technologie. Het Data & AI-team bestaat uit 30 data-experts (Data Scientisten, Analisten en Consultants) die nauw samenwerken met de 30 engineers in ons Technology-team en nog eens 20 datawetenschappers bij de zusterbedrijven van IG&H. Het team levert data science en analytische projecten en heeft in de afgelopen twee jaar meer dan 40 (Gen)AI-projecten gerealiseerd voor onze klanten in Retail, Financial Services en Health.\n Wat breng je…",
-    "tags": [
-      "Data & AI",
-      "Mid",
-      "fulltime permanent"
-    ],
-    "jobType": "Mid",
-    "postedAt": "2026-12-04T06:31:12.000Z",
-    "scrapedAt": "2026-12-04T22:18:25.180Z"
+    "scrapedAt": "2026-12-05T05:51:00.207Z"
   },
   {
     "id": "greenhouse:stripe-8430938",
@@ -138,7 +117,7 @@
       "9001 Privy - R&D"
     ],
     "postedAt": "2026-11-30T23:42:46.000Z",
-    "scrapedAt": "2026-12-04T22:18:25.740Z"
+    "scrapedAt": "2026-12-05T05:51:00.207Z"
   },
   {
     "id": "greenhouse:twilio-8393933",
@@ -154,7 +133,7 @@
       "Engineering"
     ],
     "postedAt": "2026-11-26T07:20:26.000Z",
-    "scrapedAt": "2026-12-04T22:18:25.740Z"
+    "scrapedAt": "2026-12-05T05:51:00.207Z"
   },
   {
     "id": "greenhouse:discord-8942144002",
@@ -170,6 +149,22 @@
       "Data Science & Engineering"
     ],
     "postedAt": "2026-11-26T01:13:44.000Z",
-    "scrapedAt": "2026-12-04T22:18:25.740Z"
+    "scrapedAt": "2026-12-05T05:51:00.207Z"
+  },
+  {
+    "id": "greenhouse:cloudflare-8395358",
+    "externalId": "cloudflare:8395358",
+    "source": "greenhouse",
+    "title": "Senior Data Engineer, Cloudforce One",
+    "company": "Cloudflare",
+    "location": "Hybrid",
+    "remote": false,
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8395358?gh_jid=8395358",
+    "description": "About Us\n At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and accelerates any Internet application online without adding hardware, installing software, or changing a line of code. Internet properties powered by Cloudflare all have web traffic routed through its intelligent global network, which gets smarter with every request. As a result, they see significant improvement in performance and a decrease in spam and other attacks. Cloudflare was named to Entrepreneur Magazine’s Top Company Cultures list and ranked among the World’s Most Innovative Companies by Fast Company.\n At Cloudflare, we’re not looking for people who wait for a polished roadmap; we’re looking for the builders who see the cracks in the Internet that everyone else has simply learned to live with. We value candidates who have the instinct to spot a \"normalized\" problem and the AI-native curiosity to create a solution using the latest tools. Our culture is built on iteration, leveraging AI to ship faster today to make it better tomorrow, while ensuring that every improvement, no matter how small, is shared across the team to lift everyone up. If you’re the type of person who values curiosity over bureaucracy, and that AI is a partner in solving tough problems to keep the Internet moving forward, you’ll fit right in.\n Available Locations: London, UK\n About the role\n Cloudforce One is Cloudflare’s threat operations and research team, responsible for identifying and disrupting cyber threats ranging from sophisticated cyber criminal activity to nation-state sponsored advanced persistent threats (APTs). Members of Cloudforce One are at the helm of leveraging an incredibly vast and varied set of data points that only one of the world’s largest global networks can prov…",
+    "tags": [
+      "Security"
+    ],
+    "postedAt": "2026-11-17T21:48:13.000Z",
+    "scrapedAt": "2026-12-05T05:51:00.207Z"
   }
 ]
