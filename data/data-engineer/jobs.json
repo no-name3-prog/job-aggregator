@@ -1,23 +1,5 @@
 [
   {
-    "id": "arbeitnow:senior-finance-analytics-engineer-london-431129",
-    "externalId": "senior-finance-analytics-engineer-london-431129",
-    "source": "arbeitnow",
-    "title": "Senior Finance Analytics Engineer",
-    "company": "Zilch",
-    "location": "Zilch UK",
-    "remote": false,
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/zilch/senior-finance-analytics-engineer-london-431129",
-    "description": "Who we are:\n We're one of Europe's fastest-growing fintech companies – on a mission to create the world's most empowering way to pay.\n We launched the product in 2020 and achieved double unicorn status, valued at $2 billion, and since then have taken on more than 6 million customers.\n Our mission is to become the best way to pay for anything, anywhere and say goodbye to credit costs for everyone. This is huge. Want to join us?\n About the role. We’re looking for a Senior Finance Analytics Engineer to own the data behind our key KPIs and our regulatory and scheme reporting. It’s a hands-on, technical role in a lean Finance Data team: you’ll build the dbt models and pipelines behind these reports, make every number traceable to source, and prove it with reconciliations and tests. You’ll work closely with Finance colleagues, Engineering and Product.\n We foster a collaborative, inclusive, and dynamic work environment where creativity and data-driven decision-making are at the heart of everything we do. We offer exciting challenges, ample growth opportunities, and the chance to make a real impact in the fintech industry. If you’re passionate about innovation, automation, and analytics, Zilch is the place to advance your career.\n Day-to-day responsibilities. Modelling & Engineering: Design, build and maintain dbt models and SQL in Snowflake, following version control, peer review and change-management standards. Assess the impact of each change on reporting outputs prior to release.\n Automation & Monitoring: Automate recurring reporting runs and set up monitoring and alerting, so reports run reliably, failures are spotted early and manual effort keeps falling.\n KPI & Metrics Data: Own the data behind our key financial and operational KPIs. Define each metric in code, document its logic and owner, and make it traceable to source, so everyone reports the same number.\n Regulatory & Scheme Reporting: Build, run and maintain the data behind our regulatory returns, including FC…",
-    "tags": [
-      "Finance",
-      "Full Time"
-    ],
-    "jobType": "Full Time",
-    "postedAt": "2026-12-05T12:40:11.000Z",
-    "scrapedAt": "2026-12-05T15:08:35.853Z"
-  },
-  {
     "id": "jobicy:167556",
     "externalId": "167556",
     "source": "jobicy",
@@ -34,137 +16,7 @@
     ],
     "jobType": "Full-Time",
     "postedAt": "2026-12-05T11:44:29.000Z",
-    "scrapedAt": "2026-12-05T15:08:35.927Z"
-  },
-  {
-    "id": "jobicy:167504",
-    "externalId": "167504",
-    "source": "jobicy",
-    "title": "Lead Data Platform Engineer - SC cleared",
-    "company": "Aker Systems",
-    "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/12/4217a5a8c083-221.webp",
-    "location": "UK",
-    "remote": true,
-    "url": "https://jobicy.com/jobs/167504-lead-data-platform-engineer-sc-cleared",
-    "description": "Aker Systems was founded in 2017 by a team of experienced technology professionals who recognised an opportunity to provide highly secure enterprise data platforms to large organisations. We build and operate ground-breaking, ultra-secure, high performance, cloud-based data infrastructure for the enterprise. Our proprietary technology solutions drive performance and reduce costs while helping our clients to improve the management and sharing of data across their organisations.\n In 2024, Aker Systems won the Breakthrough Culture Awards highlighting growth companies putting culture first. In 2020 Aker Systems was recognised as a ‘One to Watch’ on the Sunday Times Tech Track. The Company was also recognised at the Thames Valley Tech Awards 2020; winning the Thames Valley Tech Company of the year, the Emerging Tech Company and High Growth Tech Business categories. We encourage people of all different backgrounds and identities to apply. We are committed to maintaining an inclusive, and supportive place for you to do your very best work.\n Lead Data Platform Engineer\n Location\n UK / Remote\n Clearance\n Depending on the client assignment, UK Government Security Check (SC) clearance may be required . Where SC clearance is required, candidates who do not currently hold clearance may be supported through the application process, subject to eligibility requirements, including having lived and worked in the UK for a minimum of 5 years.\n The Role\n We are looking for a Lead Data Platform Engineer to provide hands-on technical leadership in designing, building and evolving secure, scalable and reliable data platforms for clients across the public sector and utilities .\n You will work across cloud-native and distributed data platforms, helping engineering teams build reliable platform capabilities that support batch, real-time streaming, analytical and operational workloads .\n The role combines hands-on engineering with technical leadership. You will contribute to platform architec…",
-    "tags": [
-      "Software Engineering",
-      "Senior"
-    ],
-    "jobType": "Full-Time",
-    "postedAt": "2026-12-05T10:36:53.000Z",
-    "scrapedAt": "2026-12-05T15:08:35.927Z"
-  },
-  {
-    "id": "jobicy:167503",
-    "externalId": "167503",
-    "source": "jobicy",
-    "title": "Lead Data Engineer (SC)",
-    "company": "Aker Systems",
-    "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/12/4217a5a8c083-221.webp",
-    "location": "UK",
-    "remote": true,
-    "url": "https://jobicy.com/jobs/167503-lead-data-engineer-sc",
-    "description": "Aker Systems was founded in 2017 by a team of experienced technology professionals who recognised an opportunity to provide highly secure enterprise data platforms to large organisations. We build and operate ground-breaking, ultra-secure, high performance, cloud-based data infrastructure for the enterprise. Our proprietary technology solutions drive performance and reduce costs while helping our clients to improve the management and sharing of data across their organisations.\n In 2024, Aker Systems won the Breakthrough Culture Awards highlighting growth companies putting culture first. In 2020 Aker Systems was recognised as a ‘One to Watch’ on the Sunday Times Tech Track. The Company was also recognised at the Thames Valley Tech Awards 2020; winning the Thames Valley Tech Company of the year, the Emerging Tech Company and High Growth Tech Business categories. We encourage people of all different backgrounds and identities to apply. We are committed to maintaining an inclusive, and supportive place for you to do your very best work.\n A UK Government Security Check (SC) clearance is required for this role. If you don’t hold SC clearance, we will support you to apply assuming you have lived and worked in the UK for a minimum of 5 years.\n As a Lead Data Engineer, you will assist in the development of a secure batch/real-time data platform for a government client leveraging the latest commercial and open-source technologies. This involves getting data from a variety of different sources, getting it into the right format, assuring alignment to target models, and ensuring that data can be made available to downstream consumers.\n You will:\n Code, test, and document new or modified data pipelines that meet functional / non- functional business requirements\n Conduct logical and physical database design\n Expand and grows data platform capabilities to solve new data and analytics problems\n Conduct data analysis, identifying feasible solutions and enhancements to data\nprocessi…",
-    "tags": [
-      "Data Science & Analytics",
-      "Senior"
-    ],
-    "jobType": "Full-Time",
-    "postedAt": "2026-12-05T10:36:33.000Z",
-    "scrapedAt": "2026-12-05T15:08:35.927Z"
-  },
-  {
-    "id": "jobicy:167502",
-    "externalId": "167502",
-    "source": "jobicy",
-    "title": "Lead Data Engineer (Active SC clearance)",
-    "company": "Aker Systems",
-    "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/12/4217a5a8c083-221.webp",
-    "location": "UK",
-    "remote": true,
-    "url": "https://jobicy.com/jobs/167502-lead-data-engineer-active-sc-clearance",
-    "description": "Aker Systems was founded in 2017 by a team of experienced technology professionals who recognised an opportunity to provide highly secure enterprise data platforms to large organisations. We build and operate ground-breaking, ultra-secure, high performance, cloud-based data infrastructure for the enterprise. Our proprietary technology solutions drive performance and reduce costs while helping our clients to improve the management and sharing of data across their organisations.\n In 2024, Aker Systems won the Breakthrough Culture Awards highlighting growth companies putting culture first. In 2020 Aker Systems was recognised as a ‘One to Watch’ on the Sunday Times Tech Track. The Company was also recognised at the Thames Valley Tech Awards 2020; winning the Thames Valley Tech Company of the year, the Emerging Tech Company and High Growth Tech Business categories. We encourage people of all different backgrounds and identities to apply. We are committed to maintaining an inclusive, and supportive place for you to do your very best work.\n We are seeking an experienced and hands-on Lead Data Engineer to design, build and evolve secure, scalable data platforms for clients across the UK Public Sector and Utilities sectors.\n You will work closely with architects, engineers and client stakeholders to deliver modern cloud-based data solutions that support operational, analytical and AI-driven use cases. The role combines technical leadership with hands-on engineering, helping clients modernise their data estates while ensuring solutions are secure, reliable and scalable.\n Working across multiple projects, you will lead the development of batch and real-time data pipelines, support architectural decision-making, and help establish engineering best practices across delivery teams.\n Strong experience with real-time streaming technologies is essential.\n Key Responsibilities\n Lead the design, development and deployment of secure, scalable data pipelines and data platform component…",
-    "tags": [
-      "Data Science & Analytics",
-      "Senior"
-    ],
-    "jobType": "Full-Time",
-    "postedAt": "2026-12-05T10:36:31.000Z",
-    "scrapedAt": "2026-12-05T15:08:35.927Z"
-  },
-  {
-    "id": "jobicy:167501",
-    "externalId": "167501",
-    "source": "jobicy",
-    "title": "Lead Data Engineer",
-    "company": "Aker Systems",
-    "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/12/4217a5a8c083-221.webp",
-    "location": "UK",
-    "remote": true,
-    "url": "https://jobicy.com/jobs/167501-lead-data-engineer-4",
-    "description": "Aker Systems was founded in 2017 by a team of experienced technology professionals who recognised an opportunity to provide highly secure enterprise data platforms to large organisations. We build and operate ground-breaking, ultra-secure, high performance, cloud-based data infrastructure for the enterprise. Our proprietary technology solutions drive performance and reduce costs while helping our clients to improve the management and sharing of data across their organisations.\n In 2024, Aker Systems won the Breakthrough Culture Awards highlighting growth companies putting culture first. In 2020 Aker Systems was recognised as a ‘One to Watch’ on the Sunday Times Tech Track. The Company was also recognised at the Thames Valley Tech Awards 2020; winning the Thames Valley Tech Company of the year, the Emerging Tech Company and High Growth Tech Business categories. We encourage people of all different backgrounds and identities to apply. We are committed to maintaining an inclusive, and supportive place for you to do your very best work.\n We are seeking an experienced and hands-on Lead Data Engineer to design, build and evolve secure, scalable data platforms for clients across the UK Public Sector and Utilities sectors.\n You will work closely with architects, engineers and client stakeholders to deliver modern cloud-based data solutions that support operational, analytical and AI-driven use cases. The role combines technical leadership with hands-on engineering, helping clients modernise their data estates while ensuring solutions are secure, reliable and scalable.\n Working across multiple projects, you will lead the development of batch and real-time data pipelines, support architectural decision-making, and help establish engineering best practices across delivery teams.\n Strong experience with real-time streaming technologies is essential.\n Key Responsibilities\n Lead the design, development and deployment of secure, scalable data pipelines and data platform component…",
-    "tags": [
-      "Data Science & Analytics",
-      "Senior"
-    ],
-    "jobType": "Full-Time",
-    "postedAt": "2026-12-05T10:36:04.000Z",
-    "scrapedAt": "2026-12-05T15:08:35.927Z"
-  },
-  {
-    "id": "arbeitnow:senior-data-platform-engineer-77860",
-    "externalId": "senior-data-platform-engineer-77860",
-    "source": "arbeitnow",
-    "title": "Senior Data Platform Engineer",
-    "company": "shifttechnology",
-    "location": "Unknown",
-    "remote": false,
-    "url": "https://www.arbeitnow.fr/jobs/companies/shifttechnology/senior-data-platform-engineer-77860",
-    "description": "<div class=\"content-intro\"><p><span style=\"font-size: 12pt; font-family: arial, helvetica, sans-serif;\">Shift delivers AI agents that transform insurers' most critical work. By combining deep industry expertise and unmatched data resources, Shift provides proven results that have earned the trust of hundreds of the world's leading insurers. Our insurance-grade AI is accurate, explainable, and secure—empowering human experts to move with unmatched speed, total confidence, and a renewed focus on the people they serve.</span></p>\n<p>&nbsp;</p>\n<p><video poster=\"https://8595762.fs1.hubspotusercontent-na1.net/hubfs/8595762/2026%20Website%20Refresh/2026%20Shift%20Brand%20Video/thumbnail-violet.jpg\" controls=\"controls\" width=\"300\" height=\"150\">\n&nbsp;&nbsp;<source src=\"https://8595762.fs1.hubspotusercontent-na1.net/hubfs/8595762/2026%20Website%20Refresh/2026%20Shift%20Brand%20Video/2026%20Shift%20Brand%20Video%20(English).mp4\" type=\"video/mp4\">\n&nbsp;&nbsp;Your browser does not support the video tag.</video></p>\n<p><span style=\"font-size: 12pt; font-family: arial, helvetica, sans-serif;\">Our culture is built on innovation, trust, and a drive to transform the insurance industry through our SaaS platform. We come from more than 50 different countries and cultures and together we are creating the future of insurance.</span></p>\n<p><span style=\"font-family: arial, helvetica, sans-serif;\">Learn more at <a href=\"http://www.shift-technology.com\" target=\"_blank\">www.shift-technology.com</a></span></p>\n<p>&nbsp;</p></div><h2><strong>About the Position</strong></h2>\n<p>Our Data Platform team builds and runs the foundations that our data engineers and data scientists rely on, from the infrastructure and tools to the governance that keeps data trustworthy. As a Senior Data Platform Engineer, you will set the approach for new platform challenges, including how we scale data mesh and make data easy to find, use, and share safely. You will work across teams with data scientists, product…",
-    "tags": [
-      "Technology - Software Engineering",
-      "Infrastructure",
-      "and Security"
-    ],
-    "postedAt": "2026-12-05T00:55:21.000Z",
-    "scrapedAt": "2026-12-05T15:08:35.853Z"
-  },
-  {
-    "id": "arbeitnow:senior-data-engineer-databricks-spark-283629",
-    "externalId": "senior-data-engineer-databricks-spark-283629",
-    "source": "arbeitnow",
-    "title": "Senior Data Engineer - Databricks & Spark",
-    "company": "shifttechnology",
-    "location": "Unknown",
-    "remote": false,
-    "url": "https://www.arbeitnow.fr/jobs/companies/shifttechnology/senior-data-engineer-databricks-spark-283629",
-    "description": "<div class=\"content-intro\"><p><span style=\"font-size: 12pt; font-family: arial, helvetica, sans-serif;\">Shift delivers AI agents that transform insurers' most critical work. By combining deep industry expertise and unmatched data resources, Shift provides proven results that have earned the trust of hundreds of the world's leading insurers. Our insurance-grade AI is accurate, explainable, and secure—empowering human experts to move with unmatched speed, total confidence, and a renewed focus on the people they serve.</span></p>\n<p>&nbsp;</p>\n<p><video poster=\"https://8595762.fs1.hubspotusercontent-na1.net/hubfs/8595762/2026%20Website%20Refresh/2026%20Shift%20Brand%20Video/thumbnail-violet.jpg\" controls=\"controls\" width=\"300\" height=\"150\">\n&nbsp;&nbsp;<source src=\"https://8595762.fs1.hubspotusercontent-na1.net/hubfs/8595762/2026%20Website%20Refresh/2026%20Shift%20Brand%20Video/2026%20Shift%20Brand%20Video%20(English).mp4\" type=\"video/mp4\">\n&nbsp;&nbsp;Your browser does not support the video tag.</video></p>\n<p><span style=\"font-size: 12pt; font-family: arial, helvetica, sans-serif;\">Our culture is built on innovation, trust, and a drive to transform the insurance industry through our SaaS platform. We come from more than 50 different countries and cultures and together we are creating the future of insurance.</span></p>\n<p><span style=\"font-family: arial, helvetica, sans-serif;\">Learn more at <a href=\"http://www.shift-technology.com\" target=\"_blank\">www.shift-technology.com</a></span></p>\n<p>&nbsp;</p></div><h2><strong>About the Position</strong></h2>\n<p>We are looking for an experienced, hands-on Senior Data Engineer, someone who is passionate about building data systems that are fast, reliable, and trusted at scale, and who takes pride in owning their work from design to production.</p>\n<p>This is a high-impact role at the heart of Shift's US healthcare claims platform. Health insurers receive millions of claims, and some contain errors or fraudulent billing patter…",
-    "tags": [
-      "Technology - Software Engineering",
-      "Infrastructure",
-      "and Security"
-    ],
-    "postedAt": "2026-12-05T00:55:21.000Z",
-    "scrapedAt": "2026-12-05T15:08:35.853Z"
-  },
-  {
-    "id": "arbeitnow:engineering-manager-data-engineering-paris-61138",
-    "externalId": "engineering-manager-data-engineering-paris-61138",
-    "source": "arbeitnow",
-    "title": "Engineering Manager - Data Engineering - Paris",
-    "company": "shifttechnology",
-    "location": "Unknown",
-    "remote": false,
-    "url": "https://www.arbeitnow.fr/jobs/companies/shifttechnology/engineering-manager-data-engineering-paris-61138",
-    "description": "<div class=\"content-intro\"><p><span style=\"font-size: 12pt; font-family: arial, helvetica, sans-serif;\">Shift delivers AI agents that transform insurers' most critical work. By combining deep industry expertise and unmatched data resources, Shift provides proven results that have earned the trust of hundreds of the world's leading insurers. Our insurance-grade AI is accurate, explainable, and secure—empowering human experts to move with unmatched speed, total confidence, and a renewed focus on the people they serve.</span></p>\n<p>&nbsp;</p>\n<p><video poster=\"https://8595762.fs1.hubspotusercontent-na1.net/hubfs/8595762/2026%20Website%20Refresh/2026%20Shift%20Brand%20Video/thumbnail-violet.jpg\" controls=\"controls\" width=\"300\" height=\"150\">\n&nbsp;&nbsp;<source src=\"https://8595762.fs1.hubspotusercontent-na1.net/hubfs/8595762/2026%20Website%20Refresh/2026%20Shift%20Brand%20Video/2026%20Shift%20Brand%20Video%20(English).mp4\" type=\"video/mp4\">\n&nbsp;&nbsp;Your browser does not support the video tag.</video></p>\n<p><span style=\"font-size: 12pt; font-family: arial, helvetica, sans-serif;\">Our culture is built on innovation, trust, and a drive to transform the insurance industry through our SaaS platform. We come from more than 50 different countries and cultures and together we are creating the future of insurance.</span></p>\n<p><span style=\"font-family: arial, helvetica, sans-serif;\">Learn more at <a href=\"http://www.shift-technology.com\" target=\"_blank\">www.shift-technology.com</a></span></p>\n<p>&nbsp;</p></div><h2><strong>About the Position</strong></h2>\n<p>Our Data Platform is being restarted, and this is a chance for the new Engineering Manager to shape it from the start.&nbsp;</p>\n<p>As Engineering Manager in Paris, you will lead a small, very collaborative team of 4 people, including Software and Data Engineers. You will act as a technical manager, balancing architecture, critical technical choices, and hands-on work, while helping engineers grow and building your o…",
-    "tags": [
-      "Technology - Software Engineering",
-      "Infrastructure",
-      "and Security"
-    ],
-    "postedAt": "2026-12-05T00:55:21.000Z",
-    "scrapedAt": "2026-12-05T15:08:35.853Z"
+    "scrapedAt": "2026-12-05T23:46:56.826Z"
   },
   {
     "id": "greenhouse:lyft-8971624002",
@@ -180,7 +32,7 @@
       "Corporate Engineering & IT"
     ],
     "postedAt": "2026-12-04T15:26:20.000Z",
-    "scrapedAt": "2026-12-05T15:08:36.348Z"
+    "scrapedAt": "2026-12-05T23:46:57.388Z"
   },
   {
     "id": "greenhouse:stripe-8430938",
@@ -196,7 +48,7 @@
       "9001 Privy - R&D"
     ],
     "postedAt": "2026-11-30T23:42:46.000Z",
-    "scrapedAt": "2026-12-05T15:08:36.348Z"
+    "scrapedAt": "2026-12-05T23:46:57.388Z"
   },
   {
     "id": "greenhouse:twilio-8393933",
@@ -212,7 +64,7 @@
       "Engineering"
     ],
     "postedAt": "2026-11-26T07:20:26.000Z",
-    "scrapedAt": "2026-12-05T15:08:36.348Z"
+    "scrapedAt": "2026-12-05T23:46:57.388Z"
   },
   {
     "id": "greenhouse:discord-8942144002",
@@ -228,7 +80,7 @@
       "Data Science & Engineering"
     ],
     "postedAt": "2026-11-26T01:13:44.000Z",
-    "scrapedAt": "2026-12-05T15:08:36.348Z"
+    "scrapedAt": "2026-12-05T23:46:57.388Z"
   },
   {
     "id": "greenhouse:cloudflare-8395358",
@@ -244,7 +96,7 @@
       "Security"
     ],
     "postedAt": "2026-11-17T21:48:13.000Z",
-    "scrapedAt": "2026-12-05T15:08:36.348Z"
+    "scrapedAt": "2026-12-05T23:46:57.388Z"
   },
   {
     "id": "greenhouse:block-5485151008",
@@ -260,7 +112,7 @@
       "20254 GTM Strat and Ops"
     ],
     "postedAt": "2026-11-17T15:46:55.000Z",
-    "scrapedAt": "2026-12-05T15:08:36.348Z"
+    "scrapedAt": "2026-12-05T23:46:57.388Z"
   },
   {
     "id": "greenhouse:lyft-8940409002",
@@ -276,7 +128,7 @@
       "Marketplace"
     ],
     "postedAt": "2026-11-13T09:17:01.000Z",
-    "scrapedAt": "2026-12-05T15:08:36.348Z"
+    "scrapedAt": "2026-12-05T23:46:57.388Z"
   },
   {
     "id": "greenhouse:block-5473605008",
@@ -292,7 +144,7 @@
       "30403 Foundational - Guidance - Corporate Finance & Strategy"
     ],
     "postedAt": "2026-11-12T21:53:17.000Z",
-    "scrapedAt": "2026-12-05T15:08:36.348Z"
+    "scrapedAt": "2026-12-05T23:46:57.388Z"
   },
   {
     "id": "remotive:2091137",
@@ -359,7 +211,7 @@
     ],
     "jobType": "full_time",
     "postedAt": "2026-11-11T18:39:59.000Z",
-    "scrapedAt": "2026-12-05T15:08:35.588Z"
+    "scrapedAt": "2026-12-05T23:46:56.456Z"
   },
   {
     "id": "greenhouse:lyft-8931413002",
@@ -375,7 +227,7 @@
       "Lyft Ads"
     ],
     "postedAt": "2026-11-10T15:58:08.000Z",
-    "scrapedAt": "2026-12-05T15:08:36.348Z"
+    "scrapedAt": "2026-12-05T23:46:57.388Z"
   },
   {
     "id": "ashby:notion-73a71747-28d3-4dda-a718-77336056e687",
@@ -393,7 +245,7 @@
     ],
     "jobType": "FullTime",
     "postedAt": "2026-10-28T18:42:47.956Z",
-    "scrapedAt": "2026-12-05T15:09:31.167Z"
+    "scrapedAt": "2026-12-05T23:47:47.686Z"
   },
   {
     "id": "greenhouse:anthropic-5462966008",
@@ -409,7 +261,7 @@
       "Security"
     ],
     "postedAt": "2026-10-26T22:47:43.000Z",
-    "scrapedAt": "2026-12-05T15:08:36.348Z"
+    "scrapedAt": "2026-12-05T23:46:57.388Z"
   },
   {
     "id": "greenhouse:pinterest-8162539",
@@ -425,7 +277,7 @@
       "Infrastructure and SRE"
     ],
     "postedAt": "2026-10-19T18:20:35.000Z",
-    "scrapedAt": "2026-12-05T15:08:36.348Z"
+    "scrapedAt": "2026-12-05T23:46:57.388Z"
   },
   {
     "id": "greenhouse:reddit-8282760",
@@ -441,7 +293,7 @@
       "Data Science"
     ],
     "postedAt": "2026-10-14T22:03:16.000Z",
-    "scrapedAt": "2026-12-05T15:08:36.348Z"
+    "scrapedAt": "2026-12-05T23:46:57.388Z"
   },
   {
     "id": "greenhouse:gitlab-8883003002",
@@ -457,7 +309,7 @@
       "Data"
     ],
     "postedAt": "2026-10-13T14:52:13.000Z",
-    "scrapedAt": "2026-12-05T15:08:36.348Z"
+    "scrapedAt": "2026-12-05T23:46:57.388Z"
   },
   {
     "id": "greenhouse:block-5442647008",
@@ -473,7 +325,7 @@
       "10418 Engineering - Data & Data Science"
     ],
     "postedAt": "2026-10-08T21:28:47.000Z",
-    "scrapedAt": "2026-12-05T15:08:36.348Z"
+    "scrapedAt": "2026-12-05T23:46:57.388Z"
   },
   {
     "id": "greenhouse:block-5434325008",
@@ -489,7 +341,7 @@
       "10410 Engineering - Developer Experience"
     ],
     "postedAt": "2026-09-24T17:40:25.000Z",
-    "scrapedAt": "2026-12-05T15:08:36.348Z"
+    "scrapedAt": "2026-12-05T23:46:57.388Z"
   },
   {
     "id": "greenhouse:figma-6178851004",
@@ -505,7 +357,7 @@
       "Early Career"
     ],
     "postedAt": "2026-09-23T19:30:27.000Z",
-    "scrapedAt": "2026-12-05T15:08:36.348Z"
+    "scrapedAt": "2026-12-05T23:46:57.388Z"
   },
   {
     "id": "greenhouse:pinterest-8209014",
@@ -521,7 +373,7 @@
       "Oversight Engineering"
     ],
     "postedAt": "2026-09-23T18:04:05.000Z",
-    "scrapedAt": "2026-12-05T15:08:36.348Z"
+    "scrapedAt": "2026-12-05T23:46:57.388Z"
   },
   {
     "id": "greenhouse:pinterest-8213988",
@@ -537,7 +389,7 @@
       "Consumer Engineering"
     ],
     "postedAt": "2026-09-19T00:32:32.000Z",
-    "scrapedAt": "2026-12-05T15:08:36.348Z"
+    "scrapedAt": "2026-12-05T23:46:57.388Z"
   },
   {
     "id": "greenhouse:block-5424561008",
@@ -553,7 +405,7 @@
       "10410 Engineering - Developer Experience"
     ],
     "postedAt": "2026-09-17T16:08:50.000Z",
-    "scrapedAt": "2026-12-05T15:08:36.348Z"
+    "scrapedAt": "2026-12-05T23:46:57.388Z"
   },
   {
     "id": "greenhouse:anthropic-5424111008",
@@ -569,7 +421,7 @@
       "People"
     ],
     "postedAt": "2026-09-15T01:14:53.000Z",
-    "scrapedAt": "2026-12-05T15:08:36.348Z"
+    "scrapedAt": "2026-12-05T23:46:57.388Z"
   },
   {
     "id": "greenhouse:lyft-8797376002",
@@ -585,7 +437,7 @@
       "Early Talent"
     ],
     "postedAt": "2026-09-11T16:48:58.000Z",
-    "scrapedAt": "2026-12-05T15:08:36.348Z"
+    "scrapedAt": "2026-12-05T23:46:57.388Z"
   },
   {
     "id": "greenhouse:coinbase-8175471",
@@ -601,7 +453,7 @@
       "Internships & Emerging Talent Positions"
     ],
     "postedAt": "2026-09-08T22:20:56.000Z",
-    "scrapedAt": "2026-12-05T15:08:36.348Z"
+    "scrapedAt": "2026-12-05T23:46:57.388Z"
   },
   {
     "id": "greenhouse:coinbase-8180833",
@@ -617,7 +469,7 @@
       "Engineering - Data"
     ],
     "postedAt": "2026-09-04T21:31:02.000Z",
-    "scrapedAt": "2026-12-05T15:08:36.348Z"
+    "scrapedAt": "2026-12-05T23:46:57.388Z"
   },
   {
     "id": "greenhouse:coinbase-8144836",
@@ -633,7 +485,7 @@
       "Engineering"
     ],
     "postedAt": "2026-08-20T21:05:21.000Z",
-    "scrapedAt": "2026-12-05T15:08:36.348Z"
+    "scrapedAt": "2026-12-05T23:46:57.388Z"
   },
   {
     "id": "lever:spotify-204f6cd7-98a3-4360-87e3-8876adf087da",
@@ -653,7 +505,7 @@
     ],
     "jobType": "Permanent",
     "postedAt": "2026-08-12T15:06:09.753Z",
-    "scrapedAt": "2026-12-05T15:09:30.326Z"
+    "scrapedAt": "2026-12-05T23:47:46.736Z"
   },
   {
     "id": "greenhouse:discord-8691572002",
@@ -669,7 +521,7 @@
       "Data Science & Engineering"
     ],
     "postedAt": "2026-08-10T17:56:48.000Z",
-    "scrapedAt": "2026-12-05T15:08:36.348Z"
+    "scrapedAt": "2026-12-05T23:46:57.388Z"
   },
   {
     "id": "greenhouse:stripe-8112043",
@@ -685,7 +537,7 @@
       "8122 Data Foundations"
     ],
     "postedAt": "2026-08-06T14:27:44.000Z",
-    "scrapedAt": "2026-12-05T15:08:36.348Z"
+    "scrapedAt": "2026-12-05T23:46:57.388Z"
   },
   {
     "id": "greenhouse:lyft-8662205002",
@@ -701,7 +553,7 @@
       "SCC Tech"
     ],
     "postedAt": "2026-08-06T00:02:08.000Z",
-    "scrapedAt": "2026-12-05T15:08:36.348Z"
+    "scrapedAt": "2026-12-05T23:46:57.388Z"
   },
   {
     "id": "greenhouse:twilio-8044650",
@@ -717,7 +569,7 @@
       "Ops (Fraud, Compliance, Biz, Prod, Analyst)"
     ],
     "postedAt": "2026-07-28T16:12:27.000Z",
-    "scrapedAt": "2026-12-05T15:08:36.348Z"
+    "scrapedAt": "2026-12-05T23:46:57.388Z"
   },
   {
     "id": "greenhouse:coinbase-8082199",
@@ -733,7 +585,7 @@
       "Engineering - Backend"
     ],
     "postedAt": "2026-07-24T19:33:43.000Z",
-    "scrapedAt": "2026-12-05T15:08:36.348Z"
+    "scrapedAt": "2026-12-05T23:46:57.388Z"
   },
   {
     "id": "greenhouse:cloudflare-8055118",
@@ -749,7 +601,7 @@
       "Business Intelligence"
     ],
     "postedAt": "2026-07-14T14:54:05.000Z",
-    "scrapedAt": "2026-12-05T15:08:36.348Z"
+    "scrapedAt": "2026-12-05T23:46:57.388Z"
   },
   {
     "id": "greenhouse:scaleai-4713597005",
@@ -765,7 +617,7 @@
       "Data, Technology & Systems"
     ],
     "postedAt": "2026-07-11T02:29:10.000Z",
-    "scrapedAt": "2026-12-05T15:08:36.348Z"
+    "scrapedAt": "2026-12-05T23:46:57.388Z"
   },
   {
     "id": "greenhouse:discord-8299493002",
@@ -781,7 +633,7 @@
       "Data Science & Engineering"
     ],
     "postedAt": "2025-11-19T18:20:53.000Z",
-    "scrapedAt": "2026-12-05T15:08:36.348Z"
+    "scrapedAt": "2026-12-05T23:46:57.388Z"
   },
   {
     "id": "greenhouse:anthropic-4973067008",
@@ -797,7 +649,7 @@
       "AI Research & Engineering"
     ],
     "postedAt": "2025-11-03T20:48:18.000Z",
-    "scrapedAt": "2026-12-05T15:08:36.348Z"
+    "scrapedAt": "2026-12-05T23:46:57.388Z"
   },
   {
     "id": "greenhouse:robinhood-5616144",
@@ -813,7 +665,7 @@
       "ENG Data Science"
     ],
     "postedAt": "2024-01-23T00:26:13.000Z",
-    "scrapedAt": "2026-12-05T15:08:36.348Z"
+    "scrapedAt": "2026-12-05T23:46:57.388Z"
   },
   {
     "id": "workday:salesforce-JR366234",
@@ -827,7 +679,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-05T15:08:53.421Z"
+    "scrapedAt": "2026-12-05T23:47:15.561Z"
   },
   {
     "id": "workday:salesforce-JR363793",
@@ -841,7 +693,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-05T15:08:53.421Z"
+    "scrapedAt": "2026-12-05T23:47:15.561Z"
   },
   {
     "id": "workday:salesforce-JR336657",
@@ -855,7 +707,63 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-05T15:08:53.421Z"
+    "scrapedAt": "2026-12-05T23:47:15.561Z"
+  },
+  {
+    "id": "workday:adobe-R173706",
+    "externalId": "adobe:R173706",
+    "source": "workday",
+    "title": "Senior Data Engineer",
+    "company": "Adobe",
+    "location": "Bangalore",
+    "remote": false,
+    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Professional-Services-Consultant-4_R173706-1",
+    "description": "",
+    "tags": [],
+    "postedAt": null,
+    "scrapedAt": "2026-12-05T23:47:15.561Z"
+  },
+  {
+    "id": "workday:adobe-R171875",
+    "externalId": "adobe:R171875",
+    "source": "workday",
+    "title": "Staff Security Data Engineer",
+    "company": "Adobe",
+    "location": "2 Locations",
+    "remote": false,
+    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Staff-Security-Data-Engineer_R171875-1",
+    "description": "",
+    "tags": [],
+    "postedAt": null,
+    "scrapedAt": "2026-12-05T23:47:15.561Z"
+  },
+  {
+    "id": "workday:adobe-R173685",
+    "externalId": "adobe:R173685",
+    "source": "workday",
+    "title": "Data Engineer 3 -  PySpark, Databricks (Data & AI Governance)",
+    "company": "Adobe",
+    "location": "Noida",
+    "remote": false,
+    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Data-Engineer-3----PySpark--Databricks--Data---AI-Governance-_R173685",
+    "description": "",
+    "tags": [],
+    "postedAt": null,
+    "scrapedAt": "2026-12-05T23:47:15.561Z"
+  },
+  {
+    "id": "workday:nvidia-JR2030586",
+    "externalId": "nvidia:JR2030586",
+    "source": "workday",
+    "title": "Senior Data Platform Engineer",
+    "company": "NVIDIA",
+    "location": "India, Pune",
+    "remote": false,
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/Senior-Data-Platform-Engineer_JR2030586",
+    "description": "",
+    "tags": [],
+    "postedAt": null,
+    "scrapedAt": "2026-12-05T23:47:26.427Z"
   },
   {
     "id": "workday:salesforce-JR359930",
@@ -869,6 +777,6 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-05T15:09:01.393Z"
+    "scrapedAt": "2026-12-05T23:47:26.427Z"
   }
 ]
