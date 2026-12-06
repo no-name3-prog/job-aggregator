@@ -1,22 +1,21 @@
 [
   {
-    "id": "jobicy:167556",
-    "externalId": "167556",
-    "source": "jobicy",
-    "title": "Azure Data Engineer",
-    "company": "Lingaro",
-    "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/12/0aa4249a7e47-221.webp",
-    "location": "Mexico",
-    "remote": true,
-    "url": "https://jobicy.com/jobs/167556-azure-data-engineer",
-    "description": "Building data pipelines to ingest data from various sources such as databases, APIs, or streaming platforms. Integrating and transforming data to ensure its compatibility with the target data model or format\n Designing and optimizing data storage architectures, including data lakes, data warehouses, or distributed file systems. Implementing techniques like partitioning, compression, or indexing to optimize data storage and retrieval. Identifying and resolving bottlenecks, tuning queries, and implementing caching strategies to enhance data retrieval speed and overall system efficiency.\n Designing and implementing data models that support efficient data storage, retrieval, and analysis. Collaborating with data scientists and analysts to understand their requirements and provide them with well-structured and optimized data for analysis and modeling purposes.\n Collaborating with cross-functional teams including data scientists, analysts, and business stakeholders to understand their requirements and provide technical solutions. Communicating complex technical concepts to non-technical stakeholders in a clear and concise manner.\n Independence and responsibility for delivering a solution\n Ability to work under Agile and Scrum development methodologies\n Train and mentor junior data engineers, providing guidance and knowledge transfer\n Designing and implementing data processing systems on Azure platform. This involves writing efficient and scalable code to process, transform, and clean large volumes of structured and unstructured data.\n Building data pipelines to ingest data from various sources such as databases, APIs, or streaming platforms.\n Integrating and transforming data to ensure its compatibility with the target data model or format.\n Identifying and resolving bottlenecks, tuning queries, and implementing caching strategies to enhance data retrieval speed and overall system efficiency.\n Collaborating with cross-functional teams including data scientists, analysts,…",
+    "id": "arbeitnow:senior-data-engineer-london-301535",
+    "externalId": "senior-data-engineer-london-301535",
+    "source": "arbeitnow",
+    "title": "Senior Data Engineer",
+    "company": "Swap",
+    "location": "London",
+    "remote": false,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/swap/senior-data-engineer-london-301535",
+    "description": "About Swap\n Swap is the infrastructure behind modern agentic commerce. The only AI-native platform connecting backend operations with a forward-thinking storefront experience.\n Built for brands that want to sell anything - anywhere, Swap centralises global operations, powers intelligent workflows, and unlocks margin-protecting decisions with real-time data and capability. Our products span cross-border, tax, returns, demand planning, and our next-generation agentic storefront, giving merchants full transparency and the ability to act with confidence.\n At Swap, we’re building a culture that values clarity, creativity, and shared ownership as we redefine how global commerce works.\n About the Role We’re looking for a curious, detail-oriented Senior Data Engineer to join the Data Platform & Analytics team as we scale our data stack at Swap. You’ll build the data systems the whole business relies on, from the pipelines behind finance and board reporting to the products our merchants use, and help shape where the platform goes next.\n Agents write most of our code, so typing isn’t the hard part any more. Knowing whether it’s right is. You should be able to spot a test that proves nothing, a query that’ll quietly cost thousands, or code that can be optimised for performance. We’re looking for engineers with strong data fundamentals who’ve already found out, the hard way, what guardrails agents need to succeed.\n Responsibilities Own the strategy and implementation of our API layer, enabling our products to access the data they need.\n Input and influence the technical direction of the data platform at Swap, ensuring we're always prepared for future business opportunities.\n Own our replication pipelines to ensure we have first-class observability, latency and alerting capabilities .\n Driving best practices to ensure our data is trustworthy and reliable as we scale together to deliver best in class products for Swap.\n Steer AI coding agents to deliver pipelines, models and ser…",
     "tags": [
-      "Data Science & Analytics",
-      "Entry-Level, Junior"
+      "Tech",
+      "Full Time"
     ],
-    "jobType": "Full-Time",
-    "postedAt": "2026-12-05T11:44:29.000Z",
-    "scrapedAt": "2026-12-06T05:37:32.068Z"
+    "jobType": "Full Time",
+    "postedAt": "2026-12-06T06:40:10.000Z",
+    "scrapedAt": "2026-12-06T15:09:48.776Z"
   },
   {
     "id": "greenhouse:lyft-8971624002",
@@ -32,7 +31,7 @@
       "Corporate Engineering & IT"
     ],
     "postedAt": "2026-12-04T15:26:20.000Z",
-    "scrapedAt": "2026-12-06T05:37:32.684Z"
+    "scrapedAt": "2026-12-06T15:09:49.823Z"
   },
   {
     "id": "greenhouse:stripe-8430938",
@@ -48,7 +47,7 @@
       "9001 Privy - R&D"
     ],
     "postedAt": "2026-11-30T23:42:46.000Z",
-    "scrapedAt": "2026-12-06T05:37:32.684Z"
+    "scrapedAt": "2026-12-06T15:09:49.823Z"
   },
   {
     "id": "greenhouse:twilio-8393933",
@@ -64,7 +63,7 @@
       "Engineering"
     ],
     "postedAt": "2026-11-26T07:20:26.000Z",
-    "scrapedAt": "2026-12-06T05:37:32.684Z"
+    "scrapedAt": "2026-12-06T15:09:49.823Z"
   },
   {
     "id": "greenhouse:discord-8942144002",
@@ -80,7 +79,7 @@
       "Data Science & Engineering"
     ],
     "postedAt": "2026-11-26T01:13:44.000Z",
-    "scrapedAt": "2026-12-06T05:37:32.684Z"
+    "scrapedAt": "2026-12-06T15:09:49.823Z"
   },
   {
     "id": "greenhouse:cloudflare-8395358",
@@ -96,7 +95,7 @@
       "Security"
     ],
     "postedAt": "2026-11-17T21:48:13.000Z",
-    "scrapedAt": "2026-12-06T05:37:32.684Z"
+    "scrapedAt": "2026-12-06T15:09:49.823Z"
   },
   {
     "id": "greenhouse:block-5485151008",
@@ -112,7 +111,7 @@
       "20254 GTM Strat and Ops"
     ],
     "postedAt": "2026-11-17T15:46:55.000Z",
-    "scrapedAt": "2026-12-06T05:37:32.684Z"
+    "scrapedAt": "2026-12-06T15:09:49.823Z"
   },
   {
     "id": "greenhouse:lyft-8940409002",
@@ -128,7 +127,7 @@
       "Marketplace"
     ],
     "postedAt": "2026-11-13T09:17:01.000Z",
-    "scrapedAt": "2026-12-06T05:37:32.684Z"
+    "scrapedAt": "2026-12-06T15:09:49.823Z"
   },
   {
     "id": "greenhouse:block-5473605008",
@@ -144,7 +143,7 @@
       "30403 Foundational - Guidance - Corporate Finance & Strategy"
     ],
     "postedAt": "2026-11-12T21:53:17.000Z",
-    "scrapedAt": "2026-12-06T05:37:32.684Z"
+    "scrapedAt": "2026-12-06T15:09:49.823Z"
   },
   {
     "id": "remotive:2091137",
@@ -211,6 +210,6 @@
     ],
     "jobType": "full_time",
     "postedAt": "2026-11-11T18:39:59.000Z",
-    "scrapedAt": "2026-12-06T05:37:31.755Z"
+    "scrapedAt": "2026-12-06T15:09:48.643Z"
   }
 ]
