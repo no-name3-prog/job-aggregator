@@ -1,23 +1,5 @@
 [
   {
-    "id": "arbeitnow:senior-data-engineer-london-301535",
-    "externalId": "senior-data-engineer-london-301535",
-    "source": "arbeitnow",
-    "title": "Senior Data Engineer",
-    "company": "Swap",
-    "location": "London",
-    "remote": false,
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/swap/senior-data-engineer-london-301535",
-    "description": "About Swap\n Swap is the infrastructure behind modern agentic commerce. The only AI-native platform connecting backend operations with a forward-thinking storefront experience.\n Built for brands that want to sell anything - anywhere, Swap centralises global operations, powers intelligent workflows, and unlocks margin-protecting decisions with real-time data and capability. Our products span cross-border, tax, returns, demand planning, and our next-generation agentic storefront, giving merchants full transparency and the ability to act with confidence.\n At Swap, we’re building a culture that values clarity, creativity, and shared ownership as we redefine how global commerce works.\n About the Role We’re looking for a curious, detail-oriented Senior Data Engineer to join the Data Platform & Analytics team as we scale our data stack at Swap. You’ll build the data systems the whole business relies on, from the pipelines behind finance and board reporting to the products our merchants use, and help shape where the platform goes next.\n Agents write most of our code, so typing isn’t the hard part any more. Knowing whether it’s right is. You should be able to spot a test that proves nothing, a query that’ll quietly cost thousands, or code that can be optimised for performance. We’re looking for engineers with strong data fundamentals who’ve already found out, the hard way, what guardrails agents need to succeed.\n Responsibilities Own the strategy and implementation of our API layer, enabling our products to access the data they need.\n Input and influence the technical direction of the data platform at Swap, ensuring we're always prepared for future business opportunities.\n Own our replication pipelines to ensure we have first-class observability, latency and alerting capabilities .\n Driving best practices to ensure our data is trustworthy and reliable as we scale together to deliver best in class products for Swap.\n Steer AI coding agents to deliver pipelines, models and ser…",
-    "tags": [
-      "Tech",
-      "Full Time"
-    ],
-    "jobType": "Full Time",
-    "postedAt": "2026-12-06T06:40:10.000Z",
-    "scrapedAt": "2026-12-06T15:09:48.776Z"
-  },
-  {
     "id": "greenhouse:lyft-8971624002",
     "externalId": "lyft:8971624002",
     "source": "greenhouse",
@@ -31,7 +13,7 @@
       "Corporate Engineering & IT"
     ],
     "postedAt": "2026-12-04T15:26:20.000Z",
-    "scrapedAt": "2026-12-06T15:09:49.823Z"
+    "scrapedAt": "2026-12-06T23:52:45.562Z"
   },
   {
     "id": "greenhouse:stripe-8430938",
@@ -47,7 +29,7 @@
       "9001 Privy - R&D"
     ],
     "postedAt": "2026-11-30T23:42:46.000Z",
-    "scrapedAt": "2026-12-06T15:09:49.823Z"
+    "scrapedAt": "2026-12-06T23:52:45.562Z"
   },
   {
     "id": "greenhouse:twilio-8393933",
@@ -63,7 +45,7 @@
       "Engineering"
     ],
     "postedAt": "2026-11-26T07:20:26.000Z",
-    "scrapedAt": "2026-12-06T15:09:49.823Z"
+    "scrapedAt": "2026-12-06T23:52:45.562Z"
   },
   {
     "id": "greenhouse:discord-8942144002",
@@ -79,7 +61,7 @@
       "Data Science & Engineering"
     ],
     "postedAt": "2026-11-26T01:13:44.000Z",
-    "scrapedAt": "2026-12-06T15:09:49.823Z"
+    "scrapedAt": "2026-12-06T23:52:45.562Z"
   },
   {
     "id": "greenhouse:cloudflare-8395358",
@@ -95,7 +77,7 @@
       "Security"
     ],
     "postedAt": "2026-11-17T21:48:13.000Z",
-    "scrapedAt": "2026-12-06T15:09:49.823Z"
+    "scrapedAt": "2026-12-06T23:52:45.562Z"
   },
   {
     "id": "greenhouse:block-5485151008",
@@ -111,7 +93,7 @@
       "20254 GTM Strat and Ops"
     ],
     "postedAt": "2026-11-17T15:46:55.000Z",
-    "scrapedAt": "2026-12-06T15:09:49.823Z"
+    "scrapedAt": "2026-12-06T23:52:45.562Z"
   },
   {
     "id": "greenhouse:lyft-8940409002",
@@ -127,7 +109,7 @@
       "Marketplace"
     ],
     "postedAt": "2026-11-13T09:17:01.000Z",
-    "scrapedAt": "2026-12-06T15:09:49.823Z"
+    "scrapedAt": "2026-12-06T23:52:45.562Z"
   },
   {
     "id": "greenhouse:block-5473605008",
@@ -143,7 +125,7 @@
       "30403 Foundational - Guidance - Corporate Finance & Strategy"
     ],
     "postedAt": "2026-11-12T21:53:17.000Z",
-    "scrapedAt": "2026-12-06T15:09:49.823Z"
+    "scrapedAt": "2026-12-06T23:52:45.562Z"
   },
   {
     "id": "remotive:2091137",
@@ -210,6 +192,22 @@
     ],
     "jobType": "full_time",
     "postedAt": "2026-11-11T18:39:59.000Z",
-    "scrapedAt": "2026-12-06T15:09:48.643Z"
+    "scrapedAt": "2026-12-06T23:52:44.661Z"
+  },
+  {
+    "id": "greenhouse:lyft-8931413002",
+    "externalId": "lyft:8931413002",
+    "source": "greenhouse",
+    "title": "Data Engineer",
+    "company": "Lyft",
+    "location": "Toronto, Canada",
+    "remote": false,
+    "url": "https://app.careerpuck.com/job-board/lyft/job/8931413002?gh_jid=8931413002",
+    "description": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.\n Lyft is looking for experienced software engineers from a scope of disciplines. We are growing our team with people who want to build, improve and incorporate technologies that make the lives of our community more enriched. As an engineer at Lyft, you'll collaborate with teams like product, data science, analytics, and operations on code that empower us to iterate quickly, while focusing on delighting our riders and drivers.\n As a Software Engineer for Lyft Ads - you will work on one of Lyft’s newest lines of business focused on building the world’s largest transportation media network. We build products that allow brands to engage with our unique audience throughout their transportation journeys and beyond. For this role we are seeking software engineers who are passionate about backend and data engineering . You will join our Ad Infra Engineering team and contribute to building the systems and pipelines powering our ad-serving, measurement and audience platform. We work on technologies that let brands engage with our unique audience throughout their transportation journeys. This role is a great opportunity for an early-career engineer to gain experience working with distributed backend systems and large-scale data workflows, collaborating closely with product, analytics, and data science teams.\n Responsibilities:\n Develop and maintain backend systems that support real-time ad serving, campaign management, and reporting.\n Design and implement scalable data models to support analytics, targeting, and measurement use cases.\n Build and maintain data pipelines that handle ingestion, transformation, and distribution of large volumes of advertising data.\n Work with orchestration frameworks (e.g., Airflow) to schedule and monitor reliable, production-grade data workflows.\n Collaborate with cross-function…",
+    "tags": [
+      "Lyft Ads"
+    ],
+    "postedAt": "2026-11-10T15:58:08.000Z",
+    "scrapedAt": "2026-12-06T23:52:45.562Z"
   }
 ]
