@@ -99,28 +99,6 @@
     ]
   },
   {
-    "company": "Adobe",
-    "jobCount": 3,
-    "sources": [
-      "workday"
-    ],
-    "locations": [
-      "Bangalore",
-      "2 Locations",
-      "Noida"
-    ],
-    "sampleTitles": [
-      "Senior Data Engineer",
-      "Staff Security Data Engineer",
-      "Data Engineer 3 -  PySpark, Databricks (Data & AI Governance)"
-    ],
-    "officialUrls": [
-      "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Professional-Services-Consultant-4_R173706-1",
-      "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Staff-Security-Data-Engineer_R171875-1",
-      "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Data-Engineer-3----PySpark--Databricks--Data---AI-Governance-_R173685"
-    ]
-  },
-  {
     "company": "Anthropic",
     "jobCount": 3,
     "sources": [
@@ -241,6 +219,41 @@
     ]
   },
   {
+    "company": "Unit8",
+    "jobCount": 2,
+    "sources": [
+      "arbeitnow"
+    ],
+    "locations": [
+      "Lausanne, Switzerland",
+      "Zürich, Switzerland"
+    ],
+    "sampleTitles": [
+      "Data Engineer (Zurich or Lausanne, Switzerland)",
+      "Data Engineer (Zurich or Lausanne, Switzerland)"
+    ],
+    "officialUrls": [
+      "https://www.arbeitnow.ch/jobs/companies/unit8/data-engineer-zurich-or-lausanne-switzerland-480703",
+      "https://www.arbeitnow.ch/jobs/companies/unit8/data-engineer-zurich-or-lausanne-switzerland-zurich-417999"
+    ]
+  },
+  {
+    "company": "Ekimetrics",
+    "jobCount": 1,
+    "sources": [
+      "arbeitnow"
+    ],
+    "locations": [
+      "Paris"
+    ],
+    "sampleTitles": [
+      "Tech Lead Data Engineer – Product Engineering (R&PD)"
+    ],
+    "officialUrls": [
+      "https://www.arbeitnow.fr/jobs/companies/ekimetrics/tech-lead-data-engineer-product-engineering-rpd-paris-303429"
+    ]
+  },
+  {
     "company": "Figma",
     "jobCount": 1,
     "sources": [
@@ -273,6 +286,22 @@
     ]
   },
   {
+    "company": "Intersnack IT KG",
+    "jobCount": 1,
+    "sources": [
+      "arbeitnow"
+    ],
+    "locations": [
+      "Düsseldorf, Nordrhein-Westfalen, Germany"
+    ],
+    "sampleTitles": [
+      "Data Engineer - AI Pipelines & DataOps"
+    ],
+    "officialUrls": [
+      "https://www.arbeitnow.com/jobs/companies/intersnack-it-kg/data-engineer-ai-pipelines-dataops-dusseldorf-56174"
+    ]
+  },
+  {
     "company": "Lemon.io",
     "jobCount": 1,
     "sources": [
@@ -302,22 +331,6 @@
     ],
     "officialUrls": [
       "https://jobs.ashbyhq.com/notion/73a71747-28d3-4dda-a718-77336056e687"
-    ]
-  },
-  {
-    "company": "NVIDIA",
-    "jobCount": 1,
-    "sources": [
-      "workday"
-    ],
-    "locations": [
-      "India, Pune"
-    ],
-    "sampleTitles": [
-      "Senior Data Platform Engineer"
-    ],
-    "officialUrls": [
-      "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/Senior-Data-Platform-Engineer_JR2030586"
     ]
   },
   {
@@ -398,6 +411,22 @@
     ],
     "officialUrls": [
       "https://jobs.lever.co/spotify/204f6cd7-98a3-4360-87e3-8876adf087da"
+    ]
+  },
+  {
+    "company": "Wypoon",
+    "jobCount": 1,
+    "sources": [
+      "arbeitnow"
+    ],
+    "locations": [
+      "Amsterdam"
+    ],
+    "sampleTitles": [
+      "Senior Data Engineer - GCP Cloud & Data Platform"
+    ],
+    "officialUrls": [
+      "https://www.arbeitnow.nl/jobs/companies/wypoon/senior-data-engineer-gcp-cloud-data-platform-amsterdam-405634"
     ]
   }
 ]
