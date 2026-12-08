@@ -1,5 +1,130 @@
 [
   {
+    "id": "greenhouse:coinbase-8447396",
+    "externalId": "coinbase:8447396",
+    "source": "greenhouse",
+    "title": "Data Analytics Engineer",
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "remote": true,
+    "url": "https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396",
+    "description": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.\n Join the Governance & Analytics team within IT as a Data Analytics Engineer and help build the governed data layer that EE & IT leadership uses to make decisions. The team ingests source data, models it into tested and version-controlled Snowflake tables, and exposes it through BI tools so every number in a leadership forum can be traced, tested, and trusted. You'll build and maintain the pipelines and models behind those numbers for assigned business domains.\n What you'll do:\n Build and maintain ETL/ELT pipelines in dbt and Airflow that load source system data into Snowflake with tested, reliable, and timely delivery.\n Design modular, reusable data models (star and snowflake schemas) for assigned business domains that serve as the single source of truth for downstream teams.\n Strengthen data quality by writing tests, monitoring checks, and documentation, and by resolving pipeline failures and data issues at their source.\n Partner with Engineering, Product, and analyst stakeholders to identify data gaps, clarify requirements, and deliver data products that support ad hoc analysis and business metrics.\n Support dashboards and visualization layers in tools like Hex, Looker, or Tableau by preparing and validating the datasets behind them.\n Develop reusable Pytho…",
+    "tags": [
+      "Enterprise Applications"
+    ],
+    "postedAt": "2026-12-08T20:58:56.000Z",
+    "scrapedAt": "2026-12-08T21:08:25.653Z"
+  },
+  {
+    "id": "greenhouse:reddit-8444915",
+    "externalId": "reddit:8444915",
+    "source": "greenhouse",
+    "title": "Staff People Analytics Engineer",
+    "company": "Reddit",
+    "location": "Remote - United States",
+    "remote": true,
+    "url": "https://job-boards.greenhouse.io/reddit/jobs/8444915",
+    "description": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com .\n Location: Remote - United States\n We are looking for a People Analytics Engineer to own the People Data pipeline end to end within Reddit’s People and Culture Platform and Data Team. You will set the technical strategy and architectural direction for our People Data foundation and personally design, build, and operate the data warehouse schemas, pipelines, integrations, and data models that bring it to life including workflow orchestration and data access controls.\n Your work will empower People and Culture teams to shape data-informed strategy, build and evaluate impactful programs, and operate more efficiently. From building trusted workforce metrics to enabling future AI-supported capabilities for the People team and the business, you will help transform how Reddit uses People Data to make decisions and get work done. This is an opportunity to co-build the future of People Data at Reddit, with meaningful ownership of both the technical foundation and the capabilities it makes possible.\n Working at the intersection of People Analytics and Data Science, People Systems, and Data Engineering, you will connect our data foundation to the workforce questions that matter most. In partnership with analytics stakeholders, you will also define and build metrics, develop dashboards, and translate complex business needs into analytical tools.\n Responsibilities:\n Own the end-to-end People Data architecture and technical roadmap, anticipating growth in data volume, source systems, and analytical needs. Assess and communicate trad…",
+    "tags": [
+      "People & Culture"
+    ],
+    "postedAt": "2026-12-08T20:11:28.000Z",
+    "scrapedAt": "2026-12-08T21:08:25.653Z"
+  },
+  {
+    "id": "arbeitnow:data-engineer-cloud-data-platform-engineer-gescher-267274",
+    "externalId": "data-engineer-cloud-data-platform-engineer-gescher-267274",
+    "source": "arbeitnow",
+    "title": "Data Engineer / Cloud Data Platform Engineer (m/w/d)",
+    "company": "group24 AG",
+    "location": "Gescher",
+    "remote": false,
+    "url": "https://www.arbeitnow.com/jobs/companies/group24-ag/data-engineer-cloud-data-platform-engineer-gescher-267274",
+    "description": "Du hast Spaß daran, skalierbare Datenarchitekturen aufzubauen, moderne Datenpipelines zu entwickeln und heterogene Datenquellen in saubere, hochperformante Datenmodelle zu überführen? Du möchtest an anspruchsvollen Projekten arbeiten und Unternehmen dabei unterstützen, ein zukunftsfähiges Fundament für Analytics, BI und datengetriebene Entscheidungen zu schaffen? Dann komm zu uns ins Team als Data Engineer / Cloud Data Platform Engineer (m/w/d).\n Deine Aufgaben\n Du konzipierst, implementierst und betreibst moderne Data-Platform- und Warehouse-Lösungen in Cloud-Umgebungen.\n Du entwickelst robuste, automatisierte Batch- und Streaming-Pipelines zur Extraktion, Transformation und Bereitstellung von Daten (z. B. via Python, SQL, dbt).\n Du modellierst performante Datenstrukturen (z. B. Medallion Architecture / Bronze-Silver-Gold, Data Vault, Star-Schema) und stellst Schnittstellen für BI- und Reporting-Teams bereit.\n Du übersetzt funktionale und analytische Geschäftsanforderungen in skalierbare technische Spezifikationen und Datenmodelle.\n Du begleitest und steuerst Projekte eigenverantwortlich – von der Quellanbindung über die Transformation bis hin zur produktiven Cloud-Orchestrierung.\n Du verantwortest Datenqualität, Monitoring, Performance-Optimierung und automatisiertes Testing entlang der gesamten Pipeline.\n Du dokumentierst Architekturen, Datenflüsse sowie Datenkataloge und stellst eine transparente Kommunikation mit Stakeholdern und Projektteams sicher.\n Dein Profil\n Du hast ein abgeschlossenes Studium im Bereich Informatik, Wirtschaftsinformatik oder eine vergleichbare Ausbildung bzw. praktische Berufserfahrung.\n Du bringst fundierte Erfahrung im Data Engineering, in der Datenmodellierung und im Aufbau moderner Data-Warehouse-/Lakehouse-Architekturen mit.\n Du besitzt praxisprobte Kenntnisse in mindestens einem relevanten Cloud-Ökosystem: Google Cloud Platform (BigQuery, Cloud Run, Cloud Composer/Workflows), Microsoft Fabric / Azure (Synapse, Data Factory, Databr…",
+    "tags": [
+      "Business Consulting",
+      "Unbefristeter arbeitsvertrag"
+    ],
+    "jobType": "Unbefristeter arbeitsvertrag",
+    "postedAt": "2026-12-08T17:00:54.000Z",
+    "scrapedAt": "2026-12-08T21:08:21.401Z"
+  },
+  {
+    "id": "arbeitnow:lead-data-engineer-london-276638",
+    "externalId": "lead-data-engineer-london-276638",
+    "source": "arbeitnow",
+    "title": "Lead Data Engineer",
+    "company": "Datatonic",
+    "location": "London",
+    "remote": false,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/datatonic/lead-data-engineer-london-276638",
+    "description": "Shape the Future of Data & AI with Us At Datatonic, we are Google Cloud's premier partner in AI, helping world-class businesses transform with machine learning, data engineering and analytics on Google Cloud. We're building a platform practice that gives clients the foundations every data and AI use case runs on: landing zones, enterprise data platforms, MLOps and integrated Data & AI platforms.\n Your Mission As Lead Data Engineer, you'll be our most senior data engineering expert and set the technical direction for data engineering across our Data & AI deliveries. You'll decide how we build data platforms, which patterns we reuse, and how we make every platform ready for AI. You'll work closely with our Architecture team: they own target architectures and design decisions, and you own how we engineer them.\n You'll lead the shift to agentic delivery in data engineering. That means defining how engineers work with AI coding agents, which guardrails and quality checks we rely on, and how agents help run the platforms we build. The goal is to deliver more, faster and to a higher standard.\n You'll lead through technical authority, standards and influence rather than line management, and you'll stay hands-on.\n What You'll Do Set data engineering direction\n Give engineering input to the reference architectures owned by Architecture, and work with the Head of Technology on platform strategy.\n Set the engineering standards for data products, data contracts, quality and consumption layers (BI, APIs and MCP servers for agents), in line with the Architecture teams standards.\n Own the roadmap for data engineering assets and accelerators, and make sure engagements build on them.\n Track Google Cloud's data and AI roadmap and decide what the practice adopts and when.\n Lead agentic delivery\n Define how data engineers work with AI coding agents: tools, workflows, review standards and security guardrails.\n Build the shared specs, context and evaluation checks that make agent output…",
+    "tags": [
+      "Technical Delivery",
+      "Full Time"
+    ],
+    "jobType": "Full Time",
+    "postedAt": "2026-12-08T15:40:28.000Z",
+    "scrapedAt": "2026-12-08T21:08:21.401Z"
+  },
+  {
+    "id": "arbeitnow:data-engineer-zwolle-137594",
+    "externalId": "data-engineer-zwolle-137594",
+    "source": "arbeitnow",
+    "title": "Data Engineer",
+    "company": "Univé",
+    "location": "Zwolle, Overijssel, Nederland",
+    "remote": false,
+    "url": "https://www.arbeitnow.nl/jobs/companies/unive/data-engineer-zwolle-137594",
+    "description": "Wil jij bouwen aan betrouwbare dataproducten die door heel Univé worden gebruikt? Binnen het Data & AI Office werk je met Snowflake, dbt, Azure, Git en CI/CD. Je maakt van beschikbare brondata goed gemodelleerde, geteste en beheersbare dataproducten voor analyses, rapportages, self-service en AI-toepassingen.\n We zoeken een Data Engineer die data engineering combineert met software-engineering. Iemand die verantwoordelijkheid neemt voor wat hij of zij bouwt, nieuwe technologie praktisch inzet en samen met collega’s het dataplatform en onze werkwijze verder ontwikkelt.\n Wie ben jij Jij bent een Data Engineer die technische kwaliteit belangrijk vindt en verantwoordelijkheid neemt voor wat je bouwt. Je zoekt actief naar manieren om ontwikkeling slimmer, beter en beter beheersbaar te maken en gebruikt nieuwe technologie wanneer die aantoonbaar waarde toevoegt.\n Je schrijft begrijpelijke en onderhoudbare code en automatiseert waar dat helpt. Voor jou is een dataproduct pas klaar wanneer het betrouwbaar, getest, gedocumenteerd en beheersbaar in productie staat.\n Je werkt graag samen en kunt technische keuzes helder uitleggen. Je deelt kennis, staat open voor feedback en begrijpt dat een goede technische oplossing ook bruikbaar en begrijpelijk moet zijn voor de organisatie.\n Wat neem je mee? hbo- of wo-werk- en denkniveau, bij voorkeur met een opleiding in Informatica, Data Engineering, Software Engineering of een vergelijkbare richting;\n meerdere jaren relevante ervaring als Data Engineer, Analytics Engineer, BI Developer of in een vergelijkbare technische datafunctie;\n sterke kennis van SQL en datamodellering;\n ervaring met Snowflake en dbt of vergelijkbare cloud- en transformatietechnologie;\n ervaring met Microsoft Azure of een vergelijkbare cloudomgeving is mooi meegenomen;\n ervaring met Git, geautomatiseerd testen en CI/CD;\n kennis van DevOps- en software-engineeringprincipes;\n ervaring met Python is een pré;\n ervaring met datakwaliteit, monitoring en documentatie;…",
+    "tags": [
+      "IT & Data",
+      "Mid",
+      "fulltime fixed term"
+    ],
+    "jobType": "Mid",
+    "postedAt": "2026-12-08T12:31:47.000Z",
+    "scrapedAt": "2026-12-08T21:08:21.401Z"
+  },
+  {
+    "id": "arbeitnow:data-engineer-heerenveen-390888",
+    "externalId": "data-engineer-heerenveen-390888",
+    "source": "arbeitnow",
+    "title": "Data Engineer",
+    "company": "Univé",
+    "location": "Heerenveen, Friesland, Nederland",
+    "remote": false,
+    "url": "https://www.arbeitnow.nl/jobs/companies/unive/data-engineer-heerenveen-390888",
+    "description": "Zorg jij ervoor dat data niet alleen beschikbaar is, maar ook écht goed gebruikt kan worden? Als Data Engineer bij Univé Dichtbij onderhoud en verbeter je bestaande datapipelines en datamodellen en bouw je verder aan een betrouwbare en toekomstbestendige dataomgeving.\n Wie ben jij Je bent een technisch sterke professional die graag uitzoekt hoe systemen, databronnen en processen met elkaar verbonden kunnen worden. Je houdt van complexe vraagstukken en vindt het een uitdaging om gegevens op een slimme en gestructureerde manier beschikbaar te maken. Daarbij werk je nauwkeurig en vind je het belangrijk dat oplossingen niet alleen vandaag goed functioneren, maar ook klaar zijn voor de toekomst.\n Je ziet snel waar gegevensstromen verbeterd kunnen worden en weet wat er nodig is om data betrouwbaar en toegankelijk te maken. Je denkt vooruit, neemt initiatief en zoekt naar mogelijkheden om bestaande datapipelines en datamodellen verder te ontwikkelen. Daarbij verlies je de kwaliteit, veiligheid en beheersbaarheid van gegevens nooit uit het oog.\n Hoewel je graag de technische diepte ingaat, werk je niet op een eiland. Je zoekt actief de samenwerking op met collega's uit verschillende disciplines en weet hun wensen te vertalen naar concrete technische oplossingen. Je kunt goed uitleggen waarom bepaalde keuzes nodig zijn en weet daarin de juiste balans te vinden tussen wat technisch mogelijk is en wat de organisatie nodig heeft.\n Wij zoeken iemand die:\n Een hbo-/wo- werk- en denkniveau, bij voorkeur in Informatica, Data Engineering, Software Engineering of een vergelijkbare richting;\n Minimaal 3 jaar relevante werkervaring binnen data-engineering, BI of informatievoorziening;\n Ervaring met datamodellering, gegevensregistratie en het inrichten van datasets en datastromen;\n Goede kennis van SQL, relationele databases en datawarehousing;\n Aantoonbare ervaring met Snowflake en dbt;\n Ervaring met het onderhouden en doorontwikkelen van bestaande datapipelines;\n Ervaring met Git, ge…",
+    "tags": [
+      "IT & Data",
+      "Mid",
+      "fulltime fixed term"
+    ],
+    "jobType": "Mid",
+    "postedAt": "2026-12-08T12:31:47.000Z",
+    "scrapedAt": "2026-12-08T21:08:21.401Z"
+  },
+  {
+    "id": "jobicy:168059",
+    "externalId": "168059",
+    "source": "jobicy",
+    "title": "Director, Data Engineering",
+    "company": "Everway",
+    "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/12/c837c53d69dd-221.webp",
+    "location": "UK",
+    "remote": true,
+    "url": "https://jobicy.com/jobs/168059-director-data-engineering",
+    "description": "Every mind is unique. Yet much of the world is still built for what’s considered \"normal,\" leaving too many people behind. At Everway , we change that by creating technology that helps everyone understand and be understood. By understanding and addressing the unique needs of each individual, we're creating a world where differences are recognized and valued.\n Our careers fit real life. When you join us, you’re not just taking a job. You’re joining a movement to build a more neuroinclusive world. We’re a global community of over 800 employees spanning North America, UK, Europe, Australia, and New Zealand. A career here is purposeful and fast-moving, with clear expectations, modern tools, and the clarity to focus on what matters most.\n Our people are supported and encouraged to show up as they are, with different ways of thinking welcomed and valued. We pride ourselves on our core values that are embedded within our culture. These are to be curious, have courage, and commit fully .\n Join us at Everway - together, we can unlock the full potential of every mind.\n About the role\n Everway is a growing EdTech SaaS business formed through multiple acquisitions, creating a complex, multi-product data landscape. As Director, Data Engineering, you'll lead the strategy, delivery and continuous improvement of our modern data platform, ensuring trusted, scalable data products that support the business.\n You'll lead the Data Engineering team, establish engineering standards and partner closely with Data Architecture, Analytics and Governance to deliver reliable, well-governed data products. While remaining technically credible, your primary focus will be leading the team, setting direction and enabling successful delivery.\n Main responsibilities\n In this role, you will:\n Lead, develop and grow the Data Engineering team, fostering a culture of quality, collaboration and continuous improvement.\n Own the strategic direction and lifecycle of the Databricks-based lakehouse platform.…",
+    "tags": [
+      "Data Science & Analytics",
+      "Director"
+    ],
+    "jobType": "Full-Time",
+    "postedAt": "2026-12-08T12:17:57.000Z",
+    "scrapedAt": "2026-12-08T21:08:23.244Z"
+  },
+  {
     "id": "arbeitnow:senior-data-engineer-gcp-cloud-data-platform-amsterdam-405634",
     "externalId": "senior-data-engineer-gcp-cloud-data-platform-amsterdam-405634",
     "source": "arbeitnow",
@@ -15,23 +140,7 @@
     ],
     "jobType": "Full time",
     "postedAt": "2026-12-08T03:08:41.000Z",
-    "scrapedAt": "2026-12-08T06:58:48.058Z"
-  },
-  {
-    "id": "arbeitnow:tech-lead-data-engineer-product-engineering-rpd-paris-303429",
-    "externalId": "tech-lead-data-engineer-product-engineering-rpd-paris-303429",
-    "source": "arbeitnow",
-    "title": "Tech Lead Data Engineer – Product Engineering (R&PD)",
-    "company": "Ekimetrics",
-    "location": "Paris",
-    "remote": false,
-    "url": "https://www.arbeitnow.fr/jobs/companies/ekimetrics/tech-lead-data-engineer-product-engineering-rpd-paris-303429",
-    "description": "Since 2006, Ekimetrics has helped organizations turn their decisions into a lasting competitive advantage through AI solutions. Our dual ambition is to combine performance and sustainability to build durable leadership.\n Our solutions are a unique combination of People and technology. Our Eki.Decisions platform complements the expertise of our teams in marketing, commercial effectiveness and data science, connecting AI to the decisions that shape the whole organization.\n With a fully in-house team and offices in Paris, London, New York, Hong Kong and Shanghai, we are committed to responsible and frugal AI, to delivering AI impact at scale, and to staying loyal to our values and DNA.\n Your Mission\n Within R&PD (Research & Product Development), the Product Engineering team builds the Data & AI products that power Ekimetrics' offering.\n As Tech Lead Data Engineer, you will design, build and deploy the cross-cutting data architecture that serves all our business AI solutions. You are the technical reference for this shared foundation: you shape its architecture and vision, set the engineering standards, and stay hands-on in the code every day.\n You work hand in hand with Senior Tech Leads, Product Managers, Product Owners, Data Scientists, AI Engineers and fellow Data engineers, turning product vision into clear, deliverable technical topics. You also coach engineers and take part in hiring and team development.\n Based in Paris, you join a tribe of 3 other Data Engineers and work closely with the 3 Data Engineers of another tribe.\n Roughly 80% of your time is hands-on (architecture, design, code, review, operate), and 20% is leadership: people and cross-team alignment.\n Your Responsibilities\n Architecture & Technical Vision\n Define and evolve the data architecture of our products and keep it consistent across solutions.\n Own the technical roadmap for the data domain, lead the strategic streams that unlock the product roadmap, and solve the most complex and ambiguous te…",
-    "tags": [
-      "Product Engineering"
-    ],
-    "postedAt": "2026-12-08T03:08:40.000Z",
-    "scrapedAt": "2026-12-08T06:58:48.058Z"
+    "scrapedAt": "2026-12-08T21:08:21.401Z"
   },
   {
     "id": "arbeitnow:data-engineer-zurich-or-lausanne-switzerland-480703",
@@ -51,7 +160,7 @@
     ],
     "jobType": "Full time",
     "postedAt": "2026-12-08T00:20:18.000Z",
-    "scrapedAt": "2026-12-08T06:58:48.058Z"
+    "scrapedAt": "2026-12-08T21:08:21.401Z"
   },
   {
     "id": "arbeitnow:data-engineer-zurich-or-lausanne-switzerland-zurich-417999",
@@ -71,108 +180,6 @@
     ],
     "jobType": "Full time",
     "postedAt": "2026-12-08T00:20:18.000Z",
-    "scrapedAt": "2026-12-08T06:58:48.058Z"
-  },
-  {
-    "id": "arbeitnow:data-engineer-ai-pipelines-dataops-dusseldorf-56174",
-    "externalId": "data-engineer-ai-pipelines-dataops-dusseldorf-56174",
-    "source": "arbeitnow",
-    "title": "Data Engineer - AI Pipelines & DataOps",
-    "company": "Intersnack IT KG",
-    "location": "Düsseldorf, Nordrhein-Westfalen, Germany",
-    "remote": false,
-    "url": "https://www.arbeitnow.com/jobs/companies/intersnack-it-kg/data-engineer-ai-pipelines-dataops-dusseldorf-56174",
-    "description": "We Want You to Grow With Us High-quality, reliable data is the foundation on which every AI use case is built, and this role is responsible for making that foundation unshakeable. As our Data Engineer for AI Pipelines & DataOps, you will design and deliver the ingestion pipelines, streaming architectures, and APIs that feed Intersnack's AI and analytics systems with the data they need to perform at scale. You will report into the AI Programme and work in close collaboration with AI engineers, data architects, and business teams, with a particular focus on manufacturing environments, where edge device data presents unique ingestion challenges. At Intersnack, we build on a solid digital foundation, and your engineering work will be central to extending that foundation into the AI era.\n What We Can Offer This role offers the opportunity to work across a genuinely diverse data landscape, from manufacturing edge devices and IoT sensors to structured enterprise data systems across procurement and sales, giving you breadth of technical challenge that few data engineering roles can match. You will have direct influence over how AI and analytics use cases are enabled across a 4.5bn euro business, with the autonomy to define pipeline patterns, API standards, and DataOps practices that others will build on. Collaboration is at the heart of how we work, and you will be embedded in a programme team that spans data science, AI architecture, and business enablement. Dusseldorf is the home base, with flexibility for remote working.\n How You Will Spend Your Time as Our Next Data Engineer - AI Pipelines & DataOps You will design and build the data infrastructure that powers Intersnack's AI programme, from scalable ingestion pipelines that handle both structured enterprise data and unstructured signals from manufacturing environments, to the APIs that expose data, models, and AI services for consumption across the organisation. Your work will span architecture, implementation, and op…",
-    "tags": [
-      "Information Management",
-      "Experienced",
-      "fulltime permanent"
-    ],
-    "jobType": "Experienced",
-    "postedAt": "2026-12-07T18:31:29.000Z",
-    "scrapedAt": "2026-12-08T06:58:48.058Z"
-  },
-  {
-    "id": "arbeitnow:data-engineer-s-hertogenbosch-123336",
-    "externalId": "data-engineer-s-hertogenbosch-123336",
-    "source": "arbeitnow",
-    "title": "Data Engineer",
-    "company": "Prijsvrij Vakanties",
-    "location": "'s-Hertogenbosch, Noord-Brabant, Nederland",
-    "remote": false,
-    "url": "https://www.arbeitnow.nl/jobs/companies/prijsvrij-vakanties/data-engineer-s-hertogenbosch-123336",
-    "description": "Krijg jij energie van data die gewoon klopt, processen die soepel draaien en code die je zelf schrijft? Als Data Engineer zorg je dat de datastromen achter Prijsvrij Vakanties en D-reizen elke dag betrouwbaar hun werk doen. Je beheert en verbetert onze databases, pipelines en koppelingen, bouwt nieuwe oplossingen en werkt mee aan de doorontwikkeling van ons datalandschap, onder andere met Microsoft Fabric en AI. Zo help jij het hele bedrijf slimmere keuzes te maken, waar uiteindelijk elke klant van profiteert. ✈️\n Wat ga je precies doen?\n Je beheert en verbetert onze bestaande datastromen, stored procedures en jobs;\n Je bouwt nieuwe pipelines van bron tot bestemming;\n Je schrijft en optimaliseert complexe SQL-queries voor analyses, rapportages en databeheer;\n Je waarborgt de kwaliteit, betrouwbaarheid en beschikbaarheid van data binnen onze systemen;\n Je denkt actief mee over verbeteringen in onze data- en BI-architectuur en werkwijze;\n Je werkt samen met teamleden aan automatiseringen en andere technische en analytische projecten;\n Je zet AI in waar het waarde toevoegt, bijvoorbeeld voor geautomatiseerde analyses en monitoring van onze processen;\n Je ontwikkelt mee aan koppelingen en tools, ook in andere programmeertalen zoals Go.\n Dit krijg jij :\nDe allerbeste deal! De reis van jouw leven met een positie in een informele organisatie, waar harde werkers het verschil maken voor onze klanten. De mogelijkheid om je intern te ontwikkelen en door te groeien. Wij ontvangen je met open armen in een hecht en gezellig team, waar je samen met je collega’s bijdraagt aan onze missie: een zorgeloze reis voor de beste prijs!\n Een salaris dat past bij jouw ervaring en verantwoordelijkheden;\n 25 vakantiedagen (bij fulltime) en 8% vakantiegeld;\n Een goede pensioenregeling via Nationale Nederlanden;\n Korting op je eigen vakanties én Friends & Family-korting om weg te geven;\n Reiskostenvergoeding vanaf 10 kilometer enkele reis;\n Volop ontwikkelmogelijkheden via My Academy;\n Een mode…",
-    "tags": [
-      "Data & Analytics",
-      "Mid",
-      "fulltime fixed term"
-    ],
-    "jobType": "Mid",
-    "postedAt": "2026-12-07T12:31:44.000Z",
-    "scrapedAt": "2026-12-08T06:58:48.058Z"
-  },
-  {
-    "id": "greenhouse:lyft-8971624002",
-    "externalId": "lyft:8971624002",
-    "source": "greenhouse",
-    "title": "Data Engineer - Corporate Data, Analytics & AI",
-    "company": "Lyft",
-    "location": "Toronto, Canada",
-    "remote": false,
-    "url": "https://app.careerpuck.com/job-board/lyft/job/8971624002?gh_jid=8971624002",
-    "description": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.\n We believe that our data is one of our greatest assets, and the insights we derive from it are crucial to our success. The Corporate Data and Analytics team’s mission is to enable trusted Analytics, Data Science, and AI for all Corporate functions, including Finance, Marketing, People, and Enterprise.\n As a Data Engineer , you will be responsible for independently owning and delivering features and small projects that support our team's goals. You will own key components of our data systems, ensuring they are reliable, scalable, and well-maintained.\n What You’ll Do\n Feature and Project Ownership\n Independently own and deliver features and small projects on data engineering, from design to deployment, that advance the team's goals.\n Take responsibility for the development, operation, and maintenance of specific components within our data ecosystem.\n Engineering & Operational Excellence\n Contribute to investments that improve code quality, reduce technical debt, and modernize our technology stack.\n Write reliable, performant, and scalable code.\n Ensure comprehensive testing for your features, including unit and end-to-end tests.\n Monitor the stability of your deployed code, proactively identifying and fixing bugs.\n Contribute to the team's operational responsibilities, including on-call rotations and SEV handling, and propose improvements to processes.\n Develop and optimize DAGs for reliability, performance, and maintainability using Apache Airflow 2.0 and Astronomer.\n Planning & Collaboration\n Accurately evaluate and estimate the effort for assigned tasks and features.\n Participate in roadmapping discussions and provide valuable feedback.\n Write clear technical documentation and runbooks for your work.\n Lead with support as needed in code reviews, post-mortems, and planning discussions.\n Collaborate…",
-    "tags": [
-      "Corporate Engineering & IT"
-    ],
-    "postedAt": "2026-12-04T15:26:20.000Z",
-    "scrapedAt": "2026-12-08T06:58:48.659Z"
-  },
-  {
-    "id": "greenhouse:stripe-8430938",
-    "externalId": "stripe:8430938",
-    "source": "greenhouse",
-    "title": "Analytics Engineer",
-    "company": "Stripe",
-    "location": "New York or San Francisco",
-    "remote": false,
-    "url": "https://stripe.com/jobs/search?gh_jid=8430938",
-    "description": "Who we are\n About Privy\n Our mission is to make privacy and user ownership the default online. We build simple, flexible developer tooling that make it easy to build products that put users first. By leveraging modern cryptography, we shift the status quo around digital ownership and protect the accounts and assets of millions of users.\n Learn more about Privy: Privy and Stripe: Bringing crypto to everyone\n About the Team\n Data at Privy is not just about running queries or building reports. We transform messy, high-volume data into scalable systems and clear insights that guide product decisions and business strategy. We design pipelines that are resilient, models that are intuitive, and tools that make data accessible and trustworthy for everyone across the company. We believe in clean abstractions, transparency, and sharing our work so teammates can build on top of it. We push each other to ask sharper questions, test bold ideas, and follow the signal in the data so we can shape better products and empower our customers.\n What you’ll do\n In this role you’ll partner deeply with product, engineering, and GTM teams across Privy to ensure that our users, our products, and our business have the models, data products, and insights needed to make decisions and grow responsibly. You’ll work daily with partners across the Privy business to extract insights and build pipelines from the rich and complex Privy data set which is a unique combination of SaaS and blockchain data. You’ll build data products, metrics, scalable data pipelines, dashboards and reports to inform and run the business. You’ll deliver actionable business recommendations through analyses and data storytelling while also providing data infrastructure that allows users and stakeholders to self serve their own analyses.\n Who you are\n 5+ years in an analytics engineering or data analyst role, preferably in a SaaS or developer tools environment.\n Proficiency in SQL and data modeling techniques.\n Experience wi…",
-    "tags": [
-      "9001 Privy - R&D"
-    ],
-    "postedAt": "2026-11-30T23:42:46.000Z",
-    "scrapedAt": "2026-12-08T06:58:48.659Z"
-  },
-  {
-    "id": "greenhouse:twilio-8393933",
-    "externalId": "twilio:8393933",
-    "source": "greenhouse",
-    "title": "Staff Data Engineer",
-    "company": "Twilio",
-    "location": "Remote - Ireland",
-    "remote": true,
-    "url": "https://job-boards.greenhouse.io/twilio/jobs/8393933",
-    "description": "Who we are\n At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences.\n Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.\n .\n Hiring and how we work\n We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!\n Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.\n .\n See yourself at Twilio\n Join the team as Twilio’s next Staff Data Engineer.\n About the job\n This position is needed to design, build, and optimize Twilio's next-generation unified data platforms and services to power strategic, data-driven business decisions.\n As a senior technical leader on our Enterprise Data Engineering team, you will drive a massive, highly visible transformation to unify disparate data lakes into a single, high-performance platform. By combining classic dimensional modeling with cutting-edge AI, you will accelerate data delivery at an immense scale. This is your chance to solve complex architectural challenges, mentor rising talent, and directly influence Twilio’s strategic direction.\n Responsibilities\n In this role, you’ll:\n Architect and scale high-performance data platforms to unify acquired data lakes, improving delivery speed by leveraging AI-driven workflows.\n Design robust ETL pipelines and data integration frameworks using Spark, dbt, and AWS to support rapidly gro…",
-    "tags": [
-      "Engineering"
-    ],
-    "postedAt": "2026-11-26T07:20:26.000Z",
-    "scrapedAt": "2026-12-08T06:58:48.659Z"
-  },
-  {
-    "id": "greenhouse:discord-8942144002",
-    "externalId": "discord:8942144002",
-    "source": "greenhouse",
-    "title": "Data Engineer",
-    "company": "Discord",
-    "location": "San Francisco Bay Area",
-    "remote": false,
-    "url": "https://job-boards.greenhouse.io/discord/jobs/8942144002",
-    "description": "Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: play video games. Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to hang out before, during, and after playing games.\n Discord is looking for a Data Engineer to join our Data Engineering team and help build the trusted data foundations that power decisions across the company. Data Engineering is the foundational layer between Discord's raw data and the teams that depend on it: Data Science, ML, Product, Engineering, and business stakeholders. You'll design, build, and maintain clean, tested, well-documented datasets that those teams can discover, trust, and self-serve from.\n You'll join one of two squads, Gaming or Ads , working alongside experienced data engineers and data scientists. This is a growth role: you'll take on well-scoped problems with guidance from senior teammates, and build toward owning a data domain end to end.\n If you enjoy data modeling, SQL, and making reliable data easy for other teams to use, read on.\n What You Will Be Doing\n Build and maintain well-modeled, tested, and documented datasets in BigQuery using dbt, with guidance from senior data engineers\n Take ownership of scoped pipelines, tables, and metric improvements within your squad, from requirements through delivery and documentation\n Write accurate, efficient SQL and Python to transform structured and unstructured data into curated datasets for analytics, experimentation, and ML\n Improve the reliability, freshness, and quality of existing datasets by adding tests, monitoring, and documentation\n Partner with data scientists, product managers, and engineers to turn clear requests into concrete data models, and ask good questions when requests are ambiguous\n Follow team standards for modeling, naming, version control, and CI/CD, and contrib…",
-    "tags": [
-      "Data Science & Engineering"
-    ],
-    "postedAt": "2026-11-26T01:13:44.000Z",
-    "scrapedAt": "2026-12-08T06:58:48.659Z"
+    "scrapedAt": "2026-12-08T21:08:21.401Z"
   }
 ]
