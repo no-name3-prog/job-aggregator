@@ -98,28 +98,6 @@
     ]
   },
   {
-    "company": "Anthropic",
-    "jobCount": 3,
-    "sources": [
-      "greenhouse"
-    ],
-    "locations": [
-      "Remote-Friendly (Travel Required) | San Francisco, CA",
-      "San Francisco, CA | New York City, NY | Seattle, WA",
-      "San Francisco, CA"
-    ],
-    "sampleTitles": [
-      "Security Data Engineer",
-      "Recruiting Analytics Data Engineer",
-      "Pre-training Data Infrastructure Engineer"
-    ],
-    "officialUrls": [
-      "https://job-boards.greenhouse.io/anthropic/jobs/5462966008",
-      "https://job-boards.greenhouse.io/anthropic/jobs/5424111008",
-      "https://job-boards.greenhouse.io/anthropic/jobs/4973067008"
-    ]
-  },
-  {
     "company": "Discord",
     "jobCount": 3,
     "sources": [
@@ -159,6 +137,25 @@
       "https://www.pinterestcareers.com/jobs/?gh_jid=8162539",
       "https://www.pinterestcareers.com/jobs/?gh_jid=8209014",
       "https://www.pinterestcareers.com/jobs/?gh_jid=8213988"
+    ]
+  },
+  {
+    "company": "Anthropic",
+    "jobCount": 2,
+    "sources": [
+      "greenhouse"
+    ],
+    "locations": [
+      "Remote-Friendly (Travel Required) | San Francisco, CA",
+      "San Francisco, CA | New York City, NY | Seattle, WA"
+    ],
+    "sampleTitles": [
+      "Security Data Engineer",
+      "Recruiting Analytics Data Engineer"
+    ],
+    "officialUrls": [
+      "https://job-boards.greenhouse.io/anthropic/jobs/5462966008",
+      "https://job-boards.greenhouse.io/anthropic/jobs/5424111008"
     ]
   },
   {
@@ -236,73 +233,19 @@
     ]
   },
   {
-    "company": "Unit8",
-    "jobCount": 2,
-    "sources": [
-      "arbeitnow"
-    ],
-    "locations": [
-      "Lausanne, Switzerland",
-      "Zürich, Switzerland"
-    ],
-    "sampleTitles": [
-      "Data Engineer (Zurich or Lausanne, Switzerland)",
-      "Data Engineer (Zurich or Lausanne, Switzerland)"
-    ],
-    "officialUrls": [
-      "https://www.arbeitnow.ch/jobs/companies/unit8/data-engineer-zurich-or-lausanne-switzerland-480703",
-      "https://www.arbeitnow.ch/jobs/companies/unit8/data-engineer-zurich-or-lausanne-switzerland-zurich-417999"
-    ]
-  },
-  {
-    "company": "Univé",
-    "jobCount": 2,
-    "sources": [
-      "arbeitnow"
-    ],
-    "locations": [
-      "Zwolle, Overijssel, Nederland",
-      "Heerenveen, Friesland, Nederland"
-    ],
-    "sampleTitles": [
-      "Data Engineer",
-      "Data Engineer"
-    ],
-    "officialUrls": [
-      "https://www.arbeitnow.nl/jobs/companies/unive/data-engineer-zwolle-137594",
-      "https://www.arbeitnow.nl/jobs/companies/unive/data-engineer-heerenveen-390888"
-    ]
-  },
-  {
-    "company": "Datatonic",
+    "company": "Getyourguide",
     "jobCount": 1,
     "sources": [
       "arbeitnow"
     ],
     "locations": [
-      "London"
+      "Berlin"
     ],
     "sampleTitles": [
-      "Lead Data Engineer"
+      "Data Engineering Manager, Finance"
     ],
     "officialUrls": [
-      "https://www.arbeitnow.co.uk/jobs/companies/datatonic/lead-data-engineer-london-276638"
-    ]
-  },
-  {
-    "company": "Everway",
-    "jobCount": 1,
-    "sources": [
-      "jobicy"
-    ],
-    "locations": [
-      "UK"
-    ],
-    "sampleTitles": [
-      "Director, Data Engineering"
-    ],
-    "officialUrls": [
-      "https://jobicy.com/jobs/168059-director-data-engineering"
+      "https://www.arbeitnow.com/jobs/companies/getyourguide/data-engineering-manager-finance-berlin-217640"
     ]
   },
   {
@@ -322,19 +265,35 @@
     ]
   },
   {
-    "company": "group24 AG",
+    "company": "Immersivelabs",
     "jobCount": 1,
     "sources": [
       "arbeitnow"
     ],
     "locations": [
-      "Gescher"
+      "United Kingdom"
     ],
     "sampleTitles": [
-      "Data Engineer / Cloud Data Platform Engineer (m/w/d)"
+      "Senior Analytics Engineer - UK (Remote)"
     ],
     "officialUrls": [
-      "https://www.arbeitnow.com/jobs/companies/group24-ag/data-engineer-cloud-data-platform-engineer-gescher-267274"
+      "https://www.arbeitnow.co.uk/jobs/companies/immersivelabs/senior-analytics-engineer-uk-remote-united-kingdom-51456"
+    ]
+  },
+  {
+    "company": "Itility B.V.",
+    "jobCount": 1,
+    "sources": [
+      "arbeitnow"
+    ],
+    "locations": [
+      "Eindhoven, Noord-Brabant, Netherlands"
+    ],
+    "sampleTitles": [
+      "Junior Data Engineer"
+    ],
+    "officialUrls": [
+      "https://www.arbeitnow.nl/jobs/companies/itility-bv/junior-data-engineer-eindhoven-481076"
     ]
   },
   {
@@ -351,6 +310,22 @@
     ],
     "officialUrls": [
       "https://remotive.com/remote-jobs/data/senior-data-engineer-2091137"
+    ]
+  },
+  {
+    "company": "LendingTree",
+    "jobCount": 1,
+    "sources": [
+      "jobicy"
+    ],
+    "locations": [
+      "USA"
+    ],
+    "sampleTitles": [
+      "Senior Data Engineer"
+    ],
+    "officialUrls": [
+      "https://jobicy.com/jobs/159828-senior-data-engineer-9"
     ]
   },
   {
@@ -402,35 +377,19 @@
     ]
   },
   {
-    "company": "Spotify",
-    "jobCount": 1,
-    "sources": [
-      "lever"
-    ],
-    "locations": [
-      "London"
-    ],
-    "sampleTitles": [
-      "Senior Data Engineer - Data Platform"
-    ],
-    "officialUrls": [
-      "https://jobs.lever.co/spotify/204f6cd7-98a3-4360-87e3-8876adf087da"
-    ]
-  },
-  {
-    "company": "Wypoon",
+    "company": "sonyinteractiveentertainmentglobal",
     "jobCount": 1,
     "sources": [
       "arbeitnow"
     ],
     "locations": [
-      "Amsterdam"
+      "London"
     ],
     "sampleTitles": [
-      "Senior Data Engineer - GCP Cloud & Data Platform"
+      "Lead Data Engineer"
     ],
     "officialUrls": [
-      "https://www.arbeitnow.nl/jobs/companies/wypoon/senior-data-engineer-gcp-cloud-data-platform-amsterdam-405634"
+      "https://www.arbeitnow.co.uk/jobs/companies/sonyinteractiveentertainmentglobal/lead-data-engineer-london-117025"
     ]
   }
 ]
