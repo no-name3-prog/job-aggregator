@@ -140,6 +140,25 @@
     ]
   },
   {
+    "company": "All Your BI",
+    "jobCount": 2,
+    "sources": [
+      "arbeitnow"
+    ],
+    "locations": [
+      "Berlin",
+      "Remote job"
+    ],
+    "sampleTitles": [
+      "Data Engineering Manager",
+      "Data Engineering Manager"
+    ],
+    "officialUrls": [
+      "https://www.arbeitnow.com/jobs/companies/all-your-bi/data-engineering-manager-berlin-295799",
+      "https://www.arbeitnow.nl/jobs/companies/all-your-bi/remote-data-engineering-manager-rotterdam-130261"
+    ]
+  },
+  {
     "company": "Anthropic",
     "jobCount": 2,
     "sources": [
@@ -174,6 +193,25 @@
     "officialUrls": [
       "https://boards.greenhouse.io/cloudflare/jobs/8395358?gh_jid=8395358",
       "https://boards.greenhouse.io/cloudflare/jobs/8055118?gh_jid=8055118"
+    ]
+  },
+  {
+    "company": "Lingaro",
+    "jobCount": 2,
+    "sources": [
+      "jobicy"
+    ],
+    "locations": [
+      "Mexico",
+      "Poland"
+    ],
+    "sampleTitles": [
+      "Data Engineer GCP Mexico",
+      "Azure Data Engineering Tech Lead"
+    ],
+    "officialUrls": [
+      "https://jobicy.com/jobs/168201-data-engineer-gcp-mexico",
+      "https://jobicy.com/jobs/168197-azure-data-engineering-tech-lead"
     ]
   },
   {
@@ -233,19 +271,19 @@
     ]
   },
   {
-    "company": "Getyourguide",
+    "company": "Autoriteit Financiele Markten",
     "jobCount": 1,
     "sources": [
       "arbeitnow"
     ],
     "locations": [
-      "Berlin"
+      "Amsterdam, Noord-Holland, Nederland"
     ],
     "sampleTitles": [
-      "Data Engineering Manager, Finance"
+      "Data Engineer financiële dienstverlening"
     ],
     "officialUrls": [
-      "https://www.arbeitnow.com/jobs/companies/getyourguide/data-engineering-manager-finance-berlin-217640"
+      "https://www.arbeitnow.nl/jobs/companies/autoriteit-financiele-markten/data-engineer-financiele-dienstverlening-amsterdam-278195"
     ]
   },
   {
@@ -265,38 +303,6 @@
     ]
   },
   {
-    "company": "Immersivelabs",
-    "jobCount": 1,
-    "sources": [
-      "arbeitnow"
-    ],
-    "locations": [
-      "United Kingdom"
-    ],
-    "sampleTitles": [
-      "Senior Analytics Engineer - UK (Remote)"
-    ],
-    "officialUrls": [
-      "https://www.arbeitnow.co.uk/jobs/companies/immersivelabs/senior-analytics-engineer-uk-remote-united-kingdom-51456"
-    ]
-  },
-  {
-    "company": "Itility B.V.",
-    "jobCount": 1,
-    "sources": [
-      "arbeitnow"
-    ],
-    "locations": [
-      "Eindhoven, Noord-Brabant, Netherlands"
-    ],
-    "sampleTitles": [
-      "Junior Data Engineer"
-    ],
-    "officialUrls": [
-      "https://www.arbeitnow.nl/jobs/companies/itility-bv/junior-data-engineer-eindhoven-481076"
-    ]
-  },
-  {
     "company": "Lemon.io",
     "jobCount": 1,
     "sources": [
@@ -310,22 +316,6 @@
     ],
     "officialUrls": [
       "https://remotive.com/remote-jobs/data/senior-data-engineer-2091137"
-    ]
-  },
-  {
-    "company": "LendingTree",
-    "jobCount": 1,
-    "sources": [
-      "jobicy"
-    ],
-    "locations": [
-      "USA"
-    ],
-    "sampleTitles": [
-      "Senior Data Engineer"
-    ],
-    "officialUrls": [
-      "https://jobicy.com/jobs/159828-senior-data-engineer-9"
     ]
   },
   {
@@ -374,22 +364,6 @@
     ],
     "officialUrls": [
       "https://job-boards.greenhouse.io/scaleai/jobs/4713597005"
-    ]
-  },
-  {
-    "company": "sonyinteractiveentertainmentglobal",
-    "jobCount": 1,
-    "sources": [
-      "arbeitnow"
-    ],
-    "locations": [
-      "London"
-    ],
-    "sampleTitles": [
-      "Lead Data Engineer"
-    ],
-    "officialUrls": [
-      "https://www.arbeitnow.co.uk/jobs/companies/sonyinteractiveentertainmentglobal/lead-data-engineer-london-117025"
     ]
   }
 ]
