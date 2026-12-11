@@ -1,11 +1,12 @@
 [
   {
     "company": "Salesforce",
-    "jobCount": 7,
+    "jobCount": 8,
     "sources": [
       "workday"
     ],
     "locations": [
+      "Texas - Austin",
       "California - San Francisco",
       "2 Locations",
       "India - Hyderabad",
@@ -13,6 +14,7 @@
       "Ireland - Dublin"
     ],
     "sampleTitles": [
+      "Analytics Engineer",
       "Senior Data Engineer, Salesforce Data Health Insights",
       "Lead Data Engineer,  Salesforce Health Insights",
       "Data Engineering LMTS",
@@ -22,11 +24,11 @@
       "Data Engineering Senior Associate- Finance"
     ],
     "officialUrls": [
+      "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Texas---Austin/Analytics-Engineer_JR370566",
       "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Senior-Data-Engineer--Salesforce-Data-Health-Insights_JR370149",
       "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Lead-Data-Engineer---Salesforce-Health-Insights_JR368706",
       "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Data-Engineering-SMTS-LMTS--Revenue-Analytics_JR364686",
-      "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Director--Data-Engineering--Salesforce-Health-Insights_JR368702",
-      "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Mexico---Mexico-City/Data-Engineer-Senior_JR363793"
+      "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Director--Data-Engineering--Salesforce-Health-Insights_JR368702"
     ]
   },
   {
@@ -81,20 +83,23 @@
   },
   {
     "company": "Lyft",
-    "jobCount": 4,
+    "jobCount": 5,
     "sources": [
       "greenhouse"
     ],
     "locations": [
+      "Mexico City, Mexico",
       "Toronto, Canada"
     ],
     "sampleTitles": [
+      "Data Engineer, Safety & Customer Care",
       "Data Engineer - Corporate Data, Analytics & AI",
       "Data Engineer",
       "Data Engineer Intern (Summer 2027)",
       "Data Engineer"
     ],
     "officialUrls": [
+      "https://app.careerpuck.com/job-board/lyft/job/8979257002?gh_jid=8979257002",
       "https://app.careerpuck.com/job-board/lyft/job/8971624002?gh_jid=8971624002",
       "https://app.careerpuck.com/job-board/lyft/job/8931413002?gh_jid=8931413002",
       "https://app.careerpuck.com/job-board/lyft/job/8797376002?gh_jid=8797376002",
@@ -237,35 +242,19 @@
     ]
   },
   {
-    "company": "1KOMMA5˚",
+    "company": "Airbnb",
     "jobCount": 1,
     "sources": [
-      "arbeitnow"
+      "greenhouse"
     ],
     "locations": [
-      "Berlin"
+      "United States"
     ],
     "sampleTitles": [
-      "Werkstudent:in / Praktikant:in: Analytics Engineering & BI – Supply Chain (m/w/d)"
+      "Senior Staff Data Engineer - Data Stewardship"
     ],
     "officialUrls": [
-      "https://www.arbeitnow.com/jobs/companies/1komma50/werkstudentin-praktikantin-analytics-engineering-bi-supply-chain-berlin-332961"
-    ]
-  },
-  {
-    "company": "Autoriteit Financiele Markten",
-    "jobCount": 1,
-    "sources": [
-      "arbeitnow"
-    ],
-    "locations": [
-      "Amsterdam, Noord-Holland, Nederland"
-    ],
-    "sampleTitles": [
-      "Data Engineer financiële dienstverlening"
-    ],
-    "officialUrls": [
-      "https://www.arbeitnow.nl/jobs/companies/autoriteit-financiele-markten/data-engineer-financiele-dienstverlening-amsterdam-278195"
+      "https://careers.airbnb.com/positions/7998356?gh_jid=7998356"
     ]
   },
   {
@@ -333,38 +322,6 @@
     ]
   },
   {
-    "company": "ocadogroup",
-    "jobCount": 1,
-    "sources": [
-      "arbeitnow"
-    ],
-    "locations": [
-      "Hatfield"
-    ],
-    "sampleTitles": [
-      "Data Engineer"
-    ],
-    "officialUrls": [
-      "https://www.arbeitnow.co.uk/jobs/companies/ocadogroup/data-engineer-hatfield-46237"
-    ]
-  },
-  {
-    "company": "Pleo",
-    "jobCount": 1,
-    "sources": [
-      "jobicy"
-    ],
-    "locations": [
-      "Denmark,  Portugal,  Spain,  UK"
-    ],
-    "sampleTitles": [
-      "Staff Analytics Engineer"
-    ],
-    "officialUrls": [
-      "https://jobicy.com/jobs/168324-staff-analytics-engineer-4"
-    ]
-  },
-  {
     "company": "Robinhood",
     "jobCount": 1,
     "sources": [
@@ -397,19 +354,51 @@
     ]
   },
   {
-    "company": "Windhoff Group",
+    "company": "Street Group",
     "jobCount": 1,
     "sources": [
       "arbeitnow"
     ],
     "locations": [
-      "Berlin"
+      "Manchester"
     ],
     "sampleTitles": [
-      "Senior Data Engineer (m/w/d) – Schwerpunkt Databricks"
+      "Senior Data Engineer"
     ],
     "officialUrls": [
-      "https://www.arbeitnow.com/jobs/companies/windhoff-group/senior-data-engineer-schwerpunkt-databricks-berlin-185913"
+      "https://www.arbeitnow.co.uk/jobs/companies/street-group/senior-data-engineer-manchester-8351"
+    ]
+  },
+  {
+    "company": "SumUp",
+    "jobCount": 1,
+    "sources": [
+      "arbeitnow"
+    ],
+    "locations": [
+      "Berlin, Germany"
+    ],
+    "sampleTitles": [
+      "Analytics Engineer - Global Fraud Prevention"
+    ],
+    "officialUrls": [
+      "https://www.arbeitnow.com/jobs/companies/sumup/analytics-engineer-global-fraud-prevention-berlin-27449"
+    ]
+  },
+  {
+    "company": "Vestiairecollective",
+    "jobCount": 1,
+    "sources": [
+      "arbeitnow"
+    ],
+    "locations": [
+      "Paris"
+    ],
+    "sampleTitles": [
+      "Senior Analytics Engineer"
+    ],
+    "officialUrls": [
+      "https://www.arbeitnow.fr/jobs/companies/vestiairecollective/senior-analytics-engineer-paris-242833"
     ]
   }
 ]
