@@ -1,12 +1,12 @@
 {
-  "lastRunAt": "2026-12-11T08:50:38.818Z",
-  "durationMs": 17541,
-  "totalJobs": 2794,
+  "lastRunAt": "2026-12-12T02:06:52.313Z",
+  "durationMs": 32727,
+  "totalJobs": 2889,
   "sources": [
     {
       "source": "remotive",
-      "fetched": 14,
-      "kept": 14
+      "fetched": 13,
+      "kept": 13
     },
     {
       "source": "arbeitnow",
@@ -25,13 +25,13 @@
     },
     {
       "source": "greenhouse",
-      "fetched": 1999,
-      "kept": 1999
+      "fetched": 1992,
+      "kept": 1992
     },
     {
       "source": "workday",
-      "fetched": 100,
-      "kept": 100
+      "fetched": 204,
+      "kept": 204
     },
     {
       "source": "lever",
@@ -40,8 +40,8 @@
     },
     {
       "source": "ashby",
-      "fetched": 231,
-      "kept": 231
+      "fetched": 230,
+      "kept": 230
     },
     {
       "source": "eightfold",

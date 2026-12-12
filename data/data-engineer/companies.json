@@ -6,16 +6,16 @@
       "workday"
     ],
     "locations": [
-      "Texas - Austin",
       "California - San Francisco",
+      "Texas - Austin",
       "2 Locations",
       "India - Hyderabad",
       "Mexico - Mexico City",
       "Ireland - Dublin"
     ],
     "sampleTitles": [
-      "Analytics Engineer",
       "Senior Data Engineer, Salesforce Data Health Insights",
+      "Analytics Engineer",
       "Lead Data Engineer,  Salesforce Health Insights",
       "Data Engineering LMTS",
       "Director, Data Engineering, Salesforce Health Insights",
@@ -24,8 +24,8 @@
       "Data Engineering Senior Associate- Finance"
     ],
     "officialUrls": [
-      "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Texas---Austin/Analytics-Engineer_JR370566",
       "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Senior-Data-Engineer--Salesforce-Data-Health-Insights_JR370149",
+      "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Texas---Austin/Analytics-Engineer_JR370566",
       "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Lead-Data-Engineer---Salesforce-Health-Insights_JR368706",
       "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Data-Engineering-SMTS-LMTS--Revenue-Analytics_JR364686",
       "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Director--Data-Engineering--Salesforce-Health-Insights_JR368702"
@@ -107,24 +107,25 @@
     ]
   },
   {
-    "company": "Discord",
+    "company": "Adobe",
     "jobCount": 3,
     "sources": [
-      "greenhouse"
+      "workday"
     ],
     "locations": [
-      "San Francisco Bay Area",
-      "Remote (U.S.)"
+      "Bangalore",
+      "2 Locations",
+      "Noida"
     ],
     "sampleTitles": [
-      "Data Engineer",
-      "Staff Data Engineer",
-      "Senior Data Engineer, Ads"
+      "Senior Data Engineer",
+      "Staff Security Data Engineer",
+      "Data Engineer 3 -  PySpark, Databricks (Data & AI Governance)"
     ],
     "officialUrls": [
-      "https://job-boards.greenhouse.io/discord/jobs/8942144002",
-      "https://job-boards.greenhouse.io/discord/jobs/8691572002",
-      "https://job-boards.greenhouse.io/discord/jobs/8299493002"
+      "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Professional-Services-Consultant-4_R173706-1",
+      "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Staff-Security-Data-Engineer_R171875-1",
+      "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Data-Engineer-3----PySpark--Databricks--Data---AI-Governance-_R173685"
     ]
   },
   {
@@ -183,6 +184,24 @@
     "officialUrls": [
       "https://boards.greenhouse.io/cloudflare/jobs/8395358?gh_jid=8395358",
       "https://boards.greenhouse.io/cloudflare/jobs/8055118?gh_jid=8055118"
+    ]
+  },
+  {
+    "company": "Discord",
+    "jobCount": 2,
+    "sources": [
+      "greenhouse"
+    ],
+    "locations": [
+      "San Francisco Bay Area"
+    ],
+    "sampleTitles": [
+      "Data Engineer",
+      "Staff Data Engineer"
+    ],
+    "officialUrls": [
+      "https://job-boards.greenhouse.io/discord/jobs/8942144002",
+      "https://job-boards.greenhouse.io/discord/jobs/8691572002"
     ]
   },
   {
@@ -258,19 +277,51 @@
     ]
   },
   {
-    "company": "Conflux",
+    "company": "Davinciderivatives",
     "jobCount": 1,
     "sources": [
       "arbeitnow"
     ],
     "locations": [
-      "Utrecht, Utrecht, Nederland"
+      "Amsterdam"
     ],
     "sampleTitles": [
-      "Senior Data Engineering Consultant"
+      "Data Engineer"
     ],
     "officialUrls": [
-      "https://www.arbeitnow.nl/jobs/companies/conflux/senior-data-engineering-consultant-utrecht-36825"
+      "https://www.arbeitnow.nl/jobs/companies/davinciderivatives/data-engineer-amsterdam-4315"
+    ]
+  },
+  {
+    "company": "Decathlontechnology",
+    "jobCount": 1,
+    "sources": [
+      "arbeitnow"
+    ],
+    "locations": [
+      "Lille - Jardin des Plantes, Nord"
+    ],
+    "sampleTitles": [
+      "HRIS - Lead Analytics Engineer (f/m/d)"
+    ],
+    "officialUrls": [
+      "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/hris-lead-analytics-engineer-lille-jardin-des-plantes-nord-269082"
+    ]
+  },
+  {
+    "company": "FLEURY MICHON",
+    "jobCount": 1,
+    "sources": [
+      "arbeitnow"
+    ],
+    "locations": [
+      "Pouzauges, Pays de la Loire, France"
+    ],
+    "sampleTitles": [
+      "STAGE -  Data Engineer / IA F/H- Janvier 2027"
+    ],
+    "officialUrls": [
+      "https://www.arbeitnow.fr/jobs/companies/fleury-michon/stage-data-engineer-ia-f-h-janvier-2027-pouzauges-8919"
     ]
   },
   {
@@ -287,6 +338,38 @@
     ],
     "officialUrls": [
       "https://job-boards.greenhouse.io/gitlab/jobs/8883003002"
+    ]
+  },
+  {
+    "company": "GradeMatch",
+    "jobCount": 1,
+    "sources": [
+      "arbeitnow"
+    ],
+    "locations": [
+      "Venlo, Limburg, Nederland"
+    ],
+    "sampleTitles": [
+      "Microsoft Data & Analytics Engineer"
+    ],
+    "officialUrls": [
+      "https://www.arbeitnow.nl/jobs/companies/gradematch/microsoft-data-analytics-engineer-venlo-345335"
+    ]
+  },
+  {
+    "company": "KRALLMANN AG",
+    "jobCount": 1,
+    "sources": [
+      "arbeitnow"
+    ],
+    "locations": [
+      "Berlin"
+    ],
+    "sampleTitles": [
+      "Senior Data Engineer - Azure Cloud (m/w/d)"
+    ],
+    "officialUrls": [
+      "https://www.arbeitnow.com/jobs/companies/krallmann-ag/senior-data-engineer-azure-cloud-berlin-72990"
     ]
   },
   {
@@ -322,6 +405,54 @@
     ]
   },
   {
+    "company": "NVIDIA",
+    "jobCount": 1,
+    "sources": [
+      "workday"
+    ],
+    "locations": [
+      "India, Pune"
+    ],
+    "sampleTitles": [
+      "Senior Data Platform Engineer"
+    ],
+    "officialUrls": [
+      "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/Senior-Data-Platform-Engineer_JR2030586"
+    ]
+  },
+  {
+    "company": "PROSTAFF Schweiz GmbH",
+    "jobCount": 1,
+    "sources": [
+      "arbeitnow"
+    ],
+    "locations": [
+      "Zürich"
+    ],
+    "sampleTitles": [
+      "Senior Data Warehouse Engineer – Pentaho"
+    ],
+    "officialUrls": [
+      "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/senior-data-warehouse-engineer-pentaho-zurich-466687"
+    ]
+  },
+  {
+    "company": "Puur Data",
+    "jobCount": 1,
+    "sources": [
+      "arbeitnow"
+    ],
+    "locations": [
+      "Ede, Gelderland, Nederland"
+    ],
+    "sampleTitles": [
+      "Data Engineer"
+    ],
+    "officialUrls": [
+      "https://www.arbeitnow.nl/jobs/companies/puur-data/data-engineer-ede-134770"
+    ]
+  },
+  {
     "company": "Robinhood",
     "jobCount": 1,
     "sources": [
@@ -354,51 +485,35 @@
     ]
   },
   {
-    "company": "Street Group",
+    "company": "SHIFTBASE B.V.",
     "jobCount": 1,
     "sources": [
       "arbeitnow"
     ],
     "locations": [
-      "Manchester"
+      "Zoetermeer, Zuid-Holland, Netherlands"
     ],
     "sampleTitles": [
       "Senior Data Engineer"
     ],
     "officialUrls": [
-      "https://www.arbeitnow.co.uk/jobs/companies/street-group/senior-data-engineer-manchester-8351"
+      "https://www.arbeitnow.nl/jobs/companies/shiftbase-bv/senior-data-engineer-zoetermeer-139542"
     ]
   },
   {
-    "company": "SumUp",
+    "company": "Wavestone Germany AG",
     "jobCount": 1,
     "sources": [
       "arbeitnow"
     ],
     "locations": [
-      "Berlin, Germany"
+      "Bern"
     ],
     "sampleTitles": [
-      "Analytics Engineer - Global Fraud Prevention"
+      "Senior Database & Data Engineer (m/w/d) - SQL, PL/SQL, Python (Ref.Nr.: 48562)"
     ],
     "officialUrls": [
-      "https://www.arbeitnow.com/jobs/companies/sumup/analytics-engineer-global-fraud-prevention-berlin-27449"
-    ]
-  },
-  {
-    "company": "Vestiairecollective",
-    "jobCount": 1,
-    "sources": [
-      "arbeitnow"
-    ],
-    "locations": [
-      "Paris"
-    ],
-    "sampleTitles": [
-      "Senior Analytics Engineer"
-    ],
-    "officialUrls": [
-      "https://www.arbeitnow.fr/jobs/companies/vestiairecollective/senior-analytics-engineer-paris-242833"
+      "https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/senior-database-data-engineer-sql-pl-sql-python-refnr-48562-bern-473243"
     ]
   }
 ]
