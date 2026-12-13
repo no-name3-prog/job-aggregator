@@ -107,23 +107,25 @@
     ]
   },
   {
-    "company": "Lingaro",
+    "company": "Adobe",
     "jobCount": 3,
     "sources": [
-      "jobicy"
+      "workday"
     ],
     "locations": [
-      "Poland"
+      "Bangalore",
+      "2 Locations",
+      "Noida"
     ],
     "sampleTitles": [
-      "Senior AWS Data Engineer - freelance",
-      "GCP Data Engineer - freelance",
-      "GCP Data Engineer"
+      "Senior Data Engineer",
+      "Staff Security Data Engineer",
+      "Data Engineer 3 -  PySpark, Databricks (Data & AI Governance)"
     ],
     "officialUrls": [
-      "https://jobicy.com/jobs/168616-senior-aws-data-engineer-freelance",
-      "https://jobicy.com/jobs/168609-gcp-data-engineer-freelance",
-      "https://jobicy.com/jobs/168608-gcp-data-engineer"
+      "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Professional-Services-Consultant-4_R173706-1",
+      "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Staff-Security-Data-Engineer_R171875-1",
+      "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Data-Engineer-3----PySpark--Databricks--Data---AI-Governance-_R173685"
     ]
   },
   {
@@ -275,22 +277,6 @@
     ]
   },
   {
-    "company": "Clasp",
-    "jobCount": 1,
-    "sources": [
-      "jobicy"
-    ],
-    "locations": [
-      "USA"
-    ],
-    "sampleTitles": [
-      "Senior Data Engineer"
-    ],
-    "officialUrls": [
-      "https://jobicy.com/jobs/168644-senior-data-engineer-12"
-    ]
-  },
-  {
     "company": "GitLab",
     "jobCount": 1,
     "sources": [
@@ -304,6 +290,22 @@
     ],
     "officialUrls": [
       "https://job-boards.greenhouse.io/gitlab/jobs/8883003002"
+    ]
+  },
+  {
+    "company": "Kraken",
+    "jobCount": 1,
+    "sources": [
+      "arbeitnow"
+    ],
+    "locations": [
+      "London, UK"
+    ],
+    "sampleTitles": [
+      "Data Engineer"
+    ],
+    "officialUrls": [
+      "https://www.arbeitnow.co.uk/jobs/companies/kraken/data-engineer-london-290379"
     ]
   },
   {
@@ -355,22 +357,6 @@
     ]
   },
   {
-    "company": "PROSTAFF Schweiz GmbH",
-    "jobCount": 1,
-    "sources": [
-      "arbeitnow"
-    ],
-    "locations": [
-      "Zürich"
-    ],
-    "sampleTitles": [
-      "Senior Data Warehouse Engineer – Pentaho"
-    ],
-    "officialUrls": [
-      "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/senior-data-warehouse-engineer-pentaho-zurich-466687"
-    ]
-  },
-  {
     "company": "Robinhood",
     "jobCount": 1,
     "sources": [
@@ -400,6 +386,38 @@
     ],
     "officialUrls": [
       "https://job-boards.greenhouse.io/scaleai/jobs/4713597005"
+    ]
+  },
+  {
+    "company": "Supabase",
+    "jobCount": 1,
+    "sources": [
+      "jobicy"
+    ],
+    "locations": [
+      "Anywhere"
+    ],
+    "sampleTitles": [
+      "FinOps Data Engineer"
+    ],
+    "officialUrls": [
+      "https://jobicy.com/jobs/161693-finops-data-engineer"
+    ]
+  },
+  {
+    "company": "virtual7 GmbH",
+    "jobCount": 1,
+    "sources": [
+      "arbeitnow"
+    ],
+    "locations": [
+      "Homeoffice"
+    ],
+    "sampleTitles": [
+      "Senior Oracle Data Engineer (m/w/d)"
+    ],
+    "officialUrls": [
+      "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-454497"
     ]
   },
   {
