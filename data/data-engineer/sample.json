@@ -1,80 +1,113 @@
 [
   {
-    "id": "jobicy:161693",
-    "externalId": "161693",
-    "source": "jobicy",
-    "title": "FinOps Data Engineer",
-    "company": "Supabase",
-    "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/06/611d3bfa-221.png",
-    "location": "Anywhere",
-    "remote": true,
-    "url": "https://jobicy.com/jobs/161693-finops-data-engineer",
-    "description": "About the Role\n We're looking for a FinOps Data Engineer to help drive cost optimization and cloud financial governance across our AWS infrastructure and GCP footprint. You'll work cross-functionally with Engineering, Finance, and Product to find and ship savings, build the tooling necessary to maximize efficiency of every dollar spent in the cloud, and cultivate a culture of cost awareness across engineering teams. This role owns the data side of that mission: the models, pipelines, and analysis that make cost, usage, and margin numbers trustworthy across the company.\n This is a hands-on engineering role, not an analyst seat. You'll do the schlep work other teams don't have time for, digging into a bucket's access pattern, writing the dbt model or Python pipeline that ships the fix, building the cost-vs-revenue mart that answers a margin question once instead of every time, and chasing a number until it reconciles. Strong communication matters as much as technical depth, you'll regularly explain a savings case or a data model's implications to an engineering team, a finance stakeholder, and a leadership audience in the same week.\n What You'll Be Responsible For\n In this role, you'll:\n Find and ship savings across AWS and GCP: Analyze billing, usage, and cost trends to identify opportunities, rightsizing, storage lifecycle policies, data transfer, and spot/auto-scaling. Take ideas from identification through to a realized dollar figure, not just a recommendation.\n Build and maintain the FinOps data pipeline: Design and run the BigQuery/dbt models that turn raw billing and usage data (CUR, Storage Lens) into reconciled, trustworthy mart tables, the foundation everything else in FinOps is built on.\n Build cost-vs-revenue and customer segmentation models: Model unit economics and margin by product line and customer segment, and extend coverage as new products and segments come online.\n Apply data science to cost and usage data: Build forecasting models, detect anomali…",
-    "tags": [
-      "Data Science & Analytics",
-      "Any"
-    ],
-    "jobType": "Full-Time",
-    "postedAt": "2026-12-13T03:32:35.000Z",
-    "scrapedAt": "2026-12-13T07:17:45.749Z"
-  },
-  {
-    "id": "arbeitnow:data-engineer-london-290379",
-    "externalId": "data-engineer-london-290379",
+    "id": "arbeitnow:analytics-engineer-amsterdam-179491",
+    "externalId": "analytics-engineer-amsterdam-179491",
     "source": "arbeitnow",
-    "title": "Data Engineer",
-    "company": "Kraken",
-    "location": "London, UK",
+    "title": "Analytics Engineer",
+    "company": "Mollie",
+    "location": "Amsterdam",
     "remote": false,
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/kraken/data-engineer-london-290379",
-    "description": "Help us use technology to make a big green dent in the universe!\n Kraken powers some of the most innovative global developments in energy.\n We create the technology that redefines utilities and unlocks a new energy system of the future. By optimising renewable generation, building a more intelligent grid, and empowering utilities to deliver an exceptional customer experience, our operating system is transforming the industry worldwide.\n It’s an incredibly exciting time to work in energy. Join us on our mission to improve the lives of ONE BILLION humans within the decade and shape a cleaner, better future for everyone.\n About Our Data Platform Team\n At Kraken we've developed a data platform that is used by our retail energy business clients around the world. The platform empowers users with self-service data analytics and automates our data processing workflows, from simple ETL jobs to ML training and prediction.\n The data platform team works across the whole customer domain on anything from natural language understanding of our customer communications to processing billions of smart meter readings every day to support clients in creating customised and market leading smart energy tariffs.\n As the volume, scope and geographical range of our data offerings rapidly expand, we're looking for an experienced data engineer to join the team to help us build and maintain our platform, pipelines and data sources.\n We're passionate about building great technology to change the way customers use, and think about, energy for the good of the planet. This is a fantastic opportunity to work with us on data problems that genuinely move us closer to Net Zero, and support the energy transition.\n What You'll Do:\n Build the platform used by Analytics Engineers to transform raw data into insight for the rest of the business - dbt is a powerful tool and we’ve built our own wrapper around it to maximise its effectiveness at Kraken\n Investigate and implement new tooling where appropriate,…",
+    "url": "https://www.arbeitnow.nl/jobs/companies/mollie/analytics-engineer-amsterdam-179491",
+    "description": "Build with us\n Since 2004, we've had one clear goal: to make payments and money management effortless for every business in Europe.\n Today, more than 250,000 companies use Mollie to get paid, manage money and grow – with products designed to be simple, scalable, and dependable.\n With 950+ Mollies across 14+ locations, we care deeply about autonomy and craft. So we work in small teams, with real ownership, and we trust you to make the right decisions.\n We're building for the long term, so we provide the tools you need, processes you can rely on, and a balanced work environment to help you do work you're proud of.\n Sound like your kind of place? Let's build together.\n   Your impact\n Mollie has an important role and responsibility in the financial ecosystem, handling customer funds with a high degree of diligence and scrutiny. The financial services domain sits at the core of Mollie, it orchestrates all money movements to power all of Mollie's financial products.\n Analytics engineering plays an important role in this ecosystem, as these core financial processes handle massive, complex volumes of data originating from different internal systems. By establishing robust data pipelines, maintaining automated data quality checks, and fostering deep collaboration with cross functional partners in Engineering and Treasury & Merchant Finance, the Analytics Engineering team ensures full data integrity and enables the daily reconciliation of Mollie's books.\n You will be working on creating and maintaining critical data assets that enable Mollie to reconcile their books. This involves creating and maintaining solid dbt data models from raw source data to consumable mart tables. You will play a part in creating and maintaining tooling to visualize and report the required data, mostly in our BI tooling that makes it easy for the end user to extract the required data. To do this, you will be working closely with engineers to understand the inner workings of Mollie's money movements…",
     "tags": [
-      "Tech Development",
+      "Engineering",
       "Full Time"
     ],
     "jobType": "Full Time",
-    "postedAt": "2026-12-13T00:40:12.000Z",
-    "scrapedAt": "2026-12-13T07:17:45.444Z"
+    "postedAt": "2026-12-13T21:40:17.000Z",
+    "scrapedAt": "2026-12-14T00:28:07.931Z"
   },
   {
-    "id": "arbeitnow:remote-senior-oracle-data-engineer-karlsruhe-454497",
-    "externalId": "remote-senior-oracle-data-engineer-karlsruhe-454497",
+    "id": "arbeitnow:data-platform-engineer-berlin-403464",
+    "externalId": "data-platform-engineer-berlin-403464",
     "source": "arbeitnow",
-    "title": "Senior Oracle Data Engineer (m/w/d)",
-    "company": "virtual7 GmbH",
-    "location": "Homeoffice",
-    "remote": true,
-    "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-454497",
-    "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Customer Clusters Finance.\n DEINE MISSION Als Senior Oracle Data Engineer (m/w/d) übernimmst du fachliche Verantwortung für anspruchsvolle Datenbanklösungen und gestaltest performante, sichere Anwendungen auf Basis von Oracle-Technologien. Du bringst deine Expertise in SQL, PL/SQL und Oracle Data Integrator ein, koordinierst das Entwicklerteam und sorgst mit sicherem Auftreten dafür, dass Projektleitung und Endkunde jederzeit bestens abgeholt sind.\n Deine Aufgaben:\n Entwicklung und Weiterentwicklung von Datenbanklösungen auf Basis von Oracle sowie SQL und PL/SQL\n Erfahrung in der Konzeption und Umsetzung von Integrationsprozessen mit Oracle Data Integrator (ODI) sind wünschenswert\n Übernahme fachlicher Verantwortung für Themen und Anforderungen im Projektkontext\n Aktive Unterstützung und Koordination des Entwicklerteams\n Zügige Einarbeitung in neue Technologien und Themenstellungen\n Nutzung von Jira und Confluence zur Planung, Dokumentation und Nachverfolgung der Entwicklungsarbeiten\n Sicherer Umgang mit Git und gängigen Entwicklungswerkzeugen wie Visual Studio Code\n Moderation, Kommunikation und adressatengerechte Vermittlung technischer Inhalte\n Sicheres Auftreten in Abstimmungen mit der Projektleitung und dem Endkunden\n DAS IST UNS WICHTIG Sehr gute Kenntnisse in Oracle-Datenbanken sowie SQL und PL/SQL\n Grundkenntnisse in Oracle Data Integrator (ODI)\n Erfahrung mit Jira und Confluence\n Sicherer Umgang mit Git und gängigen Entwicklungswerkzeugen, beispielsweise Visual Studio Code\n Fähigkeit zur Übernahme fachlicher Verantwortung\n Gute Moderations-, K…",
-    "tags": [
-      "Customer Cluster Finance",
-      "Remote",
-      "Experienced",
-      "fulltime permanent"
-    ],
-    "jobType": "Experienced",
-    "postedAt": "2026-12-12T21:31:26.000Z",
-    "scrapedAt": "2026-12-13T07:17:45.444Z"
-  },
-  {
-    "id": "arbeitnow:senior-database-data-engineer-sql-pl-sql-python-refnr-48562-bern-473243",
-    "externalId": "senior-database-data-engineer-sql-pl-sql-python-refnr-48562-bern-473243",
-    "source": "arbeitnow",
-    "title": "Senior Database & Data Engineer (m/w/d) - SQL, PL/SQL, Python (Ref.Nr.: 48562)",
-    "company": "Wavestone Germany AG",
-    "location": "Bern",
+    "title": "Data Platform Engineer (m/w/d)",
+    "company": "ANGEHEUERT GmbH",
+    "location": "Berlin",
     "remote": false,
-    "url": "https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/senior-database-data-engineer-sql-pl-sql-python-refnr-48562-bern-473243",
-    "description": "Für ein langfristiges Projekt bei unserem Kunden in Bern (mit Remote-Anteil - pro Woche) suchen wir einen Senior Database & Data Engineer (m/w/d) - SQL, PL/SQL, Python.\n Key Facts\nStart: 04.01.2027\nDauer: 12 Monate /\nAuslastung: 100 %\nEinsatzart:\nEinsatzort: Bern\nEinsatzland: Schweiz\n Ihre Aufgaben\n• Daten auf einer zentralen Vertriebsplattform aufbereiten und pflegen, einschliesslich Netz- und Tarifdaten sowie der Grundlagen für Zonenpläne und Tarifierung\n• Als 3rd-Level-Support Produktionsstörungen im Vertriebssystem des öffentlichen Verkehrs analysieren, Ursachenanalysen durchführen, Softwarefehler an die zuständigen Entwicklungsteams eskalieren und die Fehlerbehebung unterstützen\n• Berichte und Ad-hoc-Datenauszüge für Datenmanager bereitstellen, Reporting-Anforderungen umsetzen, Berichte in einem unterstützenden Reporting-Tool implementieren und sie bei Änderungen am Datenmodell oder an den Anforderungen pflegen\n• SQL- und PL/SQL-Skripte für das Data-Management-Team erstellen und Workarounds für fehlende GUI-Funktionalitäten bei der Datenerfassung bereitstellen\n• Datenmutationen und -korrekturen per Batch-Verarbeitung in der Datenbank durchführen und Daten in Bereichen pflegen, die nicht durch das Pflege-Tool abgedeckt sind, einschliesslich wöchentlicher Änderungen sowie Fahrplan- und Tarifmassnahmen\n• Daten aus CSV- und Excel-Dateien in die Datenbank konvertieren und laden\n• Datenbanksimulationen, beispielsweise für geplante Preisänderungen, durchführen, erforderliche Testdaten bereitstellen und Tests gemeinsam mit Fachvertretenden unterstützen\n• Fachliche Anforderungen im Bereich der Schweizer Tarifverbünde des öffentlichen Verkehrs analysieren, konzeptionelle Lösungen für neue Datenmodelle entwerfen, Werkzeuge für den Datenlebenszyklus implementieren sowie Prototypen entwickeln und Proofs of Concept für neue Lösungsansätze leiten\nMuss-Anforderungen\n• Gutes Verständnis fachlicher Konzepte und die Fähigkeit, diese in technische Lösungen und Datenstrukturen zu…",
+    "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/data-platform-engineer-berlin-403464",
+    "description": "Du möchtest nicht nur Daten verarbeiten, sondern eine moderne Datenplattform entwickeln, die Analysen, Reporting und datengetriebene Entscheidungen im gesamten Unternehmen ermöglicht?\n Dann könnte diese Position genau das Richtige für dich sein.\n Unser Kunde, ein  dynamisch wachsende E-Commerce Service Agentur in Berlin , zählt zu den erfolgreichsten Amazon-Händlern Deutschlands und vertreibt tausende Produkte\n Für den weiteren Ausbau der Data & Analytics Landschaft wird eine Persönlichkeit gesucht, die moderne Datenarchitekturen entwickelt und den Weg zu einer datengetriebenen Organisation aktiv mitgestaltet\n Deine Benefits Attraktive Vergütung:  Ein leistungsgerechtes Fixgehalt, das deiner Erfahrung und Qualifikation entspricht.\n Flexibles Arbeiten:  Hybrides Arbeitsmodell mit 2 Home-Office Tagen, einer 40-Stunden-Woche, Gleitzeit mit Arbeitsbeginn zwischen 6:00 und 10:00 Uhr.\n Langfristige Sicherheit:  Unbefristeter Arbeitsvertrag sowie 30 Urlaubstage in einem wirtschaftlich erfolgreichen und zukunftssicheren Unternehmen.\n Weiterentwicklung:  Ob fachlich oder persönlich – deine Entwicklung wird aktiv gefördert und langfristig begleitet.\n Modernes Arbeitsumfeld:  Freue dich auf ein modernes Büro im Berliner Bezirk Lichtenberg.\n Mobilität:  Ob mit den öffentlichen Verkehrsmitteln oder dem Auto – profitiere von einem bezuschussten Jobticket oder kostenlosen Parkplätzen direkt am Büro.\n Teamkultur:  Flache Hierarchien, offene Kommunikation, eine gelebte Du-Kultur und regelmäßige Team- sowie Firmenevents wie „Grill & Chill“ sorgen für ein starkes Miteinander.\n Verpflegung:  Kostenlose Getränke sowie frisches Obst stehen dir im Arbeitsalltag jederzeit zur Verfügung.\n Mitarbeitervorteile:  Profitiere von attraktiven Mitarbeiterrabatten auf das Sortiment sowie weiteren Corporate Benefits.\n Deine Aufgaben Als Data Engineer entwickelst und betreibst du moderne Datenplattformen in Microsoft Azure und Microsoft Fabric und sorgst dafür, dass hochwertige Daten zuverlässig für…",
     "tags": [
-      "Database Administration",
-      "Selbstständiger / freelancer",
-      "freelance",
-      "berufserfahren"
+      "Information technology",
+      "vocational",
+      "Full-time permanent",
+      "experienced"
     ],
-    "jobType": "Selbstständiger / freelancer",
-    "postedAt": "2026-12-11T16:01:02.000Z",
-    "scrapedAt": "2026-12-13T07:17:45.444Z"
+    "jobType": "Full-time permanent",
+    "postedAt": "2026-12-13T18:20:08.000Z",
+    "scrapedAt": "2026-12-14T00:28:07.931Z"
+  },
+  {
+    "id": "arbeitnow:senior-data-engineer-berlin-62048",
+    "externalId": "senior-data-engineer-berlin-62048",
+    "source": "arbeitnow",
+    "title": "Senior Data Engineer (m/w/d)",
+    "company": "ANGEHEUERT GmbH",
+    "location": "Berlin",
+    "remote": false,
+    "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-data-engineer-berlin-62048",
+    "description": "Du möchtest nicht nur Daten verarbeiten, sondern eine moderne Datenplattform entwickeln, die Analysen, Reporting und datengetriebene Entscheidungen im gesamten Unternehmen ermöglicht?\n Dann könnte diese Position genau das Richtige für dich sein.\n Unser Kunde, ein  dynamisch wachsende E-Commerce Service Agentur in Berlin , zählt zu den erfolgreichsten Amazon-Händlern Deutschlands und vertreibt tausende Produkte\n Für den weiteren Ausbau der Data & Analytics Landschaft wird eine Persönlichkeit gesucht, die moderne Datenarchitekturen entwickelt und den Weg zu einer datengetriebenen Organisation aktiv mitgestaltet\n Deine Benefits Attraktive Vergütung:  Ein leistungsgerechtes Fixgehalt, das deiner Erfahrung und Qualifikation entspricht.\n Flexibles Arbeiten:  Hybrides Arbeitsmodell mit 2 Home-Office Tagen, einer 40-Stunden-Woche, Gleitzeit mit Arbeitsbeginn zwischen 6:00 und 10:00 Uhr.\n Langfristige Sicherheit:  Unbefristeter Arbeitsvertrag sowie 30 Urlaubstage in einem wirtschaftlich erfolgreichen und zukunftssicheren Unternehmen.\n Weiterentwicklung:  Ob fachlich oder persönlich – deine Entwicklung wird aktiv gefördert und langfristig begleitet.\n Modernes Arbeitsumfeld:  Freue dich auf ein modernes Büro im Berliner Bezirk Lichtenberg.\n Mobilität:  Ob mit den öffentlichen Verkehrsmitteln oder dem Auto – profitiere von einem bezuschussten Jobticket oder kostenlosen Parkplätzen direkt am Büro.\n Teamkultur:  Flache Hierarchien, offene Kommunikation, eine gelebte Du-Kultur und regelmäßige Team- sowie Firmenevents wie „Grill & Chill“ sorgen für ein starkes Miteinander.\n Verpflegung:  Kostenlose Getränke sowie frisches Obst stehen dir im Arbeitsalltag jederzeit zur Verfügung.\n Mitarbeitervorteile:  Profitiere von attraktiven Mitarbeiterrabatten auf das Sortiment sowie weiteren Corporate Benefits.\n Deine Aufgaben Als Data Engineer entwickelst und betreibst du moderne Datenplattformen in Microsoft Azure und Microsoft Fabric und sorgst dafür, dass hochwertige Daten zuverlässig für…",
+    "tags": [
+      "Information technology",
+      "vocational",
+      "Full-time permanent",
+      "experienced"
+    ],
+    "jobType": "Full-time permanent",
+    "postedAt": "2026-12-13T18:20:08.000Z",
+    "scrapedAt": "2026-12-14T00:28:07.931Z"
+  },
+  {
+    "id": "arbeitnow:senior-data-engineer-databricks-uk-88859",
+    "externalId": "senior-data-engineer-databricks-uk-88859",
+    "source": "arbeitnow",
+    "title": "Senior Data Engineer (Databricks) - UK",
+    "company": "Datapao",
+    "location": "Unknown",
+    "remote": false,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/datapao/senior-data-engineer-databricks-uk-88859",
+    "description": "<div class=\"content-intro\"><div style=\"line-height: 1.4; text-align: justify;\"><span style=\"font-size: 10pt; font-family: arial, helvetica, sans-serif;\"><strong>At DATAPAO, data ignites passion, community fuels collaboration, and growth knows no bounds.</strong> We are a leading Data Engineering and AI consulting company <a href=\"https://datapao.com/databricks-euroventures-investment-datapao/\">backed by Databricks</a> and recognized for our unmatched delivery standards and rapid growth. We have been named <a href=\"https://www.databricks.com/blog/databricks-announces-2024-global-partner-awards\">Databricks EMEA Emerging Business Partner of the Year</a> (2024), <a href=\"https://datapao.com/databricks-gold-partner/\">achieved the Golden Tier status in the Databricks Partner Program</a>, and made three consecutive appearances on the <a href=\"https://www.ft.com/content/cb3e317e-e3cc-4e4a-a506-b755b2f94bb1\">Financial Times FT1000 list</a>.</span></div></div><p style=\"text-align: justify; line-height: 1.5;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 10pt;\">We are currently looking for a&nbsp;<strong>Senior Data Engineer</strong> to join us remotely in the UK as we plan to set up a hub in the UK in the following 6-12 months to enable our GTM strategy. </span><span style=\"font-family: arial, helvetica, sans-serif; font-size: 10pt;\">You will work with our EMEA and US customers to help them solve their data engineering, ML, ML Ops, and cloud migration puzzles.</span></p>\n<p style=\"text-align: justify; line-height: 1.5;\"><span style=\"font-family: arial, helvetica, sans-serif; font-size: 10pt;\"><em>\"As a Data Engineer at DATAPAO, you will have the unique opportunity to push the boundaries of technology and lead the way in how data transforms the world. We work with customers who want to innovate and change their industries. So it never gets boring! Sorting out a complex technical puzzle, setting up a new data architecture from scratch, or guiding our custo…",
+    "tags": [
+      "Data Engineering"
+    ],
+    "postedAt": "2026-12-13T15:55:26.000Z",
+    "scrapedAt": "2026-12-14T00:28:07.931Z"
+  },
+  {
+    "id": "arbeitnow:data-engineer-london-145137",
+    "externalId": "data-engineer-london-145137",
+    "source": "arbeitnow",
+    "title": "Data Engineer",
+    "company": "Cuspai",
+    "location": "London, UK",
+    "remote": false,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/cuspai/data-engineer-london-145137",
+    "description": "About CuspAI CuspAI is the frontier AI company on a mission to solve the breakthrough materials needed to power human progress. While nature took billions of years to perfect molecules, we are harnessing AI to unlock trillion-dollar materials breakthroughs in months, not millennia. Our founding team is the most cited in the world, comprised of world-class researchers in AI, chemistry and engineering.\nWe are working on some of the hardest and most important challenges including energy, clean water, the future of compute, and carbon capture, and this is just the start of what our 'search engine' for next-generation materials will unlock.\nWe invite you to be part of a diverse, innovative team at the intersection of AI and materials science, working to create impactful partnerships that drive innovation, scalability, and industry collaboration. This work matters. Your work matters.\n We’re on the cusp of the on-demand materials era. Join us.\n The Role We are seeking a Data Engineer with strong software engineering fundamentals to own, design, develop, test, secure, and deploy data-rich tools, services, and web applications. In this role, you will build the foundational data systems and platforms that enable our materials scientists, machine learning engineers, and partners to collaborate on diverse datasets at scale.\n Your Impact As a key member of our engineering team, you will bridge the gap between complex materials science data and real-world application. You will empower researchers and machine learning models with clean, structured, and accessible data, directly accelerating our ability to discover and design breakthrough materials.\n What You Will Do Own the full software lifecycle of data-rich tools, services, and web applications from design through to deployment and security.\n Build scalable data ingestion, processing, and cleaning pipelines to handle both structured and complex unstructured data.\n Develop data-intensive Python APIs and intuitive web applicatio…",
+    "tags": [
+      "Platform & Engineering",
+      "Full Time"
+    ],
+    "jobType": "Full Time",
+    "postedAt": "2026-12-13T12:40:14.000Z",
+    "scrapedAt": "2026-12-14T00:28:07.931Z"
+  },
+  {
+    "id": "arbeitnow:finance-systems-data-engineer-zurich-240263",
+    "externalId": "finance-systems-data-engineer-zurich-240263",
+    "source": "arbeitnow",
+    "title": "Finance Systems & Data Engineer",
+    "company": "BLP Digital AG",
+    "location": "Zurich",
+    "remote": false,
+    "url": "https://www.arbeitnow.ch/jobs/companies/blp-digital-ag/finance-systems-data-engineer-zurich-240263",
+    "description": "Join BLP and help make the world’s business processes autonomous!\n Our agentic platform helps finance and operations teams worldwide remove manual work from their core business processes, so work runs end-to-end with greater control and significant productivity gains.\n Today, over 550 enterprise customers use BLP across 1,300+ deployed projects. In the processes we automate, customers achieve productivity improvements of 5 to 10 times.\n To date, BLP remains majority employee-owned, with Goldman Sachs holding a minority stake as a growth investor. Our success is driven by deep expertise in technology and business processes, a superior product with strong product-market fit, reflected in an expanding customer base that includes Fortune 500 companies.\n BLP is one of Switzerland's fastest-growing SaaS scale-ups; we are now entering our next phase of growth. From our headquarters on Zürich's Bahnhofstrasse, we're expanding globally, with a growing presence across Europe and North America.\n Join us and help make autonomous operations the new standard.\n As a Finance Systems & Data Engineer you'll design BLP's own finance from the ground up, using the same agentic AI that automates purchase-to-pay and order-to-cash for our customers. You'll decide how the ERP, CRM, ledgers and the BLP platform fit together. You'll build the data layer that makes every reported number traceable. You'll also choose which work goes to agents and where a person stays in the loop.\n It's a rare mix: the finance depth of a controller and the hands-on building of an engineer, plus room to shape something new. You'll work in our Claude environment and report to the Head of F&A, with a dotted line into Internal Tooling and Engineering. That means finance sets your priorities, and you build on the same platforms and standards as the rest of BLP. The timing helps too: we're rolling out a new ERP, so you'll design the target landscape while it's still being decided.\n What you'll do\n You'll build the fi…",
+    "tags": [
+      "Operations",
+      "Full Time"
+    ],
+    "jobType": "Full Time",
+    "postedAt": "2026-12-13T12:40:14.000Z",
+    "scrapedAt": "2026-12-14T00:28:07.931Z"
   },
   {
     "id": "greenhouse:lyft-8979257002",
@@ -90,7 +123,7 @@
       "SCC Tech"
     ],
     "postedAt": "2026-12-11T00:13:07.000Z",
-    "scrapedAt": "2026-12-13T07:17:46.222Z"
+    "scrapedAt": "2026-12-14T00:28:08.370Z"
   },
   {
     "id": "greenhouse:coinbase-8447396",
@@ -106,7 +139,7 @@
       "Enterprise Applications"
     ],
     "postedAt": "2026-12-08T20:58:56.000Z",
-    "scrapedAt": "2026-12-13T07:17:46.222Z"
+    "scrapedAt": "2026-12-14T00:28:08.370Z"
   },
   {
     "id": "greenhouse:reddit-8444915",
@@ -122,7 +155,7 @@
       "People & Culture"
     ],
     "postedAt": "2026-12-08T20:11:28.000Z",
-    "scrapedAt": "2026-12-13T07:17:46.222Z"
+    "scrapedAt": "2026-12-14T00:28:08.370Z"
   },
   {
     "id": "greenhouse:lyft-8971624002",
@@ -138,38 +171,6 @@
       "Corporate Engineering & IT"
     ],
     "postedAt": "2026-12-04T15:26:20.000Z",
-    "scrapedAt": "2026-12-13T07:17:46.222Z"
-  },
-  {
-    "id": "greenhouse:stripe-8430938",
-    "externalId": "stripe:8430938",
-    "source": "greenhouse",
-    "title": "Analytics Engineer",
-    "company": "Stripe",
-    "location": "New York or San Francisco",
-    "remote": false,
-    "url": "https://stripe.com/jobs/search?gh_jid=8430938",
-    "description": "Who we are\n About Privy\n Our mission is to make privacy and user ownership the default online. We build simple, flexible developer tooling that make it easy to build products that put users first. By leveraging modern cryptography, we shift the status quo around digital ownership and protect the accounts and assets of millions of users.\n Learn more about Privy: Privy and Stripe: Bringing crypto to everyone\n About the Team\n Data at Privy is not just about running queries or building reports. We transform messy, high-volume data into scalable systems and clear insights that guide product decisions and business strategy. We design pipelines that are resilient, models that are intuitive, and tools that make data accessible and trustworthy for everyone across the company. We believe in clean abstractions, transparency, and sharing our work so teammates can build on top of it. We push each other to ask sharper questions, test bold ideas, and follow the signal in the data so we can shape better products and empower our customers.\n What you’ll do\n In this role you’ll partner deeply with product, engineering, and GTM teams across Privy to ensure that our users, our products, and our business have the models, data products, and insights needed to make decisions and grow responsibly. You’ll work daily with partners across the Privy business to extract insights and build pipelines from the rich and complex Privy data set which is a unique combination of SaaS and blockchain data. You’ll build data products, metrics, scalable data pipelines, dashboards and reports to inform and run the business. You’ll deliver actionable business recommendations through analyses and data storytelling while also providing data infrastructure that allows users and stakeholders to self serve their own analyses.\n Who you are\n 5+ years in an analytics engineering or data analyst role, preferably in a SaaS or developer tools environment.\n Proficiency in SQL and data modeling techniques.\n Experience wi…",
-    "tags": [
-      "9001 Privy - R&D"
-    ],
-    "postedAt": "2026-11-30T23:42:46.000Z",
-    "scrapedAt": "2026-12-13T07:17:46.222Z"
-  },
-  {
-    "id": "greenhouse:twilio-8393933",
-    "externalId": "twilio:8393933",
-    "source": "greenhouse",
-    "title": "Staff Data Engineer",
-    "company": "Twilio",
-    "location": "Remote - Ireland",
-    "remote": true,
-    "url": "https://job-boards.greenhouse.io/twilio/jobs/8393933",
-    "description": "Who we are\n At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences.\n Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.\n .\n Hiring and how we work\n We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!\n Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.\n .\n See yourself at Twilio\n Join the team as Twilio’s next Staff Data Engineer.\n About the job\n This position is needed to design, build, and optimize Twilio's next-generation unified data platforms and services to power strategic, data-driven business decisions.\n As a senior technical leader on our Enterprise Data Engineering team, you will drive a massive, highly visible transformation to unify disparate data lakes into a single, high-performance platform. By combining classic dimensional modeling with cutting-edge AI, you will accelerate data delivery at an immense scale. This is your chance to solve complex architectural challenges, mentor rising talent, and directly influence Twilio’s strategic direction.\n Responsibilities\n In this role, you’ll:\n Architect and scale high-performance data platforms to unify acquired data lakes, improving delivery speed by leveraging AI-driven workflows.\n Design robust ETL pipelines and data integration frameworks using Spark, dbt, and AWS to support rapidly gro…",
-    "tags": [
-      "Engineering"
-    ],
-    "postedAt": "2026-11-26T07:20:26.000Z",
-    "scrapedAt": "2026-12-13T07:17:46.222Z"
+    "scrapedAt": "2026-12-14T00:28:08.370Z"
   }
 ]

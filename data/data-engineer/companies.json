@@ -107,28 +107,6 @@
     ]
   },
   {
-    "company": "Adobe",
-    "jobCount": 3,
-    "sources": [
-      "workday"
-    ],
-    "locations": [
-      "Bangalore",
-      "2 Locations",
-      "Noida"
-    ],
-    "sampleTitles": [
-      "Senior Data Engineer",
-      "Staff Security Data Engineer",
-      "Data Engineer 3 -  PySpark, Databricks (Data & AI Governance)"
-    ],
-    "officialUrls": [
-      "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Professional-Services-Consultant-4_R173706-1",
-      "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Staff-Security-Data-Engineer_R171875-1",
-      "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Data-Engineer-3----PySpark--Databricks--Data---AI-Governance-_R173685"
-    ]
-  },
-  {
     "company": "Pinterest",
     "jobCount": 3,
     "sources": [
@@ -147,6 +125,24 @@
       "https://www.pinterestcareers.com/jobs/?gh_jid=8162539",
       "https://www.pinterestcareers.com/jobs/?gh_jid=8209014",
       "https://www.pinterestcareers.com/jobs/?gh_jid=8213988"
+    ]
+  },
+  {
+    "company": "ANGEHEUERT GmbH",
+    "jobCount": 2,
+    "sources": [
+      "arbeitnow"
+    ],
+    "locations": [
+      "Berlin"
+    ],
+    "sampleTitles": [
+      "Data Platform Engineer (m/w/d)",
+      "Senior Data Engineer (m/w/d)"
+    ],
+    "officialUrls": [
+      "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/data-platform-engineer-berlin-403464",
+      "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-data-engineer-berlin-62048"
     ]
   },
   {
@@ -277,6 +273,54 @@
     ]
   },
   {
+    "company": "BLP Digital AG",
+    "jobCount": 1,
+    "sources": [
+      "arbeitnow"
+    ],
+    "locations": [
+      "Zurich"
+    ],
+    "sampleTitles": [
+      "Finance Systems & Data Engineer"
+    ],
+    "officialUrls": [
+      "https://www.arbeitnow.ch/jobs/companies/blp-digital-ag/finance-systems-data-engineer-zurich-240263"
+    ]
+  },
+  {
+    "company": "Cuspai",
+    "jobCount": 1,
+    "sources": [
+      "arbeitnow"
+    ],
+    "locations": [
+      "London, UK"
+    ],
+    "sampleTitles": [
+      "Data Engineer"
+    ],
+    "officialUrls": [
+      "https://www.arbeitnow.co.uk/jobs/companies/cuspai/data-engineer-london-145137"
+    ]
+  },
+  {
+    "company": "Datapao",
+    "jobCount": 1,
+    "sources": [
+      "arbeitnow"
+    ],
+    "locations": [
+      "Unknown"
+    ],
+    "sampleTitles": [
+      "Senior Data Engineer (Databricks) - UK"
+    ],
+    "officialUrls": [
+      "https://www.arbeitnow.co.uk/jobs/companies/datapao/senior-data-engineer-databricks-uk-88859"
+    ]
+  },
+  {
     "company": "GitLab",
     "jobCount": 1,
     "sources": [
@@ -293,35 +337,19 @@
     ]
   },
   {
-    "company": "Kraken",
+    "company": "Mollie",
     "jobCount": 1,
     "sources": [
       "arbeitnow"
     ],
     "locations": [
-      "London, UK"
+      "Amsterdam"
     ],
     "sampleTitles": [
-      "Data Engineer"
+      "Analytics Engineer"
     ],
     "officialUrls": [
-      "https://www.arbeitnow.co.uk/jobs/companies/kraken/data-engineer-london-290379"
-    ]
-  },
-  {
-    "company": "Lemon.io",
-    "jobCount": 1,
-    "sources": [
-      "remotive"
-    ],
-    "locations": [
-      "LATAM, Europe, USA, Canada, APAC"
-    ],
-    "sampleTitles": [
-      "Senior Data Engineer"
-    ],
-    "officialUrls": [
-      "https://remotive.com/remote-jobs/data/senior-data-engineer-2091137"
+      "https://www.arbeitnow.nl/jobs/companies/mollie/analytics-engineer-amsterdam-179491"
     ]
   },
   {
@@ -338,22 +366,6 @@
     ],
     "officialUrls": [
       "https://jobs.ashbyhq.com/notion/73a71747-28d3-4dda-a718-77336056e687"
-    ]
-  },
-  {
-    "company": "NVIDIA",
-    "jobCount": 1,
-    "sources": [
-      "workday"
-    ],
-    "locations": [
-      "India, Pune"
-    ],
-    "sampleTitles": [
-      "Senior Data Platform Engineer"
-    ],
-    "officialUrls": [
-      "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/Senior-Data-Platform-Engineer_JR2030586"
     ]
   },
   {
@@ -386,54 +398,6 @@
     ],
     "officialUrls": [
       "https://job-boards.greenhouse.io/scaleai/jobs/4713597005"
-    ]
-  },
-  {
-    "company": "Supabase",
-    "jobCount": 1,
-    "sources": [
-      "jobicy"
-    ],
-    "locations": [
-      "Anywhere"
-    ],
-    "sampleTitles": [
-      "FinOps Data Engineer"
-    ],
-    "officialUrls": [
-      "https://jobicy.com/jobs/161693-finops-data-engineer"
-    ]
-  },
-  {
-    "company": "virtual7 GmbH",
-    "jobCount": 1,
-    "sources": [
-      "arbeitnow"
-    ],
-    "locations": [
-      "Homeoffice"
-    ],
-    "sampleTitles": [
-      "Senior Oracle Data Engineer (m/w/d)"
-    ],
-    "officialUrls": [
-      "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-454497"
-    ]
-  },
-  {
-    "company": "Wavestone Germany AG",
-    "jobCount": 1,
-    "sources": [
-      "arbeitnow"
-    ],
-    "locations": [
-      "Bern"
-    ],
-    "sampleTitles": [
-      "Senior Database & Data Engineer (m/w/d) - SQL, PL/SQL, Python (Ref.Nr.: 48562)"
-    ],
-    "officialUrls": [
-      "https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/senior-database-data-engineer-sql-pl-sql-python-refnr-48562-bern-473243"
     ]
   }
 ]
