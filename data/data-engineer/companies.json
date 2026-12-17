@@ -215,6 +215,25 @@
     ]
   },
   {
+    "company": "Friday Recruitment",
+    "jobCount": 2,
+    "sources": [
+      "arbeitnow"
+    ],
+    "locations": [
+      "Amersfoort, Utrecht, Nederland",
+      "Arnhem, Gelderland, Nederland"
+    ],
+    "sampleTitles": [
+      "Data Engineer (Python)",
+      "Data Engineer Consultant"
+    ],
+    "officialUrls": [
+      "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/data-engineer-python-amersfoort-380718",
+      "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/data-engineer-consultant-arnhem-84646"
+    ]
+  },
+  {
     "company": "Reddit",
     "jobCount": 2,
     "sources": [
@@ -233,38 +252,85 @@
     ]
   },
   {
-    "company": "Stripe",
+    "company": "Rockfeather",
     "jobCount": 2,
     "sources": [
-      "greenhouse"
+      "arbeitnow"
     ],
     "locations": [
-      "New York or San Francisco",
-      "Toronto"
+      "Rotterdam, Zuid-Holland, Netherlands"
     ],
     "sampleTitles": [
-      "Analytics Engineer",
-      "Staff Software Engineer, Risk Data Engineering"
+      "Medior Data Engineer Consultant",
+      "Senior Data Engineer Consultant"
     ],
     "officialUrls": [
-      "https://stripe.com/jobs/search?gh_jid=8430938",
-      "https://stripe.com/jobs/search?gh_jid=8112043"
+      "https://www.arbeitnow.nl/jobs/companies/rockfeather/medior-data-engineer-consultant-rotterdam-202293",
+      "https://www.arbeitnow.nl/jobs/companies/rockfeather/senior-data-engineer-consultant-rotterdam-319438"
     ]
   },
   {
-    "company": "KRALLMANN AG",
+    "company": "Agile Defense",
     "jobCount": 1,
     "sources": [
       "arbeitnow"
     ],
     "locations": [
-      "Berlin"
+      "Stuttgart, Germany"
     ],
     "sampleTitles": [
-      "Senior Data Engineer - Azure Cloud - german speaking (m/w/d)"
+      "Data Engineer - Stuttgart"
     ],
     "officialUrls": [
-      "https://www.arbeitnow.com/jobs/companies/krallmann-ag/senior-data-engineer-azure-cloud-german-speaking-berlin-163964"
+      "https://www.arbeitnow.com/jobs/companies/agile-defense/data-engineer-stuttgart-stuttgart-germany-39430"
+    ]
+  },
+  {
+    "company": "Airalo",
+    "jobCount": 1,
+    "sources": [
+      "arbeitnow"
+    ],
+    "locations": [
+      "United Kingdom"
+    ],
+    "sampleTitles": [
+      "Senior Analytics Engineer, Finance"
+    ],
+    "officialUrls": [
+      "https://www.arbeitnow.co.uk/jobs/companies/airalo/senior-analytics-engineer-finance-united-kingdom-384514"
+    ]
+  },
+  {
+    "company": "Arsipa GmbH",
+    "jobCount": 1,
+    "sources": [
+      "arbeitnow"
+    ],
+    "locations": [
+      "Homeoffice"
+    ],
+    "sampleTitles": [
+      "Senior Data Engineer (w/m/d) - Berlin"
+    ],
+    "officialUrls": [
+      "https://www.arbeitnow.com/jobs/companies/arsipa-gmbh/remote-senior-data-engineer-berlin-449540"
+    ]
+  },
+  {
+    "company": "Kayak",
+    "jobCount": 1,
+    "sources": [
+      "arbeitnow"
+    ],
+    "locations": [
+      "Berlin Office"
+    ],
+    "sampleTitles": [
+      "Data Engineer"
+    ],
+    "officialUrls": [
+      "https://www.arbeitnow.com/jobs/companies/kayak/data-engineer-berlin-47325"
     ]
   },
   {
@@ -281,6 +347,22 @@
     ],
     "officialUrls": [
       "https://jobs.ashbyhq.com/notion/73a71747-28d3-4dda-a718-77336056e687"
+    ]
+  },
+  {
+    "company": "NVIDIA",
+    "jobCount": 1,
+    "sources": [
+      "workday"
+    ],
+    "locations": [
+      "India, Pune"
+    ],
+    "sampleTitles": [
+      "Senior Data Platform Engineer"
+    ],
+    "officialUrls": [
+      "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/Senior-Data-Platform-Engineer_JR2030586"
     ]
   },
   {
@@ -348,19 +430,19 @@
     ]
   },
   {
-    "company": "sonyinteractiveentertainmentglobal",
+    "company": "Stripe",
     "jobCount": 1,
     "sources": [
-      "arbeitnow"
+      "greenhouse"
     ],
     "locations": [
-      "London"
+      "Toronto"
     ],
     "sampleTitles": [
-      "Senior Analytics Engineer"
+      "Staff Software Engineer, Risk Data Engineering"
     ],
     "officialUrls": [
-      "https://www.arbeitnow.co.uk/jobs/companies/sonyinteractiveentertainmentglobal/senior-analytics-engineer-london-75541"
+      "https://stripe.com/jobs/search?gh_jid=8112043"
     ]
   },
   {
@@ -393,6 +475,22 @@
     ],
     "officialUrls": [
       "https://workday.wd5.myworkdayjobs.com/Workday/job/Ireland-Dublin/Cybersecurity-Engineer---Security-Data-Engineering_JR-0112350"
+    ]
+  },
+  {
+    "company": "Xdesign",
+    "jobCount": 1,
+    "sources": [
+      "arbeitnow"
+    ],
+    "locations": [
+      "Unknown"
+    ],
+    "sampleTitles": [
+      "Senior Data Engineer"
+    ],
+    "officialUrls": [
+      "https://www.arbeitnow.co.uk/jobs/companies/xdesign/senior-data-engineer-216234"
     ]
   }
 ]
