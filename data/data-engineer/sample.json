@@ -1,5 +1,25 @@
 [
   {
+    "id": "arbeitnow:data-engineerai-6-to-12-months-contract-veldhoven-371201",
+    "externalId": "data-engineerai-6-to-12-months-contract-veldhoven-371201",
+    "source": "arbeitnow",
+    "title": "Data Engineer(AI) - 6 to 12 Months Contract",
+    "company": "Belmont Lavan Ltd",
+    "location": "Veldhoven, Netherlands",
+    "remote": false,
+    "url": "https://www.arbeitnow.nl/jobs/companies/belmont-lavan-ltd/data-engineerai-6-to-12-months-contract-veldhoven-371201",
+    "description": "We are looking for an experienced Data Engineer with a strong focus on data governance. The role combines hands-on data engineering (around 60%) with data governance (around 40%). You will own enterprise data sources end to end, from ingestion and transformation through to production deployment, monitoring and documentation.\n This role suits someone who is governance-minded, works independently, and is comfortable representing the team to senior IT and business stakeholders.\n Requirements\n Build and maintain Databricks/Azure data pipelines using a Bronze/Silver/Gold (medallion) architecture. Own enterprise data sources end to end: ingestion, transformation, deployment, monitoring and documentation. Take datasets through internal trusted-dataset certification, including data contracts and data catalogue administration. Define authorisation models together with data owners, architects and security stakeholders. Take ownership of production incidents, security alerts and cloud-policy compliance. Represent the team towards engineering, governance, IT and business stakeholders. Must-have skills\n Databricks Microsoft Azure: Azure Data Factory, Azure SQL, Key Vault and Azure DevOps Strong Python Delta/Lakehouse architecture Incremental data processing and change-data handling Strong enterprise data governance experience: dataset certification, data contracts, data ownership and data classification Experience with data catalogue tooling (e.g. Collibra) Working knowledge of SAP/HANA data landscapes and syncing them to cloud platforms Proven production-grade data engineering experience Able to manage both technical delivery and governance approvals independently Nice to have\n PII detection and redaction Unit and integration test automation Pipeline monitoring and observability (e.g. Grafana) Document extraction tooling for unstructured data Dutch language skills Find more English Speaking Jobs in Netherlands on Arbeitnow",
+    "tags": [
+      "Information Technology",
+      "Information Technology and Services",
+      "Contract",
+      "mid-senior"
+    ],
+    "jobType": "Contract",
+    "postedAt": "2026-12-17T16:20:20.000Z",
+    "scrapedAt": "2026-12-17T21:45:20.543Z"
+  },
+  {
     "id": "jobicy:169638",
     "externalId": "169638",
     "source": "jobicy",
@@ -16,7 +36,7 @@
     ],
     "jobType": "Full-Time",
     "postedAt": "2026-12-17T13:52:14.000Z",
-    "scrapedAt": "2026-12-17T17:36:22.645Z"
+    "scrapedAt": "2026-12-17T21:45:20.808Z"
   },
   {
     "id": "arbeitnow:remote-data-engineering-manager-berlin-220154",
@@ -36,27 +56,7 @@
     ],
     "jobType": "Mid",
     "postedAt": "2026-12-17T12:51:24.000Z",
-    "scrapedAt": "2026-12-17T17:36:22.325Z"
-  },
-  {
-    "id": "arbeitnow:werkstudentin-praktikantin-analytics-engineering-bi-supply-chain-berlin-465849",
-    "externalId": "werkstudentin-praktikantin-analytics-engineering-bi-supply-chain-berlin-465849",
-    "source": "arbeitnow",
-    "title": "Werkstudent:in / Praktikant:in: Analytics Engineering & BI – Supply Chain (m/w/d)",
-    "company": "1KOMMA5˚",
-    "location": "Berlin",
-    "remote": false,
-    "url": "https://www.arbeitnow.com/jobs/companies/1komma50/werkstudentin-praktikantin-analytics-engineering-bi-supply-chain-berlin-465849",
-    "description": "1KOMMA5°\n Bei 1KOMMA5° verfolgen wir eine Vision: Living on wind and sunlight forever for free . Dafür bauen wir mit Heartbeat AI das Energiesystem der Zukunft. Bist du dabei?\nWir bringen regionales Handwerk und skalierbare Software zusammen: Solar, Speicher, Wärmepumpe und E-Mobilität denken wir nicht einzeln, sondern steuern sie als intelligentes, integriertes Gesamtsystem in unserem virtuellen Kraftwerk. Direkt verbunden mit dem Strommarkt – in Echtzeit, vollautomatisiert. So wird Energie dann genutzt, wenn sie erneuerbar verfügbar und besonders günstig ist. Bis 2030 wollen wir 1,5 Millionen Haushalte auf erneuerbare Energien umstellen. Über 3.000 Menschen arbeiten jeden Tag daran, an mehr als 80 Standorten weltweit, von Finnland bis Australien.\n Du willst Verantwortung übernehmen und Lösungen bauen, die wirklich zählen? Bewirb dich jetzt und gestalte mit uns die Energiewelt von morgen.\n Deine Position\n Datenpipelines & GCP: Unterstützung beim Aufbau und der Weiterentwicklung von Datenpipelines und Ingestions in der Google Cloud\n BI-Entwicklung & Dashboards : Entwicklung und Pflege von LookML-Explores sowie produktiven Looker-Dashboards inkl. Vereinheitlichung von Namenskonventionen über alle BI-Schichten\n Daten- & Code-Qualität: Identifikation und Behebung von Datenproblemen (Dubletten, Join-Kardinalitäten, fehlende ETIM-Klassifikationen), Plausibilitätsprüfungen, Code-Reviews sowie Erstellung von Fach- und Nutzerdokumentationen\n Operative Analyse-Projekte: Eigenständige Umsetzung konkreter Business-Cases (z. B. Artikelbedarfsprognosen, Lagerumschlag/totes Kapital, Preisabweichungen im Wareneingang, Matching von Rechnungen zu Bestellungen/Wareneingängen)\n Dein Profil\n Du bist noch mindestens zwei Semester an einer deutschen Hochschule im Studiengang Informatik, Data Science, Wirtschaftsinformatik, Wirtschaftsingenieurwesen oder einem vergleichbaren, quantitativ geprägten Studiengang immatrikuliert und kannst uns ab sofort 15-20 Stunden pro Woche unterstützen\n S…",
-    "tags": [
-      "Business Intelligence",
-      "Praktikum",
-      "internship",
-      "hilfstätigkeit / student"
-    ],
-    "jobType": "Praktikum",
-    "postedAt": "2026-12-17T12:00:52.000Z",
-    "scrapedAt": "2026-12-17T17:36:22.325Z"
+    "scrapedAt": "2026-12-17T21:45:20.543Z"
   },
   {
     "id": "arbeitnow:senior-data-warehouse-engineer-pentaho-spezialist-zurich-257192",
@@ -77,7 +77,7 @@
     ],
     "jobType": "Selbstständiger / freelancer",
     "postedAt": "2026-12-17T11:01:20.000Z",
-    "scrapedAt": "2026-12-17T17:36:22.325Z"
+    "scrapedAt": "2026-12-17T21:45:20.543Z"
   },
   {
     "id": "greenhouse:affirm-8228477003",
@@ -93,7 +93,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:05.000Z",
-    "scrapedAt": "2026-12-17T17:36:23.317Z"
+    "scrapedAt": "2026-12-17T21:45:21.315Z"
   },
   {
     "id": "greenhouse:affirm-8228475003",
@@ -109,7 +109,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:04.000Z",
-    "scrapedAt": "2026-12-17T17:36:23.317Z"
+    "scrapedAt": "2026-12-17T21:45:21.315Z"
   },
   {
     "id": "greenhouse:lyft-8979257002",
@@ -125,7 +125,7 @@
       "SCC Tech"
     ],
     "postedAt": "2026-12-11T00:13:07.000Z",
-    "scrapedAt": "2026-12-17T17:36:23.317Z"
+    "scrapedAt": "2026-12-17T21:45:21.315Z"
   },
   {
     "id": "greenhouse:coinbase-8447396",
@@ -141,7 +141,7 @@
       "Enterprise Applications"
     ],
     "postedAt": "2026-12-08T20:58:56.000Z",
-    "scrapedAt": "2026-12-17T17:36:23.317Z"
+    "scrapedAt": "2026-12-17T21:45:21.315Z"
   },
   {
     "id": "greenhouse:reddit-8444915",
@@ -157,7 +157,7 @@
       "People & Culture"
     ],
     "postedAt": "2026-12-08T20:11:28.000Z",
-    "scrapedAt": "2026-12-17T17:36:23.317Z"
+    "scrapedAt": "2026-12-17T21:45:21.315Z"
   },
   {
     "id": "greenhouse:lyft-8971624002",
@@ -173,6 +173,6 @@
       "Corporate Engineering & IT"
     ],
     "postedAt": "2026-12-04T15:26:20.000Z",
-    "scrapedAt": "2026-12-17T17:36:23.317Z"
+    "scrapedAt": "2026-12-17T21:45:21.315Z"
   }
 ]
