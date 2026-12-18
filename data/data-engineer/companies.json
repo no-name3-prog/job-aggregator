@@ -122,25 +122,6 @@
     ]
   },
   {
-    "company": "Adobe",
-    "jobCount": 2,
-    "sources": [
-      "workday"
-    ],
-    "locations": [
-      "2 Locations",
-      "Noida"
-    ],
-    "sampleTitles": [
-      "Staff Security Data Engineer",
-      "Data Engineer 3 -  PySpark, Databricks (Data & AI Governance)"
-    ],
-    "officialUrls": [
-      "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Staff-Security-Data-Engineer_R171875-1",
-      "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Data-Engineer-3----PySpark--Databricks--Data---AI-Governance-_R173685"
-    ]
-  },
-  {
     "company": "Affirm",
     "jobCount": 2,
     "sources": [
@@ -157,25 +138,6 @@
     "officialUrls": [
       "https://job-boards.greenhouse.io/affirm/jobs/8228477003",
       "https://job-boards.greenhouse.io/affirm/jobs/8228475003"
-    ]
-  },
-  {
-    "company": "Anthropic",
-    "jobCount": 2,
-    "sources": [
-      "greenhouse"
-    ],
-    "locations": [
-      "Remote-Friendly (Travel Required) | San Francisco, CA",
-      "San Francisco, CA | New York City, NY | Seattle, WA"
-    ],
-    "sampleTitles": [
-      "Security Data Engineer",
-      "Recruiting Analytics Data Engineer"
-    ],
-    "officialUrls": [
-      "https://job-boards.greenhouse.io/anthropic/jobs/5462966008",
-      "https://job-boards.greenhouse.io/anthropic/jobs/5424111008"
     ]
   },
   {
@@ -233,51 +195,35 @@
     ]
   },
   {
-    "company": "Belmont Lavan Ltd",
+    "company": "Anthropic",
     "jobCount": 1,
     "sources": [
-      "arbeitnow"
+      "greenhouse"
     ],
     "locations": [
-      "Veldhoven, Netherlands"
+      "Remote-Friendly (Travel Required) | San Francisco, CA"
     ],
     "sampleTitles": [
-      "Data Engineer(AI) - 6 to 12 Months Contract"
+      "Security Data Engineer"
     ],
     "officialUrls": [
-      "https://www.arbeitnow.nl/jobs/companies/belmont-lavan-ltd/data-engineerai-6-to-12-months-contract-veldhoven-371201"
-    ]
-  },
-  {
-    "company": "Coopers Group AG",
-    "jobCount": 1,
-    "sources": [
-      "arbeitnow"
-    ],
-    "locations": [
-      "Zürich"
-    ],
-    "sampleTitles": [
-      "Senior Data Warehouse Engineer / Pentaho Spezialist"
-    ],
-    "officialUrls": [
-      "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/senior-data-warehouse-engineer-pentaho-spezialist-zurich-257192"
+      "https://job-boards.greenhouse.io/anthropic/jobs/5462966008"
     ]
   },
   {
     "company": "Elevenlabs",
     "jobCount": 1,
     "sources": [
-      "jobicy"
+      "arbeitnow"
     ],
     "locations": [
-      "Bulgaria,  France,  Hungary,  Italy,  Netherlands,  Poland,  Spain,  UK"
+      "United Kingdom"
     ],
     "sampleTitles": [
       "Data Engineer"
     ],
     "officialUrls": [
-      "https://jobicy.com/jobs/169638-data-engineer-8"
+      "https://www.arbeitnow.co.uk/jobs/companies/elevenlabs/data-engineer-united-kingdom-393020"
     ]
   },
   {
@@ -329,22 +275,6 @@
     ]
   },
   {
-    "company": "Sahajsoftware",
-    "jobCount": 1,
-    "sources": [
-      "arbeitnow"
-    ],
-    "locations": [
-      "London"
-    ],
-    "sampleTitles": [
-      "Data Analytics Engineer"
-    ],
-    "officialUrls": [
-      "https://www.arbeitnow.co.uk/jobs/companies/sahajsoftware/data-analytics-engineer-london-257222"
-    ]
-  },
-  {
     "company": "Scale AI",
     "jobCount": 1,
     "sources": [
@@ -390,6 +320,22 @@
     ],
     "officialUrls": [
       "https://job-boards.greenhouse.io/twilio/jobs/8393933"
+    ]
+  },
+  {
+    "company": "Workday",
+    "jobCount": 1,
+    "sources": [
+      "workday"
+    ],
+    "locations": [
+      "2 Locations"
+    ],
+    "sampleTitles": [
+      "Senior Cybersecurity Data Engineer - Data Platform & Lakehouse SME"
+    ],
+    "officialUrls": [
+      "https://workday.wd5.myworkdayjobs.com/Workday/job/USAVAReston/Senior-Cybersecurity-Data-Engineer---Data-Platform---Lakehouse-SME_JR-0107830"
     ]
   }
 ]
