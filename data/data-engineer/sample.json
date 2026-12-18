@@ -1,5 +1,21 @@
 [
   {
+    "id": "arbeitnow:data-analytics-engineer-london-257222",
+    "externalId": "data-analytics-engineer-london-257222",
+    "source": "arbeitnow",
+    "title": "Data Analytics Engineer",
+    "company": "Sahajsoftware",
+    "location": "London",
+    "remote": false,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/sahajsoftware/data-analytics-engineer-london-257222",
+    "description": "<p>Sahaj is an artisanal software engineering firm, built on the values of trust, respect, curiosity, and craftsmanship, delivering purpose-built solutions to drive data-led transformation for organisations. Sahaj strives for creativity and simplicity in order to create and deliver technology-based solutions that provide its customers a competitive advantage. At Sahaj, the emphasis is on craft, as the company creates purpose-built solutions with a razor-sharp focus to solve the business and technology problems.</p>\n<h2><strong>A different kind of organisation</strong></h2>\n<ul>\n<li>High trust and autonomy enables Sahajeevis to act with confidence and focus on client outcomes.</li>\n<li>Small teams, high ownership bring agility, accountability and faster decisions.</li>\n<li>Radical pay transparency builds a culture of openness, fairness and trust.</li>\n<li>Shared success gives everyone a stake in the organisation and the value we create.</li>\n<li>Exceptional people who care about their craft bring the depth of thinking and quality of execution that complex problems demand.</li>\n</ul>\n<h2><strong>About the role</strong></h2>\n<p>Sahaj is looking for an experienced Data Analytics Engineer who combines strong software engineering fundamentals with modern analytics engineering practice. You'll sit at the intersection of data engineering, analytics, and software engineering, building trusted, well-modelled data products that drive decisions, not just dashboards.</p>\n<h2><strong>What the work looks like</strong></h2>\n<p>The problems change over time, so we can't tell you which one you'll work on first. As technology consultants each of our clients look to us for engineering best practice, product thinking, and systems that scale through incremental delivery. Recent engagements:</p>\n<ul>\n<li>Build an <a href=\"https://sahaj.ai/building-the-next-generation-data-and-ai-platform-for-siteminder/\">enterprise MLOps platform</a> with a lean team of 3, so data scientists can take new…",
+    "tags": [
+      "Data Engineering"
+    ],
+    "postedAt": "2026-12-17T21:55:29.000Z",
+    "scrapedAt": "2026-12-18T03:48:09.435Z"
+  },
+  {
     "id": "arbeitnow:data-engineerai-6-to-12-months-contract-veldhoven-371201",
     "externalId": "data-engineerai-6-to-12-months-contract-veldhoven-371201",
     "source": "arbeitnow",
@@ -8,7 +24,7 @@
     "location": "Veldhoven, Netherlands",
     "remote": false,
     "url": "https://www.arbeitnow.nl/jobs/companies/belmont-lavan-ltd/data-engineerai-6-to-12-months-contract-veldhoven-371201",
-    "description": "We are looking for an experienced Data Engineer with a strong focus on data governance. The role combines hands-on data engineering (around 60%) with data governance (around 40%). You will own enterprise data sources end to end, from ingestion and transformation through to production deployment, monitoring and documentation.\n This role suits someone who is governance-minded, works independently, and is comfortable representing the team to senior IT and business stakeholders.\n Requirements\n Build and maintain Databricks/Azure data pipelines using a Bronze/Silver/Gold (medallion) architecture. Own enterprise data sources end to end: ingestion, transformation, deployment, monitoring and documentation. Take datasets through internal trusted-dataset certification, including data contracts and data catalogue administration. Define authorisation models together with data owners, architects and security stakeholders. Take ownership of production incidents, security alerts and cloud-policy compliance. Represent the team towards engineering, governance, IT and business stakeholders. Must-have skills\n Databricks Microsoft Azure: Azure Data Factory, Azure SQL, Key Vault and Azure DevOps Strong Python Delta/Lakehouse architecture Incremental data processing and change-data handling Strong enterprise data governance experience: dataset certification, data contracts, data ownership and data classification Experience with data catalogue tooling (e.g. Collibra) Working knowledge of SAP/HANA data landscapes and syncing them to cloud platforms Proven production-grade data engineering experience Able to manage both technical delivery and governance approvals independently Nice to have\n PII detection and redaction Unit and integration test automation Pipeline monitoring and observability (e.g. Grafana) Document extraction tooling for unstructured data Dutch language skills Find more English Speaking Jobs in Netherlands on Arbeitnow",
+    "description": "We are looking for an experienced Data Engineer with a strong focus on data governance. The role combines hands-on data engineering (around 60%) with data governance (around 40%). You will own enterprise data sources end to end, from ingestion and transformation through to production deployment, monitoring and documentation.\n This role suits someone who is governance-minded, works independently, and is comfortable representing the team to senior IT and business stakeholders.\n Requirements\n Build and maintain Databricks/Azure data pipelines using a Bronze/Silver/Gold (medallion) architecture. Own enterprise data sources end to end: ingestion, transformation, deployment, monitoring and documentation. Take datasets through internal trusted-dataset certification, including data contracts and data catalogue administration. Define authorisation models together with data owners, architects and security stakeholders. Take ownership of production incidents, security alerts and cloud-policy compliance. Represent the team towards engineering, governance, IT and business stakeholders. Must-have skills\n Databricks Microsoft Azure: Azure Data Factory, Azure SQL, Key Vault and Azure DevOps Strong Python Delta/Lakehouse architecture Incremental data processing and change-data handling Strong enterprise data governance experience: dataset certification, data contracts, data ownership and data classification Experience with data catalogue tooling (e.g. Collibra) Working knowledge of SAP/HANA data landscapes and syncing them to cloud platforms Proven production-grade data engineering experience Able to manage both technical delivery and governance approvals independently Nice to have\n PII detection and redaction Unit and integration test automation Pipeline monitoring and observability (e.g. Grafana) Document extraction tooling for unstructured data Dutch language skills Find Jobs in Netherlands on Arbeitnow",
     "tags": [
       "Information Technology",
       "Information Technology and Services",
@@ -17,7 +33,7 @@
     ],
     "jobType": "Contract",
     "postedAt": "2026-12-17T16:20:20.000Z",
-    "scrapedAt": "2026-12-17T21:45:20.543Z"
+    "scrapedAt": "2026-12-18T03:48:09.435Z"
   },
   {
     "id": "jobicy:169638",
@@ -36,27 +52,7 @@
     ],
     "jobType": "Full-Time",
     "postedAt": "2026-12-17T13:52:14.000Z",
-    "scrapedAt": "2026-12-17T21:45:20.808Z"
-  },
-  {
-    "id": "arbeitnow:remote-data-engineering-manager-berlin-220154",
-    "externalId": "remote-data-engineering-manager-berlin-220154",
-    "source": "arbeitnow",
-    "title": "Data Engineering Manager",
-    "company": "All Your BI",
-    "location": "Remote job",
-    "remote": true,
-    "url": "https://www.arbeitnow.com/jobs/companies/all-your-bi/remote-data-engineering-manager-berlin-220154",
-    "description": "Maybe you call yourself a Lead Data Engineer, Engineering Manager, Pipeline Whisperer, Senior Unblocker-in-Chief… or maybe you just call yourself Sam.\n Whatever you call yourself: you'll become the captain and technical owner of one of our data engineering teams, around 7 engineers. Roughly half your time goes to people, setting direction, hiring, coaching and growing the team. The other half stays hands-on, reviewing designs and code, guiding technical decisions and taking on the hardest problems yourself.\n This is a leadership role, not a ticket-distribution role. We're looking for someone who leads a team, questions why things are done the way they are, and leaves the team stronger than they found it.\n What you get A salary between €92,000 – €105,000 per year, including holiday allowance, based on your experience. We use salary zones, so the range may be lower elsewhere in Europe. If you are applying from outside of the Netherlands, the salary range will be shared before your first interview.\n €5,000 a year for your own growth, with a real say in how you spend it.\n 25 vacation days + the option to buy up to 10 more + local public holidays + the option of a sabbatical up to 4 months.\n Two trips abroad a year with the whole team + occasional drinks and team outings.\n €500 home-office budget and a great laptop.\n A well-earned \"Hey, well done Buddy!\", so now and then.\n Fully remote, from anywhere in Europe, ideally within a couple of hours of CET, so the team overlaps. We get everyone together in person a few times a year; the rest of your week is yours to shape.\n Benefits across the EU: the perks above are AYBI's and go to everyone, everywhere. Statutory benefits (pension, health, social security, leave, sick pay, notice) follow the hire's country via their local contract or EOR.\n About us All Your BI is a remote-first data agency based in Rotterdam. Since 2019 we've grown from a boutique consultancy into an international data team of more than 70 data heroes sprea…",
-    "tags": [
-      "Delivery",
-      "Remote",
-      "Mid",
-      "fulltime permanent"
-    ],
-    "jobType": "Mid",
-    "postedAt": "2026-12-17T12:51:24.000Z",
-    "scrapedAt": "2026-12-17T21:45:20.543Z"
+    "scrapedAt": "2026-12-18T03:48:09.701Z"
   },
   {
     "id": "arbeitnow:senior-data-warehouse-engineer-pentaho-spezialist-zurich-257192",
@@ -77,7 +73,7 @@
     ],
     "jobType": "Selbstständiger / freelancer",
     "postedAt": "2026-12-17T11:01:20.000Z",
-    "scrapedAt": "2026-12-17T21:45:20.543Z"
+    "scrapedAt": "2026-12-18T03:48:09.435Z"
   },
   {
     "id": "greenhouse:affirm-8228477003",
@@ -93,7 +89,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:05.000Z",
-    "scrapedAt": "2026-12-17T21:45:21.315Z"
+    "scrapedAt": "2026-12-18T03:48:10.200Z"
   },
   {
     "id": "greenhouse:affirm-8228475003",
@@ -109,7 +105,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:04.000Z",
-    "scrapedAt": "2026-12-17T21:45:21.315Z"
+    "scrapedAt": "2026-12-18T03:48:10.200Z"
   },
   {
     "id": "greenhouse:lyft-8979257002",
@@ -125,7 +121,7 @@
       "SCC Tech"
     ],
     "postedAt": "2026-12-11T00:13:07.000Z",
-    "scrapedAt": "2026-12-17T21:45:21.315Z"
+    "scrapedAt": "2026-12-18T03:48:10.200Z"
   },
   {
     "id": "greenhouse:coinbase-8447396",
@@ -141,7 +137,7 @@
       "Enterprise Applications"
     ],
     "postedAt": "2026-12-08T20:58:56.000Z",
-    "scrapedAt": "2026-12-17T21:45:21.315Z"
+    "scrapedAt": "2026-12-18T03:48:10.200Z"
   },
   {
     "id": "greenhouse:reddit-8444915",
@@ -157,7 +153,7 @@
       "People & Culture"
     ],
     "postedAt": "2026-12-08T20:11:28.000Z",
-    "scrapedAt": "2026-12-17T21:45:21.315Z"
+    "scrapedAt": "2026-12-18T03:48:10.200Z"
   },
   {
     "id": "greenhouse:lyft-8971624002",
@@ -173,6 +169,6 @@
       "Corporate Engineering & IT"
     ],
     "postedAt": "2026-12-04T15:26:20.000Z",
-    "scrapedAt": "2026-12-17T21:45:21.315Z"
+    "scrapedAt": "2026-12-18T03:48:10.200Z"
   }
 ]
