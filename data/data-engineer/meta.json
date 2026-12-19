@@ -1,7 +1,7 @@
 {
   "flow": "data-engineer",
-  "lastRunAt": "2026-12-19T11:28:04.089Z",
-  "durationMs": 79983,
+  "lastRunAt": "2026-12-19T16:29:13.396Z",
+  "durationMs": 45092,
   "totalJobs": 42,
   "totalCompanies": 19,
   "titleMatcher": "data engineer | analytics engineer | etl/elt | data platform/pipeline/warehouse | …",
@@ -15,12 +15,12 @@
     {
       "source": "arbeitnow",
       "fetched": 300,
-      "kept": 2
+      "kept": 4
     },
     {
       "source": "jobicy",
       "fetched": 50,
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "remoteok",
@@ -34,8 +34,8 @@
     },
     {
       "source": "workday",
-      "fetched": 803,
-      "kept": 9
+      "fetched": 692,
+      "kept": 6
     },
     {
       "source": "lever",

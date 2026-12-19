@@ -1,21 +1,74 @@
 [
   {
-    "id": "arbeitnow:people-tech-analytics-engineer-paris-106251",
-    "externalId": "people-tech-analytics-engineer-paris-106251",
+    "id": "arbeitnow:senior-finance-analytics-engineer-london-73941",
+    "externalId": "senior-finance-analytics-engineer-london-73941",
     "source": "arbeitnow",
-    "title": "People Tech & Analytics Engineer",
-    "company": "Mistral.ai",
-    "location": "Paris",
+    "title": "Senior Finance Analytics Engineer",
+    "company": "Zilch",
+    "location": "Zilch UK",
     "remote": false,
-    "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/people-tech-analytics-engineer-paris-106251",
-    "description": "About Mistral Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare, and the public sector, co-creating customized AI systems that they can run on their terms.\n We are a dynamic, collaborative team passionate about AI and its potential to transform society. Our diverse workforce thrives in competitive environments and is committed to driving innovation. Our teams are distributed between Europe, North America, Asia and the Middle East. We are creative, low-ego and team-spirited.\n The Role As a People Tech & Analytics Engineer on the People team, you will build the systems, data pipelines, and automations behind how Mistral runs People Operations. Reporting to the People Tech & Analytics Lead, you will turn the roadmap into reality: wiring our HR tech stack together, making data flow reliably between systems, and automating people processes with third-party tools as well as Mistral's own models, agents, and APIs.\n This is an individual contributor role for someone who loves building. You will spend most of your time in the systems and the data, deep-diving into problems: connecting HRIS, ATS, payroll, identity, and finance tools, standing up the data layer behind our people metrics, and shipping automations that remove manual work from the People team.\n If you are a data engineer or people technology specialist who wants to deliver meaningful automation outcomes at Europe's largest AI company, this is the role for you.\n What You Will Do Build, maintain, and troubleshoot integrations and data pipelines across our HR systems (HRIS, ATS, payroll, identity and finance), run data quality checks, and fix inconsistencies at the source.\n Implement and evolve the Metabase visualisation layer of our people data lake, build the dashboards and self-serve reporting managers and People partn…",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/zilch/senior-finance-analytics-engineer-london-73941",
+    "description": "Who we are:\n We're one of Europe's fastest-growing fintech companies – on a mission to create the world's most empowering way to pay.\n We launched the product in 2020 and achieved double unicorn status, valued at $2 billion, and since then have taken on more than 6 million customers.\n Our mission is to become the best way to pay for anything, anywhere and say goodbye to credit costs for everyone. This is huge. Want to join us?\n About the role.\n We’re looking for a Senior Finance Analytics Engineer to own Finance’s data models and reconciliations behind our key financial KPIs and our regulatory and scheme reporting, and the controls and evidence that back them up. It’s a hands-on, technical role in a lean Finance Data team: you’ll build Finance’s reporting models and automated reconciliations, make every number traceable to source, and prove it with reconciliations and tests. You’ll work closely with Finance colleagues, our central Data team, Engineering and Product. You’ll be part of a data team embedded in Finance, building on our central Data team’s platform and working to its engineering standards and approvals. London, Victoria | Hybrid | Reporting to the Senior Finance Analytics Manager.\nWe foster a collaborative, inclusive, and dynamic work environment where creativity and data-driven decision-making are at the heart of everything we do. We offer exciting challenges, ample growth opportunities, and the chance to make a real impact in the fintech industry. If you’re passionate about innovation, automation, and analytics, Zilch is the place to advance your career.\nDay to day responsibilities.\n Modelling & Engineering: Design, build and maintain Finance’s dbt models and SQL in Snowflake, following version control and peer review. Assess the impact of each change on reporting outputs prior to release, and take any change to shared or upstream models through the Data team’s formal review and approval.\n Automation & Monitoring: Automate recurring Finance reporting…",
     "tags": [
-      "Human Resources",
+      "Finance",
       "Full Time"
     ],
     "jobType": "Full Time",
-    "postedAt": "2026-12-19T00:40:16.000Z",
-    "scrapedAt": "2026-12-19T11:26:44.350Z"
+    "postedAt": "2026-12-19T12:40:15.000Z",
+    "scrapedAt": "2026-12-19T16:28:28.522Z"
+  },
+  {
+    "id": "jobicy:169992",
+    "externalId": "169992",
+    "source": "jobicy",
+    "title": "Staff/Senior Data Engineer",
+    "company": "Simbe Robotics",
+    "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/12/234d8dbc6195-221.webp",
+    "location": "USA",
+    "remote": true,
+    "url": "https://jobicy.com/jobs/169992-staff-senior-data-engineer",
+    "description": "Simbe Robotics is a leading retail robotics company providing in-store intelligence solutions that help retailers optimize operations, improve shelf execution, and deliver valuable data insights. Our autonomous robots and multi-modal data collection systems are transforming how retailers manage inventory and make data-driven decisions.\n Position Overview\n The Data Engineer in will own the design, implementation, and scaling of our analytics infrastructure to form the foundation of a cohesive analytics ecosystem. This role also empowers analytics engineers and data scientists to follow DataOps best practices to independently create metrics. Additionally, the Data Engineer will interface with the application database team to synergistically improve the overall cloud ecosystem, enabling scalable ways to share large volumes of data with clients. The ideal candidate will have demonstrable experience implementing data warehouses, a strong foundation in SQL and Python, and a mindset for cloud systems design.\n Leveling (Senior or Staff) will be determined through the interview process based on your background and technical depth.\n Key Responsibilities:\n Data Warehousing\n Ingest data from Postgres, Google Cloud Storage, Jira, web analytics platforms, and other sources into BigQuery. Use Data Build Tool (dbt) to transform raw data into user friendly “data-marts” for use by AI and BI tools.\n External Data Exchange\n Guide the organization on how data is ingested from and delivered to clients. Establish the infrastructure for scalable and traceable inbound feeds (product catalogs, planograms) and large outbound delivery (reporting extracts, cloud-native data sharing)\n Optimizing and Monitoring Cloud Costs\n Monitor and implement controls to ensure data warehousing costs are predictable and within reasonable levels. Unlock synergies between the application database and data warehouse to deliver timely insights and reduce overall cloud costs.\n Data Quality & Governance\n Use dbt to…",
+    "tags": [
+      "Data Science & Analytics",
+      "Senior"
+    ],
+    "jobType": "Full-Time",
+    "postedAt": "2026-12-19T11:46:07.000Z",
+    "scrapedAt": "2026-12-19T16:28:28.698Z"
+  },
+  {
+    "id": "arbeitnow:remote-data-engineer-english-and-french-france-193717",
+    "externalId": "remote-data-engineer-english-and-french-france-193717",
+    "source": "arbeitnow",
+    "title": "Data Engineer (English and French)",
+    "company": "Intetics 2",
+    "location": "France",
+    "remote": true,
+    "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-engineer-english-and-french-france-193717",
+    "description": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for a Data Engineer to join our team and provide exceptional customer support.\n Project Description\n The specialist will build reliable data pipelines that support evidence-based decision-making, open data and public-facing analytics.\n Responsibilities\n • Design and develop ETL/ELT pipelines and integrate diverse source systems.\n • Orchestrate data workflows and ensure their reliability.\n • Implement data quality checks, monitoring and pipeline optimisation.\n • Document data flows and work with analytics and engineering teams.\n Requirements\n What you bring\n • Confirmed: 3+ years of relevant experience; Senior: 7+ years.\n • Strong SQL, ETL/ELT, source integration and workflow orchestration.\n • Experience with data quality, pipeline monitoring and performance optimisation.\n • Working proficiency in both English and French is mandatory, with demonstrated experience communicating professionally in both languages. Language certificates are not required.\n • Ability and willingness to travel on request (mandatory), and availability to overlap at least partially with 09:00–17:00 Paris time.\n Nice to have\n • Open data, open-source solutions and public-facing analytical products.\n Benefits\n Engagement and working arrangements\n • Potential assignments under a four-year framework agreement with an international organisation. Individual assignments are commissioned separately; start date and workload are not guaranteed.\n • Predominantly remote; candidates may be based in any country. Travel to Paris and other client locations on request is mandatory. The client’s planning model estimates approximately 88% remote and 12% on-site; actual travel frequency and duration are not yet known.\n • Typical client working hours: Monday to Friday, 09:00–…",
+    "tags": [
+      "Information Technology and Services",
+      "Remote"
+    ],
+    "postedAt": "2026-12-19T11:20:08.000Z",
+    "scrapedAt": "2026-12-19T16:28:28.522Z"
+  },
+  {
+    "id": "arbeitnow:remote-analytics-engineer-bi-developer-english-and-french-france-39376",
+    "externalId": "remote-analytics-engineer-bi-developer-english-and-french-france-39376",
+    "source": "arbeitnow",
+    "title": "Analytics Engineer / BI Developer (English and French)",
+    "company": "Intetics 2",
+    "location": "France",
+    "remote": true,
+    "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-analytics-engineer-bi-developer-english-and-french-france-39376",
+    "description": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for an Analytics Engineer / BI Developer to join our team and provide exceptional customer support.\n Project Description\n The specialist will transform data into accessible, meaningful analytics for an international organisation.\n Responsibilities\n • Build analytical models and define reliable KPIs.\n • Design interactive dashboards, data visualisations and self-service BI solutions.\n • Support publication of open data and develop clear analytical products.\n • Collaborate with stakeholders to translate reporting needs into solutions.\n Requirements\n What you bring\n • Confirmed: 3+ years of relevant experience; Senior: 7+ years.\n • Experience with analytical modelling, KPI design and interactive dashboards.\n • Practical self-service BI and data visualisation skills; experience publishing open data.\n • Working proficiency in both English and French is mandatory, with demonstrated experience communicating professionally in both languages. Language certificates are not required.\n • Ability and willingness to travel on request (mandatory), and availability to overlap at least partially with 09:00–17:00 Paris time.\n Nice to have\n • Open-source tools and experience building analytical products for public audiences.\n Benefits\n Engagement and working arrangements\n • Potential assignments under a four-year framework agreement with an international organisation. Individual assignments are commissioned separately; start date and workload are not guaranteed.\n • Predominantly remote; candidates may be based in any country. Travel to Paris and other client locations on request is mandatory. The client’s planning model estimates approximately 88% remote and 12% on-site; actual travel frequency and duration are not yet known.\n • Typical client wo…",
+    "tags": [
+      "Information Technology and Services",
+      "Remote"
+    ],
+    "postedAt": "2026-12-19T11:20:08.000Z",
+    "scrapedAt": "2026-12-19T16:28:28.522Z"
   },
   {
     "id": "arbeitnow:analytics-engineer-amsterdam-243526",
@@ -34,7 +87,7 @@
     ],
     "jobType": "Mid",
     "postedAt": "2026-12-19T00:31:33.000Z",
-    "scrapedAt": "2026-12-19T11:26:44.350Z"
+    "scrapedAt": "2026-12-19T16:28:28.522Z"
   },
   {
     "id": "greenhouse:affirm-8228477003",
@@ -50,7 +103,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:05.000Z",
-    "scrapedAt": "2026-12-19T11:26:45.073Z"
+    "scrapedAt": "2026-12-19T16:28:29.088Z"
   },
   {
     "id": "greenhouse:affirm-8228475003",
@@ -66,7 +119,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:04.000Z",
-    "scrapedAt": "2026-12-19T11:26:45.073Z"
+    "scrapedAt": "2026-12-19T16:28:29.088Z"
   },
   {
     "id": "greenhouse:lyft-8979257002",
@@ -82,7 +135,7 @@
       "SCC Tech"
     ],
     "postedAt": "2026-12-11T00:13:07.000Z",
-    "scrapedAt": "2026-12-19T11:26:45.073Z"
+    "scrapedAt": "2026-12-19T16:28:29.088Z"
   },
   {
     "id": "greenhouse:coinbase-8447396",
@@ -98,7 +151,7 @@
       "Enterprise Applications"
     ],
     "postedAt": "2026-12-08T20:58:56.000Z",
-    "scrapedAt": "2026-12-19T11:26:45.073Z"
+    "scrapedAt": "2026-12-19T16:28:29.088Z"
   },
   {
     "id": "greenhouse:reddit-8444915",
@@ -114,54 +167,6 @@
       "People & Culture"
     ],
     "postedAt": "2026-12-08T20:11:28.000Z",
-    "scrapedAt": "2026-12-19T11:26:45.073Z"
-  },
-  {
-    "id": "greenhouse:lyft-8971624002",
-    "externalId": "lyft:8971624002",
-    "source": "greenhouse",
-    "title": "Data Engineer - Corporate Data, Analytics & AI",
-    "company": "Lyft",
-    "location": "Toronto, Canada",
-    "remote": false,
-    "url": "https://app.careerpuck.com/job-board/lyft/job/8971624002?gh_jid=8971624002",
-    "description": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.\n We believe that our data is one of our greatest assets, and the insights we derive from it are crucial to our success. The Corporate Data and Analytics team’s mission is to enable trusted Analytics, Data Science, and AI for all Corporate functions, including Finance, Marketing, People, and Enterprise.\n As a Data Engineer , you will be responsible for independently owning and delivering features and small projects that support our team's goals. You will own key components of our data systems, ensuring they are reliable, scalable, and well-maintained.\n What You’ll Do\n Feature and Project Ownership\n Independently own and deliver features and small projects on data engineering, from design to deployment, that advance the team's goals.\n Take responsibility for the development, operation, and maintenance of specific components within our data ecosystem.\n Engineering & Operational Excellence\n Contribute to investments that improve code quality, reduce technical debt, and modernize our technology stack.\n Write reliable, performant, and scalable code.\n Ensure comprehensive testing for your features, including unit and end-to-end tests.\n Monitor the stability of your deployed code, proactively identifying and fixing bugs.\n Contribute to the team's operational responsibilities, including on-call rotations and SEV handling, and propose improvements to processes.\n Develop and optimize DAGs for reliability, performance, and maintainability using Apache Airflow 2.0 and Astronomer.\n Planning & Collaboration\n Accurately evaluate and estimate the effort for assigned tasks and features.\n Participate in roadmapping discussions and provide valuable feedback.\n Write clear technical documentation and runbooks for your work.\n Lead with support as needed in code reviews, post-mortems, and planning discussions.\n Collaborate…",
-    "tags": [
-      "Corporate Engineering & IT"
-    ],
-    "postedAt": "2026-12-04T15:26:20.000Z",
-    "scrapedAt": "2026-12-19T11:26:45.073Z"
-  },
-  {
-    "id": "greenhouse:twilio-8393933",
-    "externalId": "twilio:8393933",
-    "source": "greenhouse",
-    "title": "Staff Data Engineer",
-    "company": "Twilio",
-    "location": "Remote - Ireland",
-    "remote": true,
-    "url": "https://job-boards.greenhouse.io/twilio/jobs/8393933",
-    "description": "Who we are\n At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences.\n Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.\n .\n Hiring and how we work\n We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!\n Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.\n .\n See yourself at Twilio\n Join the team as Twilio’s next Staff Data Engineer.\n About the job\n This position is needed to design, build, and optimize Twilio's next-generation unified data platforms and services to power strategic, data-driven business decisions.\n As a senior technical leader on our Enterprise Data Engineering team, you will drive a massive, highly visible transformation to unify disparate data lakes into a single, high-performance platform. By combining classic dimensional modeling with cutting-edge AI, you will accelerate data delivery at an immense scale. This is your chance to solve complex architectural challenges, mentor rising talent, and directly influence Twilio’s strategic direction.\n Responsibilities\n In this role, you’ll:\n Architect and scale high-performance data platforms to unify acquired data lakes, improving delivery speed by leveraging AI-driven workflows.\n Design robust ETL pipelines and data integration frameworks using Spark, dbt, and AWS to support rapidly gro…",
-    "tags": [
-      "Engineering"
-    ],
-    "postedAt": "2026-11-26T07:20:26.000Z",
-    "scrapedAt": "2026-12-19T11:26:45.073Z"
-  },
-  {
-    "id": "greenhouse:discord-8942144002",
-    "externalId": "discord:8942144002",
-    "source": "greenhouse",
-    "title": "Data Engineer",
-    "company": "Discord",
-    "location": "San Francisco Bay Area",
-    "remote": false,
-    "url": "https://job-boards.greenhouse.io/discord/jobs/8942144002",
-    "description": "Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: play video games. Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to hang out before, during, and after playing games.\n Discord is looking for a Data Engineer to join our Data Engineering team and help build the trusted data foundations that power decisions across the company. Data Engineering is the foundational layer between Discord's raw data and the teams that depend on it: Data Science, ML, Product, Engineering, and business stakeholders. You'll design, build, and maintain clean, tested, well-documented datasets that those teams can discover, trust, and self-serve from.\n You'll join one of two squads, Gaming or Ads , working alongside experienced data engineers and data scientists. This is a growth role: you'll take on well-scoped problems with guidance from senior teammates, and build toward owning a data domain end to end.\n If you enjoy data modeling, SQL, and making reliable data easy for other teams to use, read on.\n What You Will Be Doing\n Build and maintain well-modeled, tested, and documented datasets in BigQuery using dbt, with guidance from senior data engineers\n Take ownership of scoped pipelines, tables, and metric improvements within your squad, from requirements through delivery and documentation\n Write accurate, efficient SQL and Python to transform structured and unstructured data into curated datasets for analytics, experimentation, and ML\n Improve the reliability, freshness, and quality of existing datasets by adding tests, monitoring, and documentation\n Partner with data scientists, product managers, and engineers to turn clear requests into concrete data models, and ask good questions when requests are ambiguous\n Follow team standards for modeling, naming, version control, and CI/CD, and contrib…",
-    "tags": [
-      "Data Science & Engineering"
-    ],
-    "postedAt": "2026-11-26T01:13:44.000Z",
-    "scrapedAt": "2026-12-19T11:26:45.073Z"
+    "scrapedAt": "2026-12-19T16:28:29.088Z"
   }
 ]
