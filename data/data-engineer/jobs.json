@@ -15,7 +15,7 @@
     ],
     "jobType": "Full Time",
     "postedAt": "2026-12-19T00:40:16.000Z",
-    "scrapedAt": "2026-12-19T03:43:31.166Z"
+    "scrapedAt": "2026-12-19T11:26:44.350Z"
   },
   {
     "id": "arbeitnow:analytics-engineer-amsterdam-243526",
@@ -34,64 +34,7 @@
     ],
     "jobType": "Mid",
     "postedAt": "2026-12-19T00:31:33.000Z",
-    "scrapedAt": "2026-12-19T03:43:31.166Z"
-  },
-  {
-    "id": "arbeitnow:remote-junior-software-data-engineer-288655",
-    "externalId": "remote-junior-software-data-engineer-288655",
-    "source": "arbeitnow",
-    "title": "Junior Software/Data Engineer",
-    "company": "CoW DAO",
-    "location": "Remote",
-    "remote": true,
-    "url": "https://www.arbeitnow.com/jobs/companies/cow-dao/remote-junior-software-data-engineer-288655",
-    "description": "About CoW DAO CoW DAO (the team behind CoW Protocol and CoW Swap) is on a mission to build the most user-protective trading infrastructure in DeFi. Operating as a dominant player in DeFi, CoW Protocol recently crossed a massive milestone of over $200 Billion in lifetime trading volume and consistently ranks as a top-two DEX aggregator by market share.\n Through combinatorial batch auctions, a competitive network of \"solvers,\" and our unique Coincidence of Wants (CoW) protocol, we protect traders from MEV bots and secure the absolute best execution prices on the market.\n Learn more\n About the role Location: We are a fully remote team, and although we hire almost globally, there is a preference for this role to be based in Europe or remote +/- 5 hours CEST time\n Please note we’re not hiring from the US, Australia, or New Zealand\n Position: Full-time contractor\n CoW DAO builds and maintains infrastructure across multiple chains, serving retail, B2B, and institutional users. CoW Protocol facilitates trade settlement through fair combinatorial batch auctions, where independent solvers compete to give users the best execution. The Solver team ensures fair and transparent competition while designing and implementing the incentives that power the mechanism.\n We are hiring a generalist Software Engineer for our Solver team to build the critical infrastructure behind the scenes: the accounting systems that track protocol activity, the safeguards that catch rule violations, and the automations that lets our support engineers resolve issues without waiting on a developer. Because protocol correctness lives in the data, roughly half of your work will involve data engineering, with plenty of room to grow deeper into backend systems and Rust over time.\n This is an early-career, high-ownership role . If you are early in your career- or just starting out- and you are the person others go to when a problem is hard, we want to hear from you.\n What you will do: Build core accounting pi…",
-    "tags": [
-      "Engineering",
-      "Full Time"
-    ],
-    "jobType": "Full Time",
-    "postedAt": "2026-12-18T21:40:12.000Z",
-    "scrapedAt": "2026-12-19T03:43:31.166Z"
-  },
-  {
-    "id": "arbeitnow:remote-data-analytics-engineer-bonn-479589",
-    "externalId": "remote-data-analytics-engineer-bonn-479589",
-    "source": "arbeitnow",
-    "title": "Data Analytics Engineer (m/w/d)",
-    "company": "virtual7 GmbH",
-    "location": "Homeoffice",
-    "remote": true,
-    "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-479589",
-    "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden einen Data Analytics Engineer (m/w/d).\n Projektstandort: Bonn\n Zeitraum: 08. Februar 2027 bis 30. Juni 2027\n Arbeitsmix: 82 Tage Remote/ 8 Tage vor Ort\n Wichtig: Remote-Arbeit nur in Deutschland möglich\n Wichtig: Projektsprache in deutsch\n Wichtig: Bereitschaft zur SÜ2 nach § 9 SÜG Geheim/Sabotageschutz\n DEINE MISSION Bei unserem Kunden wird neben der zentralen Datenspeicherung und einer Datenanalyseplattform mit aktuellen Softwaretools zur Analyse auch eine simulationsbasierte Prognosefähigkeit zur zukunftsbezogenen Nutzungssteuerung erarbeitet.\n Die Aufgaben im Detail:\n Die Anwendung auf der grundbefähigten Cloud sicherzustellen und weiterzuentwickeln\n Arbeiten mit PaaS der Data Analytics und Big Data Platform\n Es werden im Rahmen verschiedener Domänen vorhandene Datenquellen zu zentralisiert, aggregiert, aufbereitet und zu analysiert\n Aufbau und Betrieb wesentlicher Anwendungskomponenten\n Deployment-Prozesse CI/CD, Imagebestellung und Bereitstellung, Automatisierung sicherzustellen\n Schnittstellen anzubinden sowie die Nutzung der Anwendung für Analytische Aufgaben\n MUST-HAVES FÜR DIESE POSITION Abgeschlossenes Studium im Bereich Data Analytics, Mathematik, Statistik oder vergleichbare Qualifikation\n mind. 5 Jahre Erfahrung mit Python, plotly/matplotlib/seaborn, Dash, Jupyter, PySpark oder Flink, Panads, Numpy, SciPy, Statsmodels\n mind. 5 Jahre Erfahrung mit ETL/ELT Prozessen/Workflows, MinIO, Apache Airflow, Apache Iceberg, Trino\n mind. 5 Jahre Erfahrung mit Deskriptiven und induktive Statistik, Explorative Datenanalyse zur Muster- und Trenderkennung in Massendaten,\n Statistische Absicherung von Testergebnissen\n mind. 3 Jahre Erfahrung im Bereich Machine Learning, Ano…",
-    "tags": [
-      "Customer Cluster Defense & Public Security",
-      "Remote",
-      "Experienced",
-      "freelance"
-    ],
-    "jobType": "Experienced",
-    "postedAt": "2026-12-18T21:31:34.000Z",
-    "scrapedAt": "2026-12-19T03:43:31.166Z"
-  },
-  {
-    "id": "jobicy:169901",
-    "externalId": "169901",
-    "source": "jobicy",
-    "title": "Senior Data Engineer",
-    "company": "Keebo",
-    "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/12/c89f9c90cb55-221.webp",
-    "location": "USA",
-    "remote": true,
-    "url": "https://jobicy.com/jobs/169901-senior-data-engineer-13",
-    "description": "Keebo automatically optimizes cloud data warehouses for Snowflake and Databricks to control compute costs without hurting query performance. Our platform learns each customer's workloads and adjusts warehouse settings in real time, so data teams don't have to. We're venture-backed, built on years of database and machine learning research, and fully remote.\n About the Opportunity\n We're an AI-first engineering team. We use agents across design, implementation, review, and testing, and we hold their output to the same standard as any other pull request: read it, question it, and reject it when it's wrong. We adopt new tools and processes quickly, and we drop what isn't working.\n As a Senior Data Engineer, you'll design and scale the data pipelines and machine learning infrastructure behind our platform. You'll use AI to multiply your own output and the team's, and work directly with product and machine learning engineers to turn customer data into models and features that ship.\n You Will\n Design and build reliable data pipelines that process large volumes of customer warehouse data\n Build and run the machine learning operations infrastructure that takes models from training to production: feature pipelines, training jobs, deployment, and monitoring\n Own data quality and data modeling, so the data behind our models and customer-facing features is accurate and trustworthy\n Use AI coding tools effectively by writing clear specs and context, running agents on parallel workstreams, and reviewing their output critically\n Build shared AI workflows, guardrails, and review standards that make everyone move faster\n Evaluate new tools and models, and share the worthy ones with the team\n Write architecture docs that explain what we're building, the tradeoffs, and why\n Understand customer needs and decide what's worth building\n Mentor engineers, including on working effectively with AI coding tools\n You Have\n 5+ years of data engineering or software engineering experience, includ…",
-    "tags": [
-      "Data Science & Analytics",
-      "Senior"
-    ],
-    "jobType": "Full-Time",
-    "postedAt": "2026-12-18T16:24:12.000Z",
-    "scrapedAt": "2026-12-19T03:43:31.255Z"
+    "scrapedAt": "2026-12-19T11:26:44.350Z"
   },
   {
     "id": "greenhouse:affirm-8228477003",
@@ -107,7 +50,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:05.000Z",
-    "scrapedAt": "2026-12-19T03:43:31.824Z"
+    "scrapedAt": "2026-12-19T11:26:45.073Z"
   },
   {
     "id": "greenhouse:affirm-8228475003",
@@ -123,7 +66,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:04.000Z",
-    "scrapedAt": "2026-12-19T03:43:31.824Z"
+    "scrapedAt": "2026-12-19T11:26:45.073Z"
   },
   {
     "id": "greenhouse:lyft-8979257002",
@@ -139,7 +82,7 @@
       "SCC Tech"
     ],
     "postedAt": "2026-12-11T00:13:07.000Z",
-    "scrapedAt": "2026-12-19T03:43:31.824Z"
+    "scrapedAt": "2026-12-19T11:26:45.073Z"
   },
   {
     "id": "greenhouse:coinbase-8447396",
@@ -155,7 +98,7 @@
       "Enterprise Applications"
     ],
     "postedAt": "2026-12-08T20:58:56.000Z",
-    "scrapedAt": "2026-12-19T03:43:31.824Z"
+    "scrapedAt": "2026-12-19T11:26:45.073Z"
   },
   {
     "id": "greenhouse:reddit-8444915",
@@ -171,7 +114,7 @@
       "People & Culture"
     ],
     "postedAt": "2026-12-08T20:11:28.000Z",
-    "scrapedAt": "2026-12-19T03:43:31.824Z"
+    "scrapedAt": "2026-12-19T11:26:45.073Z"
   },
   {
     "id": "greenhouse:lyft-8971624002",
@@ -187,7 +130,7 @@
       "Corporate Engineering & IT"
     ],
     "postedAt": "2026-12-04T15:26:20.000Z",
-    "scrapedAt": "2026-12-19T03:43:31.824Z"
+    "scrapedAt": "2026-12-19T11:26:45.073Z"
   },
   {
     "id": "greenhouse:twilio-8393933",
@@ -203,7 +146,7 @@
       "Engineering"
     ],
     "postedAt": "2026-11-26T07:20:26.000Z",
-    "scrapedAt": "2026-12-19T03:43:31.824Z"
+    "scrapedAt": "2026-12-19T11:26:45.073Z"
   },
   {
     "id": "greenhouse:discord-8942144002",
@@ -219,7 +162,7 @@
       "Data Science & Engineering"
     ],
     "postedAt": "2026-11-26T01:13:44.000Z",
-    "scrapedAt": "2026-12-19T03:43:31.824Z"
+    "scrapedAt": "2026-12-19T11:26:45.073Z"
   },
   {
     "id": "greenhouse:cloudflare-8395358",
@@ -235,7 +178,7 @@
       "Security"
     ],
     "postedAt": "2026-11-17T21:48:13.000Z",
-    "scrapedAt": "2026-12-19T03:43:31.824Z"
+    "scrapedAt": "2026-12-19T11:26:45.073Z"
   },
   {
     "id": "greenhouse:block-5485151008",
@@ -251,7 +194,7 @@
       "20254 GTM Strat and Ops"
     ],
     "postedAt": "2026-11-17T15:46:55.000Z",
-    "scrapedAt": "2026-12-19T03:43:31.824Z"
+    "scrapedAt": "2026-12-19T11:26:45.073Z"
   },
   {
     "id": "greenhouse:block-5473605008",
@@ -267,7 +210,7 @@
       "30403 Foundational - Guidance - Corporate Finance & Strategy"
     ],
     "postedAt": "2026-11-12T21:53:17.000Z",
-    "scrapedAt": "2026-12-19T03:43:31.824Z"
+    "scrapedAt": "2026-12-19T11:26:45.073Z"
   },
   {
     "id": "greenhouse:lyft-8931413002",
@@ -283,7 +226,7 @@
       "Lyft Ads"
     ],
     "postedAt": "2026-11-10T15:58:08.000Z",
-    "scrapedAt": "2026-12-19T03:43:31.824Z"
+    "scrapedAt": "2026-12-19T11:26:45.073Z"
   },
   {
     "id": "ashby:notion-73a71747-28d3-4dda-a718-77336056e687",
@@ -301,7 +244,7 @@
     ],
     "jobType": "FullTime",
     "postedAt": "2026-10-28T18:42:47.956Z",
-    "scrapedAt": "2026-12-19T03:44:25.642Z"
+    "scrapedAt": "2026-12-19T11:27:56.286Z"
   },
   {
     "id": "greenhouse:anthropic-5462966008",
@@ -317,7 +260,7 @@
       "Security"
     ],
     "postedAt": "2026-10-26T22:47:43.000Z",
-    "scrapedAt": "2026-12-19T03:43:31.824Z"
+    "scrapedAt": "2026-12-19T11:26:45.073Z"
   },
   {
     "id": "greenhouse:pinterest-8162539",
@@ -333,7 +276,7 @@
       "Infrastructure and SRE"
     ],
     "postedAt": "2026-10-19T18:20:35.000Z",
-    "scrapedAt": "2026-12-19T03:43:31.824Z"
+    "scrapedAt": "2026-12-19T11:26:45.073Z"
   },
   {
     "id": "greenhouse:reddit-8282760",
@@ -349,7 +292,7 @@
       "Data Science"
     ],
     "postedAt": "2026-10-14T22:03:16.000Z",
-    "scrapedAt": "2026-12-19T03:43:31.824Z"
+    "scrapedAt": "2026-12-19T11:26:45.073Z"
   },
   {
     "id": "greenhouse:block-5442647008",
@@ -365,7 +308,7 @@
       "10418 Engineering - Data & Data Science"
     ],
     "postedAt": "2026-10-08T21:28:47.000Z",
-    "scrapedAt": "2026-12-19T03:43:31.824Z"
+    "scrapedAt": "2026-12-19T11:26:45.073Z"
   },
   {
     "id": "greenhouse:block-5434325008",
@@ -381,7 +324,7 @@
       "10410 Engineering - Developer Experience"
     ],
     "postedAt": "2026-09-24T17:40:25.000Z",
-    "scrapedAt": "2026-12-19T03:43:31.824Z"
+    "scrapedAt": "2026-12-19T11:26:45.073Z"
   },
   {
     "id": "greenhouse:pinterest-8209014",
@@ -397,7 +340,7 @@
       "Oversight Engineering"
     ],
     "postedAt": "2026-09-23T18:04:05.000Z",
-    "scrapedAt": "2026-12-19T03:43:31.824Z"
+    "scrapedAt": "2026-12-19T11:26:45.073Z"
   },
   {
     "id": "greenhouse:pinterest-8213988",
@@ -413,7 +356,7 @@
       "Consumer Engineering"
     ],
     "postedAt": "2026-09-19T00:32:32.000Z",
-    "scrapedAt": "2026-12-19T03:43:31.824Z"
+    "scrapedAt": "2026-12-19T11:26:45.073Z"
   },
   {
     "id": "greenhouse:block-5424561008",
@@ -429,7 +372,7 @@
       "10410 Engineering - Developer Experience"
     ],
     "postedAt": "2026-09-17T16:08:50.000Z",
-    "scrapedAt": "2026-12-19T03:43:31.824Z"
+    "scrapedAt": "2026-12-19T11:26:45.073Z"
   },
   {
     "id": "greenhouse:coinbase-8175471",
@@ -445,7 +388,7 @@
       "Internships & Emerging Talent Positions"
     ],
     "postedAt": "2026-09-08T22:20:56.000Z",
-    "scrapedAt": "2026-12-19T03:43:31.824Z"
+    "scrapedAt": "2026-12-19T11:26:45.073Z"
   },
   {
     "id": "greenhouse:coinbase-8180833",
@@ -461,7 +404,7 @@
       "Engineering - Data"
     ],
     "postedAt": "2026-09-04T21:31:02.000Z",
-    "scrapedAt": "2026-12-19T03:43:31.824Z"
+    "scrapedAt": "2026-12-19T11:26:45.073Z"
   },
   {
     "id": "greenhouse:coinbase-8144836",
@@ -477,7 +420,7 @@
       "Engineering"
     ],
     "postedAt": "2026-08-20T21:05:21.000Z",
-    "scrapedAt": "2026-12-19T03:43:31.824Z"
+    "scrapedAt": "2026-12-19T11:26:45.073Z"
   },
   {
     "id": "greenhouse:discord-8691572002",
@@ -493,7 +436,7 @@
       "Data Science & Engineering"
     ],
     "postedAt": "2026-08-10T17:56:48.000Z",
-    "scrapedAt": "2026-12-19T03:43:31.824Z"
+    "scrapedAt": "2026-12-19T11:26:45.073Z"
   },
   {
     "id": "greenhouse:stripe-8112043",
@@ -509,7 +452,7 @@
       "8122 Data Foundations"
     ],
     "postedAt": "2026-08-06T14:27:44.000Z",
-    "scrapedAt": "2026-12-19T03:43:31.824Z"
+    "scrapedAt": "2026-12-19T11:26:45.073Z"
   },
   {
     "id": "greenhouse:lyft-8662205002",
@@ -525,7 +468,7 @@
       "SCC Tech"
     ],
     "postedAt": "2026-08-06T00:02:08.000Z",
-    "scrapedAt": "2026-12-19T03:43:31.824Z"
+    "scrapedAt": "2026-12-19T11:26:45.073Z"
   },
   {
     "id": "greenhouse:coinbase-8082199",
@@ -541,7 +484,7 @@
       "Engineering - Backend"
     ],
     "postedAt": "2026-07-24T19:33:43.000Z",
-    "scrapedAt": "2026-12-19T03:43:31.824Z"
+    "scrapedAt": "2026-12-19T11:26:45.073Z"
   },
   {
     "id": "greenhouse:cloudflare-8055118",
@@ -557,7 +500,7 @@
       "Business Intelligence"
     ],
     "postedAt": "2026-07-14T14:54:05.000Z",
-    "scrapedAt": "2026-12-19T03:43:31.824Z"
+    "scrapedAt": "2026-12-19T11:26:45.073Z"
   },
   {
     "id": "greenhouse:scaleai-4713597005",
@@ -573,7 +516,7 @@
       "Data, Technology & Systems"
     ],
     "postedAt": "2026-07-11T02:29:10.000Z",
-    "scrapedAt": "2026-12-19T03:43:31.824Z"
+    "scrapedAt": "2026-12-19T11:26:45.073Z"
   },
   {
     "id": "greenhouse:robinhood-5616144",
@@ -589,7 +532,7 @@
       "ENG Data Science"
     ],
     "postedAt": "2024-01-23T00:26:13.000Z",
-    "scrapedAt": "2026-12-19T03:43:31.824Z"
+    "scrapedAt": "2026-12-19T11:26:45.073Z"
   },
   {
     "id": "workday:salesforce-JR363793",
@@ -603,7 +546,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-19T03:43:38.928Z"
+    "scrapedAt": "2026-12-19T11:26:52.457Z"
   },
   {
     "id": "workday:salesforce-JR370149",
@@ -617,7 +560,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-19T03:43:38.928Z"
+    "scrapedAt": "2026-12-19T11:26:52.457Z"
   },
   {
     "id": "workday:salesforce-JR368706",
@@ -631,7 +574,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-19T03:43:38.928Z"
+    "scrapedAt": "2026-12-19T11:26:52.457Z"
   },
   {
     "id": "workday:salesforce-JR368702",
@@ -645,7 +588,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-19T03:43:49.529Z"
+    "scrapedAt": "2026-12-19T11:27:02.666Z"
   },
   {
     "id": "workday:salesforce-JR336657",
@@ -659,7 +602,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-19T03:43:49.529Z"
+    "scrapedAt": "2026-12-19T11:27:02.666Z"
   },
   {
     "id": "workday:adobe-R171875",
@@ -673,7 +616,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-19T03:43:49.529Z"
+    "scrapedAt": "2026-12-19T11:27:02.666Z"
   },
   {
     "id": "workday:adobe-R173685",
@@ -687,7 +630,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-19T03:43:49.529Z"
+    "scrapedAt": "2026-12-19T11:27:02.666Z"
   },
   {
     "id": "workday:nvidia-JR2030586",
@@ -701,7 +644,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-19T03:44:00.070Z"
+    "scrapedAt": "2026-12-19T11:27:11.548Z"
   },
   {
     "id": "workday:salesforce-JR359930",
@@ -715,6 +658,6 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-19T03:44:00.070Z"
+    "scrapedAt": "2026-12-19T11:27:11.548Z"
   }
 ]
