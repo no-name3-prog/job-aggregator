@@ -1,19 +1,78 @@
 [
   {
-    "id": "arbeitnow:data-engineering-lead-manager-london-355885",
-    "externalId": "data-engineering-lead-manager-london-355885",
+    "id": "arbeitnow:people-tech-analytics-engineer-paris-106251",
+    "externalId": "people-tech-analytics-engineer-paris-106251",
     "source": "arbeitnow",
-    "title": "Data Engineering Lead / Manager",
-    "company": "Manygroup",
-    "location": "London",
+    "title": "People Tech & Analytics Engineer",
+    "company": "Mistral.ai",
+    "location": "Paris",
     "remote": false,
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/manygroup/data-engineering-lead-manager-london-355885",
-    "description": "<div class=\"content-intro\"><h2>About us</h2>\n<p>We love pets - which is why we’re on a mission to make the world a better place for pets and their parents.&nbsp; We offer pet insurance policies with generous pet health benefits that are designed with their needs in mind. We’ve helped half a million pets stay happy and healthy since 2017 - and many more customers throughout the world are joining us every day.&nbsp; Our company is respectful, fun-loving and passionate about pets and their wellbeing.&nbsp; Throughout our business you'll meet people who think differently, aim for impact, and love to try new things.&nbsp; Want to join our pack?&nbsp; Join us. Love every moment. Love ManyPets.</p></div><p>&nbsp;</p>\n<p>We are seeking a highly capable Senior Data Engineering Lead / Manager to guide and develop our Data Platform team within a dynamic UK insurance company. This role blends hands on technical leadership with emerging people management responsibilities, making it ideal for someone looking to progress into a full Engineering Manager role.</p>\n<p>You will lead a team of four data engineers (2 Senior, 2 Data Engineers), shaping the technical direction of our GCP based platform while ensuring high quality delivery across multiple workstreams. You will design and implement scalable systems, frameworks and processes that improve the long term reliability and simplicity of our data estate.</p>\n<p>You will work closely with cross functional teams including other data teams, Product and Engineering to ensure alignment, reduce coordination cost and deliver a platform that enables high quality insights and innovation.</p>\n<p><span style=\"font-size: 14pt;\"><strong>Key Responsibilities</strong></span></p>\n<p><strong>· Team Leadership &amp; Management</strong></p>\n<p>o Lead the Data Platform team, ensuring smooth delivery across multiple engineers and workstreams.</p>\n<p>o Run daily stand-ups using agile methodologies to maintain high team engagement and efficient project…",
+    "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/people-tech-analytics-engineer-paris-106251",
+    "description": "About Mistral Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare, and the public sector, co-creating customized AI systems that they can run on their terms.\n We are a dynamic, collaborative team passionate about AI and its potential to transform society. Our diverse workforce thrives in competitive environments and is committed to driving innovation. Our teams are distributed between Europe, North America, Asia and the Middle East. We are creative, low-ego and team-spirited.\n The Role As a People Tech & Analytics Engineer on the People team, you will build the systems, data pipelines, and automations behind how Mistral runs People Operations. Reporting to the People Tech & Analytics Lead, you will turn the roadmap into reality: wiring our HR tech stack together, making data flow reliably between systems, and automating people processes with third-party tools as well as Mistral's own models, agents, and APIs.\n This is an individual contributor role for someone who loves building. You will spend most of your time in the systems and the data, deep-diving into problems: connecting HRIS, ATS, payroll, identity, and finance tools, standing up the data layer behind our people metrics, and shipping automations that remove manual work from the People team.\n If you are a data engineer or people technology specialist who wants to deliver meaningful automation outcomes at Europe's largest AI company, this is the role for you.\n What You Will Do Build, maintain, and troubleshoot integrations and data pipelines across our HR systems (HRIS, ATS, payroll, identity and finance), run data quality checks, and fix inconsistencies at the source.\n Implement and evolve the Metabase visualisation layer of our people data lake, build the dashboards and self-serve reporting managers and People partn…",
     "tags": [
-      "Engineering"
+      "Human Resources",
+      "Full Time"
     ],
-    "postedAt": "2026-12-18T18:55:39.000Z",
-    "scrapedAt": "2026-12-18T21:33:13.597Z"
+    "jobType": "Full Time",
+    "postedAt": "2026-12-19T00:40:16.000Z",
+    "scrapedAt": "2026-12-19T03:43:31.166Z"
+  },
+  {
+    "id": "arbeitnow:analytics-engineer-amsterdam-243526",
+    "externalId": "analytics-engineer-amsterdam-243526",
+    "source": "arbeitnow",
+    "title": "Analytics Engineer",
+    "company": "BridgeFund",
+    "location": "Amsterdam, Noord-Holland, Nederland",
+    "remote": false,
+    "url": "https://www.arbeitnow.nl/jobs/companies/bridgefund/analytics-engineer-amsterdam-243526",
+    "description": "Are you ready to turn complex raw data into a trusted foundation for an entire company? As our Analytics Engineer , you’ll build and maintain the core data models that power analytics, reporting, and data science across BridgeFund.\n Your role\n As an Analytics Engineer, you help build the central data foundation that makes reliable analytics possible at BridgeFund. Working alongside a diverse team of analytics engineers, data engineers, data analysts, and data scientists, your mission is to eliminate \"multiple truths\" and turn raw data into trusted, production-ready datasets.\n You’ll work within Databricks to design, build, and maintain robust data models, collaborating closely with data analysts to translate business questions into clean data products, and partnering with platform engineers to keep pipelines and schemas aligned. You won’t just write transformations. You’ll apply solid software engineering practices like version control, automated testing, and CI/CD to everything you ship. While you’ll start by building within clear standards with coaching and code reviews from experienced engineers, you’ll quickly take ownership of your own pipelines and grow toward independent architecture design.\n Your responsibilities\n Build and maintain reliable, production-grade data models in Databricks using the medallion architecture (Bronze, Silver, Gold), following team standards.\n Transform raw data from our lending platform and business systems into trusted datasets that serve as a single source of truth across BridgeFund.\n Partner with data analysts and business stakeholders to understand what they need and translate business logic into well-structured, documented data models.\n Act as a close link between data analysts and the platform team so pipelines, schemas, and models stay aligned.\n Implement and monitor data quality checks. Including automated tests, freshness checks, and source reconciliations, to catch issues before they reach dashboards.\n Apply software engin…",
+    "tags": [
+      "Data",
+      "Mid",
+      "fulltime fixed term"
+    ],
+    "jobType": "Mid",
+    "postedAt": "2026-12-19T00:31:33.000Z",
+    "scrapedAt": "2026-12-19T03:43:31.166Z"
+  },
+  {
+    "id": "arbeitnow:remote-junior-software-data-engineer-288655",
+    "externalId": "remote-junior-software-data-engineer-288655",
+    "source": "arbeitnow",
+    "title": "Junior Software/Data Engineer",
+    "company": "CoW DAO",
+    "location": "Remote",
+    "remote": true,
+    "url": "https://www.arbeitnow.com/jobs/companies/cow-dao/remote-junior-software-data-engineer-288655",
+    "description": "About CoW DAO CoW DAO (the team behind CoW Protocol and CoW Swap) is on a mission to build the most user-protective trading infrastructure in DeFi. Operating as a dominant player in DeFi, CoW Protocol recently crossed a massive milestone of over $200 Billion in lifetime trading volume and consistently ranks as a top-two DEX aggregator by market share.\n Through combinatorial batch auctions, a competitive network of \"solvers,\" and our unique Coincidence of Wants (CoW) protocol, we protect traders from MEV bots and secure the absolute best execution prices on the market.\n Learn more\n About the role Location: We are a fully remote team, and although we hire almost globally, there is a preference for this role to be based in Europe or remote +/- 5 hours CEST time\n Please note we’re not hiring from the US, Australia, or New Zealand\n Position: Full-time contractor\n CoW DAO builds and maintains infrastructure across multiple chains, serving retail, B2B, and institutional users. CoW Protocol facilitates trade settlement through fair combinatorial batch auctions, where independent solvers compete to give users the best execution. The Solver team ensures fair and transparent competition while designing and implementing the incentives that power the mechanism.\n We are hiring a generalist Software Engineer for our Solver team to build the critical infrastructure behind the scenes: the accounting systems that track protocol activity, the safeguards that catch rule violations, and the automations that lets our support engineers resolve issues without waiting on a developer. Because protocol correctness lives in the data, roughly half of your work will involve data engineering, with plenty of room to grow deeper into backend systems and Rust over time.\n This is an early-career, high-ownership role . If you are early in your career- or just starting out- and you are the person others go to when a problem is hard, we want to hear from you.\n What you will do: Build core accounting pi…",
+    "tags": [
+      "Engineering",
+      "Full Time"
+    ],
+    "jobType": "Full Time",
+    "postedAt": "2026-12-18T21:40:12.000Z",
+    "scrapedAt": "2026-12-19T03:43:31.166Z"
+  },
+  {
+    "id": "arbeitnow:remote-data-analytics-engineer-bonn-479589",
+    "externalId": "remote-data-analytics-engineer-bonn-479589",
+    "source": "arbeitnow",
+    "title": "Data Analytics Engineer (m/w/d)",
+    "company": "virtual7 GmbH",
+    "location": "Homeoffice",
+    "remote": true,
+    "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-479589",
+    "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden einen Data Analytics Engineer (m/w/d).\n Projektstandort: Bonn\n Zeitraum: 08. Februar 2027 bis 30. Juni 2027\n Arbeitsmix: 82 Tage Remote/ 8 Tage vor Ort\n Wichtig: Remote-Arbeit nur in Deutschland möglich\n Wichtig: Projektsprache in deutsch\n Wichtig: Bereitschaft zur SÜ2 nach § 9 SÜG Geheim/Sabotageschutz\n DEINE MISSION Bei unserem Kunden wird neben der zentralen Datenspeicherung und einer Datenanalyseplattform mit aktuellen Softwaretools zur Analyse auch eine simulationsbasierte Prognosefähigkeit zur zukunftsbezogenen Nutzungssteuerung erarbeitet.\n Die Aufgaben im Detail:\n Die Anwendung auf der grundbefähigten Cloud sicherzustellen und weiterzuentwickeln\n Arbeiten mit PaaS der Data Analytics und Big Data Platform\n Es werden im Rahmen verschiedener Domänen vorhandene Datenquellen zu zentralisiert, aggregiert, aufbereitet und zu analysiert\n Aufbau und Betrieb wesentlicher Anwendungskomponenten\n Deployment-Prozesse CI/CD, Imagebestellung und Bereitstellung, Automatisierung sicherzustellen\n Schnittstellen anzubinden sowie die Nutzung der Anwendung für Analytische Aufgaben\n MUST-HAVES FÜR DIESE POSITION Abgeschlossenes Studium im Bereich Data Analytics, Mathematik, Statistik oder vergleichbare Qualifikation\n mind. 5 Jahre Erfahrung mit Python, plotly/matplotlib/seaborn, Dash, Jupyter, PySpark oder Flink, Panads, Numpy, SciPy, Statsmodels\n mind. 5 Jahre Erfahrung mit ETL/ELT Prozessen/Workflows, MinIO, Apache Airflow, Apache Iceberg, Trino\n mind. 5 Jahre Erfahrung mit Deskriptiven und induktive Statistik, Explorative Datenanalyse zur Muster- und Trenderkennung in Massendaten,\n Statistische Absicherung von Testergebnissen\n mind. 3 Jahre Erfahrung im Bereich Machine Learning, Ano…",
+    "tags": [
+      "Customer Cluster Defense & Public Security",
+      "Remote",
+      "Experienced",
+      "freelance"
+    ],
+    "jobType": "Experienced",
+    "postedAt": "2026-12-18T21:31:34.000Z",
+    "scrapedAt": "2026-12-19T03:43:31.166Z"
   },
   {
     "id": "jobicy:169901",
@@ -32,7 +91,7 @@
     ],
     "jobType": "Full-Time",
     "postedAt": "2026-12-18T16:24:12.000Z",
-    "scrapedAt": "2026-12-18T21:33:13.712Z"
+    "scrapedAt": "2026-12-19T03:43:31.255Z"
   },
   {
     "id": "greenhouse:affirm-8228477003",
@@ -48,7 +107,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:05.000Z",
-    "scrapedAt": "2026-12-18T21:33:14.156Z"
+    "scrapedAt": "2026-12-19T03:43:31.824Z"
   },
   {
     "id": "greenhouse:affirm-8228475003",
@@ -64,7 +123,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:04.000Z",
-    "scrapedAt": "2026-12-18T21:33:14.156Z"
+    "scrapedAt": "2026-12-19T03:43:31.824Z"
   },
   {
     "id": "greenhouse:lyft-8979257002",
@@ -80,7 +139,7 @@
       "SCC Tech"
     ],
     "postedAt": "2026-12-11T00:13:07.000Z",
-    "scrapedAt": "2026-12-18T21:33:14.156Z"
+    "scrapedAt": "2026-12-19T03:43:31.824Z"
   },
   {
     "id": "greenhouse:coinbase-8447396",
@@ -96,7 +155,7 @@
       "Enterprise Applications"
     ],
     "postedAt": "2026-12-08T20:58:56.000Z",
-    "scrapedAt": "2026-12-18T21:33:14.156Z"
+    "scrapedAt": "2026-12-19T03:43:31.824Z"
   },
   {
     "id": "greenhouse:reddit-8444915",
@@ -112,54 +171,6 @@
       "People & Culture"
     ],
     "postedAt": "2026-12-08T20:11:28.000Z",
-    "scrapedAt": "2026-12-18T21:33:14.156Z"
-  },
-  {
-    "id": "greenhouse:lyft-8971624002",
-    "externalId": "lyft:8971624002",
-    "source": "greenhouse",
-    "title": "Data Engineer - Corporate Data, Analytics & AI",
-    "company": "Lyft",
-    "location": "Toronto, Canada",
-    "remote": false,
-    "url": "https://app.careerpuck.com/job-board/lyft/job/8971624002?gh_jid=8971624002",
-    "description": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.\n We believe that our data is one of our greatest assets, and the insights we derive from it are crucial to our success. The Corporate Data and Analytics team’s mission is to enable trusted Analytics, Data Science, and AI for all Corporate functions, including Finance, Marketing, People, and Enterprise.\n As a Data Engineer , you will be responsible for independently owning and delivering features and small projects that support our team's goals. You will own key components of our data systems, ensuring they are reliable, scalable, and well-maintained.\n What You’ll Do\n Feature and Project Ownership\n Independently own and deliver features and small projects on data engineering, from design to deployment, that advance the team's goals.\n Take responsibility for the development, operation, and maintenance of specific components within our data ecosystem.\n Engineering & Operational Excellence\n Contribute to investments that improve code quality, reduce technical debt, and modernize our technology stack.\n Write reliable, performant, and scalable code.\n Ensure comprehensive testing for your features, including unit and end-to-end tests.\n Monitor the stability of your deployed code, proactively identifying and fixing bugs.\n Contribute to the team's operational responsibilities, including on-call rotations and SEV handling, and propose improvements to processes.\n Develop and optimize DAGs for reliability, performance, and maintainability using Apache Airflow 2.0 and Astronomer.\n Planning & Collaboration\n Accurately evaluate and estimate the effort for assigned tasks and features.\n Participate in roadmapping discussions and provide valuable feedback.\n Write clear technical documentation and runbooks for your work.\n Lead with support as needed in code reviews, post-mortems, and planning discussions.\n Collaborate…",
-    "tags": [
-      "Corporate Engineering & IT"
-    ],
-    "postedAt": "2026-12-04T15:26:20.000Z",
-    "scrapedAt": "2026-12-18T21:33:14.156Z"
-  },
-  {
-    "id": "greenhouse:twilio-8393933",
-    "externalId": "twilio:8393933",
-    "source": "greenhouse",
-    "title": "Staff Data Engineer",
-    "company": "Twilio",
-    "location": "Remote - Ireland",
-    "remote": true,
-    "url": "https://job-boards.greenhouse.io/twilio/jobs/8393933",
-    "description": "Who we are\n At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences.\n Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.\n .\n Hiring and how we work\n We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!\n Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.\n .\n See yourself at Twilio\n Join the team as Twilio’s next Staff Data Engineer.\n About the job\n This position is needed to design, build, and optimize Twilio's next-generation unified data platforms and services to power strategic, data-driven business decisions.\n As a senior technical leader on our Enterprise Data Engineering team, you will drive a massive, highly visible transformation to unify disparate data lakes into a single, high-performance platform. By combining classic dimensional modeling with cutting-edge AI, you will accelerate data delivery at an immense scale. This is your chance to solve complex architectural challenges, mentor rising talent, and directly influence Twilio’s strategic direction.\n Responsibilities\n In this role, you’ll:\n Architect and scale high-performance data platforms to unify acquired data lakes, improving delivery speed by leveraging AI-driven workflows.\n Design robust ETL pipelines and data integration frameworks using Spark, dbt, and AWS to support rapidly gro…",
-    "tags": [
-      "Engineering"
-    ],
-    "postedAt": "2026-11-26T07:20:26.000Z",
-    "scrapedAt": "2026-12-18T21:33:14.156Z"
-  },
-  {
-    "id": "greenhouse:discord-8942144002",
-    "externalId": "discord:8942144002",
-    "source": "greenhouse",
-    "title": "Data Engineer",
-    "company": "Discord",
-    "location": "San Francisco Bay Area",
-    "remote": false,
-    "url": "https://job-boards.greenhouse.io/discord/jobs/8942144002",
-    "description": "Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: play video games. Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to hang out before, during, and after playing games.\n Discord is looking for a Data Engineer to join our Data Engineering team and help build the trusted data foundations that power decisions across the company. Data Engineering is the foundational layer between Discord's raw data and the teams that depend on it: Data Science, ML, Product, Engineering, and business stakeholders. You'll design, build, and maintain clean, tested, well-documented datasets that those teams can discover, trust, and self-serve from.\n You'll join one of two squads, Gaming or Ads , working alongside experienced data engineers and data scientists. This is a growth role: you'll take on well-scoped problems with guidance from senior teammates, and build toward owning a data domain end to end.\n If you enjoy data modeling, SQL, and making reliable data easy for other teams to use, read on.\n What You Will Be Doing\n Build and maintain well-modeled, tested, and documented datasets in BigQuery using dbt, with guidance from senior data engineers\n Take ownership of scoped pipelines, tables, and metric improvements within your squad, from requirements through delivery and documentation\n Write accurate, efficient SQL and Python to transform structured and unstructured data into curated datasets for analytics, experimentation, and ML\n Improve the reliability, freshness, and quality of existing datasets by adding tests, monitoring, and documentation\n Partner with data scientists, product managers, and engineers to turn clear requests into concrete data models, and ask good questions when requests are ambiguous\n Follow team standards for modeling, naming, version control, and CI/CD, and contrib…",
-    "tags": [
-      "Data Science & Engineering"
-    ],
-    "postedAt": "2026-11-26T01:13:44.000Z",
-    "scrapedAt": "2026-12-18T21:33:14.156Z"
+    "scrapedAt": "2026-12-19T03:43:31.824Z"
   }
 ]
