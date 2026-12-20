@@ -1,5 +1,21 @@
 [
   {
+    "id": "arbeitnow:data-platform-engineer-210583",
+    "externalId": "data-platform-engineer-210583",
+    "source": "arbeitnow",
+    "title": "Data Platform Engineer",
+    "company": "orcristtechnologies",
+    "location": "Unknown",
+    "remote": false,
+    "url": "https://www.arbeitnow.com/jobs/companies/orcristtechnologies/data-platform-engineer-210583",
+    "description": "<div class=\"content-intro\"><p>Orcrist is building a next generation data intelligence platform using cutting-edge technologies. We're handling petabyte-scale data with sub-second queries. Our product is a Kubernetes‑based platform delivered as B2B SaaS or as a self‑hosted on‑prem solution, including air‑gapped deployments. We enable customers across defense, law enforcement, and enterprise to turn mission-critical data into actionable intelligence.</p></div><h3>Rolle</h3>\n<p>Wir suchen erfahrene Data Platform Engineers für ein Projekt im sicherheitskritischen Umfeld. Du verarbeitest große Datenmengen auf einer vorhandenen Plattform und bereitest sie so auf, dass ein Application-Team darauf Anwendungen bauen kann. Du baust, entwickelst weiter und betreibst den Data Layer und machst Daten zuverlässig verarbeitbar, speicherbar und abfragbar. Du arbeitest auf einer vorhandenen Kubernetes-/OpenShift-Basis und verantwortest alles darüber: Datenframeworks, Storage- und Processing-Technologien, Rechte und Rollen, Monitoring und Auditierbarkeit. Technische Entscheidungen triffst du mit eigener fachlicher Einschätzung und lässt sie gerne challengen. Dabei arbeitest du eng mit Software Architects und den Verantwortlichen für Datenmodell und Semantik zusammen. Damit schaffst du die Grundlage, auf der Anwender Daten deutlich schneller und besser nutzen können.<br>Die Stelle ist sehr hands-on und erfordert Eigenverantwortung. Zum Projektstart arbeitest du vor Ort im Raum München. <strong>Voraussetzung für die Mitarbeit ist eine bereits bestehende, gültige Sicherheitsfreigabe auf höchster Stufe.</strong></p>\n<h3><strong>Was du tun wirst</strong></h3>\n<ul>\n<li>Massendaten-Processing, Storage und Retrieval aufbauen und weiterentwickeln; passende Datenframeworks auswählen und einrichten.</li>\n<li>Technologien wie Apache Iceberg und bestehende NiFi-Lösungen bewerten und Best Practices aus verschiedenen Branchen einbringen.</li>\n<li>Datenflüsse und Integrationen gestalten, Batch- und…",
+    "tags": [
+      "Engineering"
+    ],
+    "postedAt": "2026-12-20T00:55:23.000Z",
+    "scrapedAt": "2026-12-20T03:30:08.544Z"
+  },
+  {
     "id": "arbeitnow:remote-principal-data-engineer-95791",
     "externalId": "remote-principal-data-engineer-95791",
     "source": "arbeitnow",
@@ -13,7 +29,7 @@
       "Technology and Cyber"
     ],
     "postedAt": "2026-12-19T21:55:27.000Z",
-    "scrapedAt": "2026-12-19T23:42:59.957Z"
+    "scrapedAt": "2026-12-20T03:30:08.544Z"
   },
   {
     "id": "arbeitnow:senior-data-engineer-villejuif-41668",
@@ -31,7 +47,7 @@
     ],
     "jobType": "Full Time",
     "postedAt": "2026-12-19T21:40:26.000Z",
-    "scrapedAt": "2026-12-19T23:42:59.957Z"
+    "scrapedAt": "2026-12-20T03:30:08.544Z"
   },
   {
     "id": "arbeitnow:digital-united-ecommerce-sr-analytics-engineer-paris-paris-96483",
@@ -47,7 +63,7 @@
       "Data"
     ],
     "postedAt": "2026-12-19T18:55:28.000Z",
-    "scrapedAt": "2026-12-19T23:42:59.957Z"
+    "scrapedAt": "2026-12-20T03:30:08.544Z"
   },
   {
     "id": "jobicy:169992",
@@ -66,7 +82,7 @@
     ],
     "jobType": "Full-Time",
     "postedAt": "2026-12-19T11:46:07.000Z",
-    "scrapedAt": "2026-12-19T23:43:00.160Z"
+    "scrapedAt": "2026-12-20T03:30:08.656Z"
   },
   {
     "id": "arbeitnow:remote-data-engineer-english-and-french-france-193717",
@@ -83,7 +99,7 @@
       "Remote"
     ],
     "postedAt": "2026-12-19T11:20:08.000Z",
-    "scrapedAt": "2026-12-19T23:42:59.957Z"
+    "scrapedAt": "2026-12-20T03:30:08.544Z"
   },
   {
     "id": "arbeitnow:remote-analytics-engineer-bi-developer-english-and-french-france-39376",
@@ -100,26 +116,7 @@
       "Remote"
     ],
     "postedAt": "2026-12-19T11:20:08.000Z",
-    "scrapedAt": "2026-12-19T23:42:59.957Z"
-  },
-  {
-    "id": "arbeitnow:analytics-engineer-amsterdam-243526",
-    "externalId": "analytics-engineer-amsterdam-243526",
-    "source": "arbeitnow",
-    "title": "Analytics Engineer",
-    "company": "BridgeFund",
-    "location": "Amsterdam, Noord-Holland, Nederland",
-    "remote": false,
-    "url": "https://www.arbeitnow.nl/jobs/companies/bridgefund/analytics-engineer-amsterdam-243526",
-    "description": "Are you ready to turn complex raw data into a trusted foundation for an entire company? As our Analytics Engineer , you’ll build and maintain the core data models that power analytics, reporting, and data science across BridgeFund.\n Your role\n As an Analytics Engineer, you help build the central data foundation that makes reliable analytics possible at BridgeFund. Working alongside a diverse team of analytics engineers, data engineers, data analysts, and data scientists, your mission is to eliminate \"multiple truths\" and turn raw data into trusted, production-ready datasets.\n You’ll work within Databricks to design, build, and maintain robust data models, collaborating closely with data analysts to translate business questions into clean data products, and partnering with platform engineers to keep pipelines and schemas aligned. You won’t just write transformations. You’ll apply solid software engineering practices like version control, automated testing, and CI/CD to everything you ship. While you’ll start by building within clear standards with coaching and code reviews from experienced engineers, you’ll quickly take ownership of your own pipelines and grow toward independent architecture design.\n Your responsibilities\n Build and maintain reliable, production-grade data models in Databricks using the medallion architecture (Bronze, Silver, Gold), following team standards.\n Transform raw data from our lending platform and business systems into trusted datasets that serve as a single source of truth across BridgeFund.\n Partner with data analysts and business stakeholders to understand what they need and translate business logic into well-structured, documented data models.\n Act as a close link between data analysts and the platform team so pipelines, schemas, and models stay aligned.\n Implement and monitor data quality checks. Including automated tests, freshness checks, and source reconciliations, to catch issues before they reach dashboards.\n Apply software engin…",
-    "tags": [
-      "Data",
-      "Mid",
-      "fulltime fixed term"
-    ],
-    "jobType": "Mid",
-    "postedAt": "2026-12-19T00:31:33.000Z",
-    "scrapedAt": "2026-12-19T23:42:59.957Z"
+    "scrapedAt": "2026-12-20T03:30:08.544Z"
   },
   {
     "id": "greenhouse:affirm-8228477003",
@@ -135,7 +132,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:05.000Z",
-    "scrapedAt": "2026-12-19T23:43:00.578Z"
+    "scrapedAt": "2026-12-20T03:30:09.108Z"
   },
   {
     "id": "greenhouse:affirm-8228475003",
@@ -151,7 +148,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:04.000Z",
-    "scrapedAt": "2026-12-19T23:43:00.578Z"
+    "scrapedAt": "2026-12-20T03:30:09.108Z"
   },
   {
     "id": "greenhouse:lyft-8979257002",
@@ -167,7 +164,7 @@
       "SCC Tech"
     ],
     "postedAt": "2026-12-11T00:13:07.000Z",
-    "scrapedAt": "2026-12-19T23:43:00.578Z"
+    "scrapedAt": "2026-12-20T03:30:09.108Z"
   },
   {
     "id": "greenhouse:coinbase-8447396",
@@ -183,7 +180,7 @@
       "Enterprise Applications"
     ],
     "postedAt": "2026-12-08T20:58:56.000Z",
-    "scrapedAt": "2026-12-19T23:43:00.578Z"
+    "scrapedAt": "2026-12-20T03:30:09.108Z"
   },
   {
     "id": "greenhouse:reddit-8444915",
@@ -199,7 +196,7 @@
       "People & Culture"
     ],
     "postedAt": "2026-12-08T20:11:28.000Z",
-    "scrapedAt": "2026-12-19T23:43:00.578Z"
+    "scrapedAt": "2026-12-20T03:30:09.108Z"
   },
   {
     "id": "greenhouse:lyft-8971624002",
@@ -215,7 +212,7 @@
       "Corporate Engineering & IT"
     ],
     "postedAt": "2026-12-04T15:26:20.000Z",
-    "scrapedAt": "2026-12-19T23:43:00.578Z"
+    "scrapedAt": "2026-12-20T03:30:09.108Z"
   },
   {
     "id": "greenhouse:twilio-8393933",
@@ -231,7 +228,7 @@
       "Engineering"
     ],
     "postedAt": "2026-11-26T07:20:26.000Z",
-    "scrapedAt": "2026-12-19T23:43:00.578Z"
+    "scrapedAt": "2026-12-20T03:30:09.108Z"
   },
   {
     "id": "greenhouse:discord-8942144002",
@@ -247,7 +244,7 @@
       "Data Science & Engineering"
     ],
     "postedAt": "2026-11-26T01:13:44.000Z",
-    "scrapedAt": "2026-12-19T23:43:00.578Z"
+    "scrapedAt": "2026-12-20T03:30:09.108Z"
   },
   {
     "id": "greenhouse:cloudflare-8395358",
@@ -263,7 +260,7 @@
       "Security"
     ],
     "postedAt": "2026-11-17T21:48:13.000Z",
-    "scrapedAt": "2026-12-19T23:43:00.578Z"
+    "scrapedAt": "2026-12-20T03:30:09.108Z"
   },
   {
     "id": "greenhouse:block-5485151008",
@@ -279,7 +276,7 @@
       "20254 GTM Strat and Ops"
     ],
     "postedAt": "2026-11-17T15:46:55.000Z",
-    "scrapedAt": "2026-12-19T23:43:00.578Z"
+    "scrapedAt": "2026-12-20T03:30:09.108Z"
   },
   {
     "id": "greenhouse:block-5473605008",
@@ -295,7 +292,7 @@
       "30403 Foundational - Guidance - Corporate Finance & Strategy"
     ],
     "postedAt": "2026-11-12T21:53:17.000Z",
-    "scrapedAt": "2026-12-19T23:43:00.578Z"
+    "scrapedAt": "2026-12-20T03:30:09.108Z"
   },
   {
     "id": "greenhouse:lyft-8931413002",
@@ -311,7 +308,7 @@
       "Lyft Ads"
     ],
     "postedAt": "2026-11-10T15:58:08.000Z",
-    "scrapedAt": "2026-12-19T23:43:00.578Z"
+    "scrapedAt": "2026-12-20T03:30:09.108Z"
   },
   {
     "id": "ashby:notion-73a71747-28d3-4dda-a718-77336056e687",
@@ -329,7 +326,7 @@
     ],
     "jobType": "FullTime",
     "postedAt": "2026-10-28T18:42:47.956Z",
-    "scrapedAt": "2026-12-19T23:44:07.194Z"
+    "scrapedAt": "2026-12-20T03:31:11.963Z"
   },
   {
     "id": "greenhouse:anthropic-5462966008",
@@ -345,7 +342,7 @@
       "Security"
     ],
     "postedAt": "2026-10-26T22:47:43.000Z",
-    "scrapedAt": "2026-12-19T23:43:00.578Z"
+    "scrapedAt": "2026-12-20T03:30:09.108Z"
   },
   {
     "id": "greenhouse:pinterest-8162539",
@@ -361,7 +358,7 @@
       "Infrastructure and SRE"
     ],
     "postedAt": "2026-10-19T18:20:35.000Z",
-    "scrapedAt": "2026-12-19T23:43:00.578Z"
+    "scrapedAt": "2026-12-20T03:30:09.108Z"
   },
   {
     "id": "greenhouse:reddit-8282760",
@@ -377,7 +374,7 @@
       "Data Science"
     ],
     "postedAt": "2026-10-14T22:03:16.000Z",
-    "scrapedAt": "2026-12-19T23:43:00.578Z"
+    "scrapedAt": "2026-12-20T03:30:09.108Z"
   },
   {
     "id": "greenhouse:block-5442647008",
@@ -393,7 +390,7 @@
       "10418 Engineering - Data & Data Science"
     ],
     "postedAt": "2026-10-08T21:28:47.000Z",
-    "scrapedAt": "2026-12-19T23:43:00.578Z"
+    "scrapedAt": "2026-12-20T03:30:09.108Z"
   },
   {
     "id": "greenhouse:block-5434325008",
@@ -409,7 +406,7 @@
       "10410 Engineering - Developer Experience"
     ],
     "postedAt": "2026-09-24T17:40:25.000Z",
-    "scrapedAt": "2026-12-19T23:43:00.578Z"
+    "scrapedAt": "2026-12-20T03:30:09.108Z"
   },
   {
     "id": "greenhouse:pinterest-8209014",
@@ -425,7 +422,7 @@
       "Oversight Engineering"
     ],
     "postedAt": "2026-09-23T18:04:05.000Z",
-    "scrapedAt": "2026-12-19T23:43:00.578Z"
+    "scrapedAt": "2026-12-20T03:30:09.108Z"
   },
   {
     "id": "greenhouse:pinterest-8213988",
@@ -441,7 +438,7 @@
       "Consumer Engineering"
     ],
     "postedAt": "2026-09-19T00:32:32.000Z",
-    "scrapedAt": "2026-12-19T23:43:00.578Z"
+    "scrapedAt": "2026-12-20T03:30:09.108Z"
   },
   {
     "id": "greenhouse:block-5424561008",
@@ -457,7 +454,7 @@
       "10410 Engineering - Developer Experience"
     ],
     "postedAt": "2026-09-17T16:08:50.000Z",
-    "scrapedAt": "2026-12-19T23:43:00.578Z"
+    "scrapedAt": "2026-12-20T03:30:09.108Z"
   },
   {
     "id": "greenhouse:coinbase-8175471",
@@ -473,7 +470,7 @@
       "Internships & Emerging Talent Positions"
     ],
     "postedAt": "2026-09-08T22:20:56.000Z",
-    "scrapedAt": "2026-12-19T23:43:00.578Z"
+    "scrapedAt": "2026-12-20T03:30:09.108Z"
   },
   {
     "id": "greenhouse:coinbase-8180833",
@@ -489,7 +486,7 @@
       "Engineering - Data"
     ],
     "postedAt": "2026-09-04T21:31:02.000Z",
-    "scrapedAt": "2026-12-19T23:43:00.578Z"
+    "scrapedAt": "2026-12-20T03:30:09.108Z"
   },
   {
     "id": "greenhouse:coinbase-8144836",
@@ -505,7 +502,7 @@
       "Engineering"
     ],
     "postedAt": "2026-08-20T21:05:21.000Z",
-    "scrapedAt": "2026-12-19T23:43:00.578Z"
+    "scrapedAt": "2026-12-20T03:30:09.108Z"
   },
   {
     "id": "greenhouse:discord-8691572002",
@@ -521,7 +518,7 @@
       "Data Science & Engineering"
     ],
     "postedAt": "2026-08-10T17:56:48.000Z",
-    "scrapedAt": "2026-12-19T23:43:00.578Z"
+    "scrapedAt": "2026-12-20T03:30:09.108Z"
   },
   {
     "id": "greenhouse:stripe-8112043",
@@ -537,7 +534,7 @@
       "8122 Data Foundations"
     ],
     "postedAt": "2026-08-06T14:27:44.000Z",
-    "scrapedAt": "2026-12-19T23:43:00.578Z"
+    "scrapedAt": "2026-12-20T03:30:09.108Z"
   },
   {
     "id": "greenhouse:lyft-8662205002",
@@ -553,7 +550,7 @@
       "SCC Tech"
     ],
     "postedAt": "2026-08-06T00:02:08.000Z",
-    "scrapedAt": "2026-12-19T23:43:00.578Z"
+    "scrapedAt": "2026-12-20T03:30:09.108Z"
   },
   {
     "id": "greenhouse:coinbase-8082199",
@@ -569,7 +566,7 @@
       "Engineering - Backend"
     ],
     "postedAt": "2026-07-24T19:33:43.000Z",
-    "scrapedAt": "2026-12-19T23:43:00.578Z"
+    "scrapedAt": "2026-12-20T03:30:09.108Z"
   },
   {
     "id": "greenhouse:cloudflare-8055118",
@@ -585,7 +582,7 @@
       "Business Intelligence"
     ],
     "postedAt": "2026-07-14T14:54:05.000Z",
-    "scrapedAt": "2026-12-19T23:43:00.578Z"
+    "scrapedAt": "2026-12-20T03:30:09.108Z"
   },
   {
     "id": "greenhouse:scaleai-4713597005",
@@ -601,7 +598,7 @@
       "Data, Technology & Systems"
     ],
     "postedAt": "2026-07-11T02:29:10.000Z",
-    "scrapedAt": "2026-12-19T23:43:00.578Z"
+    "scrapedAt": "2026-12-20T03:30:09.108Z"
   },
   {
     "id": "greenhouse:robinhood-5616144",
@@ -617,7 +614,7 @@
       "ENG Data Science"
     ],
     "postedAt": "2024-01-23T00:26:13.000Z",
-    "scrapedAt": "2026-12-19T23:43:00.578Z"
+    "scrapedAt": "2026-12-20T03:30:09.108Z"
   },
   {
     "id": "workday:salesforce-JR363793",
@@ -631,7 +628,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-19T23:43:07.922Z"
+    "scrapedAt": "2026-12-20T03:30:16.710Z"
   },
   {
     "id": "workday:salesforce-JR370149",
@@ -645,7 +642,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-19T23:43:07.922Z"
+    "scrapedAt": "2026-12-20T03:30:16.710Z"
   },
   {
     "id": "workday:salesforce-JR368706",
@@ -659,7 +656,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-19T23:43:07.922Z"
+    "scrapedAt": "2026-12-20T03:30:16.710Z"
   },
   {
     "id": "workday:salesforce-JR368702",
@@ -673,7 +670,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-19T23:43:19.131Z"
+    "scrapedAt": "2026-12-20T03:30:28.557Z"
   },
   {
     "id": "workday:salesforce-JR336657",
@@ -687,49 +684,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-19T23:43:19.131Z"
-  },
-  {
-    "id": "workday:adobe-R171875",
-    "externalId": "adobe:R171875",
-    "source": "workday",
-    "title": "Staff Security Data Engineer",
-    "company": "Adobe",
-    "location": "2 Locations",
-    "remote": false,
-    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Staff-Security-Data-Engineer_R171875-1",
-    "description": "",
-    "tags": [],
-    "postedAt": null,
-    "scrapedAt": "2026-12-19T23:43:19.131Z"
-  },
-  {
-    "id": "workday:adobe-R173685",
-    "externalId": "adobe:R173685",
-    "source": "workday",
-    "title": "Data Engineer 3 -  PySpark, Databricks (Data & AI Governance)",
-    "company": "Adobe",
-    "location": "Noida",
-    "remote": false,
-    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Data-Engineer-3----PySpark--Databricks--Data---AI-Governance-_R173685",
-    "description": "",
-    "tags": [],
-    "postedAt": null,
-    "scrapedAt": "2026-12-19T23:43:19.131Z"
-  },
-  {
-    "id": "workday:nvidia-JR2030586",
-    "externalId": "nvidia:JR2030586",
-    "source": "workday",
-    "title": "Senior Data Platform Engineer",
-    "company": "NVIDIA",
-    "location": "India, Pune",
-    "remote": false,
-    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/Senior-Data-Platform-Engineer_JR2030586",
-    "description": "",
-    "tags": [],
-    "postedAt": null,
-    "scrapedAt": "2026-12-19T23:43:29.882Z"
+    "scrapedAt": "2026-12-20T03:30:28.557Z"
   },
   {
     "id": "workday:salesforce-JR359930",
@@ -743,6 +698,6 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-19T23:43:29.882Z"
+    "scrapedAt": "2026-12-20T03:30:36.785Z"
   }
 ]

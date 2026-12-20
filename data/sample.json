@@ -1,83 +1,82 @@
 [
   {
-    "id": "arbeitnow:expression-of-interest-contractor-engagement-bim-information-managers-203934",
-    "externalId": "expression-of-interest-contractor-engagement-bim-information-managers-203934",
+    "id": "arbeitnow:site-reliability-engineer-gpu-cluster-qualification-performance-amsterdam-312386",
+    "externalId": "site-reliability-engineer-gpu-cluster-qualification-performance-amsterdam-312386",
     "source": "arbeitnow",
-    "title": "Expression of Interest – Contractor Engagement – BIM Information Managers",
-    "company": "Bakerhicks",
-    "location": "Unknown",
+    "title": "Site Reliability Engineer - GPU Cluster Qualification & Performance",
+    "company": "Nebius",
+    "location": "Amsterdam",
     "remote": false,
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/bakerhicks/expression-of-interest-contractor-engagement-bim-information-managers-203934",
-    "description": "<p><strong>About BakerHicks</strong></p>\n<p>BakerHicks is a leading design, engineering, and project delivery consultancy, delivering complex, high-value projects across the UK and Europe. We operate in highly regulated sectors, including life sciences, nuclear, defence, infrastructure, and industrial, and provide multidisciplinary&nbsp;expertise from concept to delivery.<br>Our ability to integrate design, engineering, and digital capability enables us to deliver efficient, compliant, and innovative solutions for our clients.</p>\n<p>&nbsp;</p>\n<p><strong>Our BIM &amp; Digital Engineering Team</strong></p>\n<p>Our BIM and Digital Engineering teams play a critical role in driving consistency, quality, and innovation across our project delivery.&nbsp;We are focused on embedding best-in-class BIM practices, ensuring alignment with ISO 19650 standards, and supporting fully coordinated, data-driven project environments.</p>\n<p>Working across multi-disciplinary teams, our BIM Information Managers are key in setting strategy, establishing standards, and ensuring effective model coordination across complex programmes of work.</p>\n<p>We also take our BIM capability to market, working directly with end-user clients to define clear BIM requirements and supporting contractors in managing BIM delivery through effective engagement with their supply chain.</p>\n<p><strong>&nbsp;</strong></p>\n<p><strong>The Opportunity</strong></p>\n<p>We are building a talent pool of experienced contract BIM Information Managers to support upcoming and future project requirements across our UK portfolio.<br>This is an Expression of Interest (EOI) rather than a live vacancy. However, it will operate as an active recruitment process, with opportunities to engage directly with our teams to discuss your experience and suitability for future contract work.</p>\n<p>Successful candidates will be added to a pre-qualified, verified contractor pool, enabling faster engagement as project needs arise.</p>\n<p>&nb…",
+    "url": "https://www.arbeitnow.nl/jobs/companies/nebius/site-reliability-engineer-gpu-cluster-qualification-performance-amsterdam-312386",
+    "description": "<div class=\"content-intro\"><p><strong>About Nebius:</strong></p>\n<p>Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.</p>\n<p>Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.</p>\n<p>Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&amp;D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&amp;D.</p></div><h4><strong>The role</strong></h4>\n<div>We are looking for a Site Reliability Engineer to own&nbsp;<strong>bare-metal qualification, performance investigation, and remediation</strong> during the bring-up of new GPU infrastructure.<br>You will take GPU clusters through qualification from initial testing to validated acceptance: running and analysing benchmarks, investigating failures and performance outliers, coordinating remediation, and confirming that systems meet expected performance criteria.<br>You will work with an established benchmarking methodology while improving the tooling, diagnostics, and test coverage based on findings from real deployments.<strong><br></strong></div>\n<h4><strong>What you will do</strong></h4>\n<ul>\n<li>Run bare-metal qualification and performance tests across GPU clusters ranging from hundreds to thousands of nodes.</li>\n<li>Analyse performance across GPU compute and memory, NCCL, NVLink/NVSwitch, InfiniBand/RDMA, CPU and memory, PCIe/NUMA, storage, thermals, and power.</li>\n<li>Identify failing or underperforming nodes, devices, links, and configurations against established baselines.</li>\n<li>Investigate fail…",
     "tags": [
-      "BIM",
-      "Digital & AI"
+      "Infrastructure"
     ],
-    "postedAt": "2026-12-19T21:55:32.000Z",
-    "scrapedAt": "2026-12-19T23:42:20.653Z"
+    "postedAt": "2026-12-20T00:55:25.000Z",
+    "scrapedAt": "2026-12-20T03:29:31.375Z"
   },
   {
-    "id": "arbeitnow:principal-engineer-254521",
-    "externalId": "principal-engineer-254521",
+    "id": "arbeitnow:senior-systems-software-engineer-gpu-compute-amsterdam-246192",
+    "externalId": "senior-systems-software-engineer-gpu-compute-amsterdam-246192",
     "source": "arbeitnow",
-    "title": "Principal Engineer (m/f/d)",
-    "company": "autoscout24",
-    "location": "Unknown",
+    "title": "Senior Systems Software Engineer, GPU Compute",
+    "company": "Nebius",
+    "location": "Amsterdam",
     "remote": false,
-    "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/principal-engineer-254521",
-    "description": "<p><strong><span data-contrast=\"auto\">A career driven by you. </span></strong><span data-contrast=\"auto\">Join AutoScout24 Group and experience life in the fast lane. We’re not just leading the market; we’re creating it. We’re constantly innovating, evolving and transforming things for our customers. We’re driven, ambitious and determined to do our best work, together. For a career that doesn’t stand still, where you can put your ideas in the driving seat and change the way the world moves, join our international community.</span><span data-ccp-props=\"{\"134233117\":false,\"134233118\":false,\"201341983\":0,\"335551550\":1,\"335551620\":1,\"335559685\":0,\"335559737\":0,\"335559738\":0,\"335559739\":160,\"335559740\":257}\">&nbsp;</span></p>\n<p><strong><span data-contrast=\"none\">About the role</span></strong></p>\n<p><span data-contrast=\"none\">As Principal Engineer in Seller Success, you’ll set technical direction across five teams. You’ll work with the other Principal Engineers to simplify the group’s architecture, reduce duplication, and improve how our systems fit together. Where these improvements address problems shared by other groups, you’ll help extend them across Autonex.</span><span data-ccp-props=\"{\"201341983\":0,\"335559739\":80,\"335559740\":245}\">&nbsp;</span></p>\n<p><span data-contrast=\"none\">You’ll also help lead the shift to agentic-first software development in Seller Success. You’ll work with Principal Engineers and Engineering Managers to help every engineer learn to direct AI agents on real product work. Engineers frame the customer problem, make design decisions, give agents clear context and boundaries, and use evidence to decide what’s ready to ship. They own the outcome from design through production.</span><span data-ccp-props=\"{\"201341983\":0,\"335559739\":80,\"335559740\":245}\">&nbsp;</span></p>\n<p><span data-contrast=\"none\">Our teams build and operate services on AWS, using Java and Kafka across much of our platform.</span><span data-ccp-props=\"{\"201341983\":0,\"33555973…",
+    "url": "https://www.arbeitnow.nl/jobs/companies/nebius/senior-systems-software-engineer-gpu-compute-amsterdam-246192",
+    "description": "<div class=\"content-intro\"><p><strong>About Nebius:</strong></p>\n<p>Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.</p>\n<p>Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.</p>\n<p>Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&amp;D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&amp;D.</p></div><h3><strong><span data-contrast=\"auto\">The role</span></strong></h3>\n<p>We’re looking for a Senior Software Systems Engineer to join our team and play a key role in the development of our cutting-edge hyperscaler platform. The GPU &amp; InfiniBand team is responsible for enhancing and optimizing the core components of our Cloud platform, with a specific focus on GPU computing, InfiniBand networks, and the KVM/QEMU stack. You’ll work closely with hardware virtualization and device emulation technologies, ensuring high performance and security in multi-GPU, HPC environments. The role involves analyzing, troubleshooting, and improving infrastructure to support new hardware, fine-tuning system performance, and automating fault detection and resolution in a complex system.</p>\n<p><strong>In this position, you will be responsible for:</strong></p>\n<ul>\n<li><strong>Tuning the performance</strong>&nbsp;of GPU clusters and InfiniBand networks to&nbsp;ensure optimal operation in HPC and GPU-based environments. </li>\n<li><strong>Analyzing and troubleshooting</strong>&nbsp;the root cause of issues related to GPUs and InfiniBand networks, and proposing cor…",
     "tags": [
-      "Engineering"
+      "System Engineers"
     ],
-    "postedAt": "2026-12-19T21:55:31.000Z",
-    "scrapedAt": "2026-12-19T23:42:20.653Z"
+    "postedAt": "2026-12-20T00:55:25.000Z",
+    "scrapedAt": "2026-12-20T03:29:31.375Z"
   },
   {
-    "id": "arbeitnow:principal-engineer-183263",
-    "externalId": "principal-engineer-183263",
+    "id": "arbeitnow:senior-system-engineer-storage-virtualization-team-amsterdam-402469",
+    "externalId": "senior-system-engineer-storage-virtualization-team-amsterdam-402469",
     "source": "arbeitnow",
-    "title": "Principal Engineer (m/f/d)",
-    "company": "autoscout24",
-    "location": "Unknown",
+    "title": "Senior System Engineer (Storage Virtualization Team)",
+    "company": "Nebius",
+    "location": "Amsterdam",
     "remote": false,
-    "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/principal-engineer-183263",
-    "description": "<p><strong><span data-contrast=\"auto\">A career driven by you. </span></strong><span data-contrast=\"auto\">Join AutoScout24 Group and experience life in the fast lane. We’re not just leading the market; we’re creating it. We’re constantly innovating, evolving and transforming things for our customers. We’re driven, ambitious and determined to do our best work, together. For a career that doesn’t stand still, where you can put your ideas in the driving seat and change the way the world moves, join our international community.</span><span data-ccp-props=\"{\"134233117\":false,\"134233118\":false,\"201341983\":0,\"335551550\":1,\"335551620\":1,\"335559685\":0,\"335559737\":0,\"335559738\":0,\"335559739\":160,\"335559740\":257}\">&nbsp;</span></p>\n<p><strong><span data-contrast=\"none\">About the role</span></strong></p>\n<p><span data-contrast=\"none\">As Principal Engineer in Seller Success, you’ll set technical direction across five teams. You’ll work with the other Principal Engineers to simplify the group’s architecture, reduce duplication, and improve how our systems fit together. Where these improvements address problems shared by other groups, you’ll help extend them across Autonex.</span><span data-ccp-props=\"{\"201341983\":0,\"335559739\":80,\"335559740\":245}\">&nbsp;</span></p>\n<p><span data-contrast=\"none\">You’ll also help lead the shift to agentic-first software development in Seller Success. You’ll work with Principal Engineers and Engineering Managers to help every engineer learn to direct AI agents on real product work. Engineers frame the customer problem, make design decisions, give agents clear context and boundaries, and use evidence to decide what’s ready to ship. They own the outcome from design through production.</span><span data-ccp-props=\"{\"201341983\":0,\"335559739\":80,\"335559740\":245}\">&nbsp;</span></p>\n<p><span data-contrast=\"none\">Our teams build and operate services on AWS, using Java and Kafka across much of our platform.</span><span data-ccp-props=\"{\"201341983\":0,\"33555973…",
+    "url": "https://www.arbeitnow.nl/jobs/companies/nebius/senior-system-engineer-storage-virtualization-team-amsterdam-402469",
+    "description": "<div class=\"content-intro\"><p><strong>About Nebius:</strong></p>\n<p>Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.</p>\n<p>Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.</p>\n<p>Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&amp;D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&amp;D.</p></div><h3><strong><span data-contrast=\"auto\">The role</span></strong><span data-ccp-props=\"{}\">&nbsp;</span></h3>\n<p>We’re looking for a Senior System Engineer to join our Storage Virtualization Team, building a distributed, fault-tolerant storage system for Nebius’ hyperscaler cloud.&nbsp;</p>\n<p>You’ll work on high-performance block and filesystem storage that delivers sub-millisecond latency, millions of IOPS and terabytes per second of throughput, even in the face of hardware failures.&nbsp;</p>\n<p><strong><span data-contrast=\"auto\">What You’ll Work On:</span><span data-ccp-props=\"{}\">&nbsp;</span></strong></p>\n<ul>\n<li><span data-contrast=\"auto\">Virtualization: virtio-blk and virtio-fs, QEMU and vhost-user, performance-critical I/O paths</span><span data-ccp-props=\"{}\">&nbsp;</span></li>\n<li><span data-contrast=\"auto\">Networking: high-throughput VM-to-storage transport over TCP and RoCEv2 (RDMA)</span><span data-ccp-props=\"{}\">&nbsp;</span></li>\n<li><span data-contrast=\"auto\">Storage systems: replication, consensus, self-healing, and data migration</span><span data-ccp-props=\"{}\">&nbsp;</span></li>\n</ul>\n<p><strong>Must-haves:</strong></p>\n<ul>…",
     "tags": [
-      "Engineering"
+      "System Engineers"
     ],
-    "postedAt": "2026-12-19T21:55:31.000Z",
-    "scrapedAt": "2026-12-19T23:42:20.653Z"
+    "postedAt": "2026-12-20T00:55:25.000Z",
+    "scrapedAt": "2026-12-20T03:29:31.375Z"
   },
   {
-    "id": "arbeitnow:engineering-manager-business-technology-76136",
-    "externalId": "engineering-manager-business-technology-76136",
+    "id": "arbeitnow:lead-software-engineer-ydb-team-amsterdam-488826",
+    "externalId": "lead-software-engineer-ydb-team-amsterdam-488826",
     "source": "arbeitnow",
-    "title": "Engineering Manager, Business Technology  (m/f/d)",
-    "company": "autoscout24",
-    "location": "Unknown",
+    "title": "Lead Software Engineer (YDB Team)",
+    "company": "Nebius",
+    "location": "Amsterdam",
     "remote": false,
-    "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/engineering-manager-business-technology-76136",
-    "description": "<div>\n<p><strong>A career driven by you.</strong> Join AutoScout24 Group and experience life in the fast lane. We’re not just leading the market; we’re creating it. For a career that doesn’t stand still, where you can put your ideas in the driving seat and change the way the world moves, join our global community.&nbsp;</p>\n<p>We are seeking a highly experienced <strong>Engineering Manager&nbsp;</strong>to lead the strategy, design, delivery, and operational excellence of integrations, automations, and enterprise platform initiatives across ERP, Billing, Revenue, CRM, HRIS systems. This role requires a strong technical and people leader with deep expertise in enterprise systems, data flows, platform modernization, migration programs, and large-scale delivery execution.</p>\n<p><strong>Key Responsibilities:</strong></p>\n<ul>\n<li>Lead the design and delivery of enterprise integrations and automation solutions across ERP, Billing, Revenue, CRM, HRIS, and related platforms.</li>\n<li>Define scalable integration patterns, system interfaces, API strategies, data flows, and engineering standards across enterprise applications.</li>\n<li>Apply an AI-first approach to solution development by identifying opportunities to improve automation, operational efficiency, insights, and engineering productivity through AI-enabled capabilities where appropriate.</li>\n<li>Ensure AI-enabled solutions are implemented responsibly, with appropriate governance, security, explainability, and alignment to business objectives.</li>\n<li>Lead system migration initiatives, including transition planning, cutover strategy, dependency mapping, risk management, and business continuity considerations.</li>\n<li>Drive data archival and retention strategies, ensuring compliance, accessibility, cost efficiency, and operational integrity.</li>\n<li>Lead system decommissioning efforts, including impact assessment, transition planning, historical data preservation, and retirement of legacy capabilities.</li>\n<li…",
+    "url": "https://www.arbeitnow.nl/jobs/companies/nebius/lead-software-engineer-ydb-team-amsterdam-488826",
+    "description": "<div class=\"content-intro\"><p><strong>About Nebius:</strong></p>\n<p>Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.</p>\n<p>Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.</p>\n<p>Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&amp;D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&amp;D.</p></div><h2 class=\"relative z-0 flex min-h-0 w-full flex-1\">The role</h2>\n<p>The YDB Development Team at Nebius is hiring Lead and senior-level software developers with C++ expertise.<br><br><strong>YDB is an open-source platform with two roles within Nebius:</strong></p>\n<ul>\n<li>Providing the binary object storage foundation for S3 Object Storage, Shared Filesystems and Network Block Storage</li>\n<li>Serving as a distributed relational database and message broker for services such as IAM, billing, audit trails and logging</li>\n</ul>\n<p>We operate YDB clusters in more than 10 regions using HDD and NVMe storage. Individual clusters span tens of thousands of nodes, manage hundreds of petabytes of data and deliver terabytes per second of throughput. Our infrastructure includes x86 and Arm-based systems, including NVIDIA GB300 nodes.</p>\n<div>\n<p><strong>What you’ll work on</strong></p>\n<ul>\n<li>Evolve YDB’s architecture for new hardware, redesigning core components when incremental optimization is insufficient:\n<ul>\n<li>QLC NVMe drives: increase storage density while controlling RAM/CPU consumption and write amplification</li>\n<li>Dual 800 Gb/s network…",
     "tags": [
-      "IT Operations"
+      "Backend"
     ],
-    "postedAt": "2026-12-19T21:55:31.000Z",
-    "scrapedAt": "2026-12-19T23:42:20.653Z"
+    "postedAt": "2026-12-20T00:55:25.000Z",
+    "scrapedAt": "2026-12-20T03:29:31.375Z"
   },
   {
-    "id": "arbeitnow:product-manager-artificial-intelligence-329758",
-    "externalId": "product-manager-artificial-intelligence-329758",
+    "id": "arbeitnow:lead-software-engineer-ydb-team-419087",
+    "externalId": "lead-software-engineer-ydb-team-419087",
     "source": "arbeitnow",
-    "title": "Product Manager* – Artificial Intelligence",
-    "company": "capco",
+    "title": "Lead Software Engineer (YDB Team)",
+    "company": "Nebius",
     "location": "Unknown",
     "remote": false,
-    "url": "https://www.arbeitnow.com/jobs/companies/capco/product-manager-artificial-intelligence-329758",
-    "description": "<p><strong>Product Manager* – Artificial Intelligence</strong></p>\n<p><strong>Location:</strong> Frankfurt am Main, Düsseldorf, Berlin, München (Hybrid) | <strong>Practice Area:</strong> Technology &amp; Engineering | <strong>Type:</strong> Permanent</p>\n<p><strong>Gestalte die Zukunft von Artificial Intelligence – von innovativen Produktideen bis zu skalierbaren Lösungen mit echtem Business Impact.</strong></p>\n<p><strong>Die Rolle</strong></p>\n<p>Als<em> </em>Product Manager* – Artificial Intelligence&nbsp;bei Capco gestaltest du die Entwicklung und erfolgreiche Vermarktung innovativer AI-Produkte, Lösungen und Acceleratoren.</p>\n<p>Du arbeitest an der Schnittstelle von Business, Technologie und Innovation. Dabei vernetzt du unterschiedliche Stakeholder, entwickelst unser AI-Produktportfolio strategisch weiter und übersetzt technologische Möglichkeiten in messbaren Mehrwert für unsere Kunden.</p>\n<p>Du begleitest AI-Produkte von der ersten Idee über die Entwicklung bis zur erfolgreichen Markteinführung. <strong>Dabei setzt du auf AI-gestützte Arbeitsweisen, intelligente Automatisierung und den verantwortungsvollen Einsatz von AI-Technologien, um Produktentscheidungen zu verbessern, Entwicklungsprozesse effizienter zu gestalten und Innovationen schneller nutzbar zu machen.</strong></p>\n<p>&nbsp;</p>\n<p><strong>Deine Aufgaben</strong></p>\n<ul>\n<li><strong>AI Product Portfolio Management:</strong> Du verantwortest die Weiterentwicklung eines Portfolios aus AI-Lösungen, Demonstratoren und Acceleratoren und identifizierst Potenziale für Skalierung und kommerzielle Nutzung.</li>\n<li><strong>Stakeholder Management:</strong> Du koordinierst Product Owner, Business-Stakeholder und Engineering-Teams über verschiedene Geschäftsbereiche und internationale Standorte hinweg und sorgst für gemeinsame Prioritäten.</li>\n<li><strong>Product Development &amp; AI-Enabled Delivery:</strong> Du übersetzt Geschäftsanforderungen und Marktpotenziale in Produktstrategien, priorisierte Bac…",
+    "url": "https://www.arbeitnow.ch/jobs/companies/nebius/lead-software-engineer-ydb-team-419087",
+    "description": "<div class=\"content-intro\"><p><strong>About Nebius:</strong></p>\n<p>Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.</p>\n<p>Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.</p>\n<p>Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&amp;D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&amp;D.</p></div><h2 class=\"relative z-0 flex min-h-0 w-full flex-1\">The role</h2>\n<p>The YDB Development Team at Nebius is hiring Lead and senior-level software developers with C++ expertise.<br><br><strong>YDB is an open-source platform with two roles within Nebius:</strong></p>\n<ul>\n<li>Providing the binary object storage foundation for S3 Object Storage, Shared Filesystems and Network Block Storage</li>\n<li>Serving as a distributed relational database and message broker for services such as IAM, billing, audit trails and logging</li>\n</ul>\n<p>We operate YDB clusters in more than 10 regions using HDD and NVMe storage. Individual clusters span tens of thousands of nodes, manage hundreds of petabytes of data and deliver terabytes per second of throughput. Our infrastructure includes x86 and Arm-based systems, including NVIDIA GB300 nodes.</p>\n<div>\n<p><strong>What you’ll work on</strong></p>\n<ul>\n<li>Evolve YDB’s architecture for new hardware, redesigning core components when incremental optimization is insufficient:\n<ul>\n<li>QLC NVMe drives: increase storage density while controlling RAM/CPU consumption and write amplification</li>\n<li>Dual 800 Gb/s network…",
     "tags": [
-      "Tech & Engineering"
+      "Backend"
     ],
-    "postedAt": "2026-12-19T21:55:30.000Z",
-    "scrapedAt": "2026-12-19T23:42:20.653Z"
+    "postedAt": "2026-12-20T00:55:24.000Z",
+    "scrapedAt": "2026-12-20T03:29:31.375Z"
   }
 ]
