@@ -1,5 +1,39 @@
 [
   {
+    "id": "arbeitnow:remote-principal-data-engineer-95791",
+    "externalId": "remote-principal-data-engineer-95791",
+    "source": "arbeitnow",
+    "title": "Principal Data Engineer",
+    "company": "Baringa",
+    "location": "Remote",
+    "remote": true,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/baringa/remote-principal-data-engineer-95791",
+    "description": "<div class=\"content-intro\"><p><strong>*Keeping recruitment human - </strong>Baringa’s offices are closed over the festive period and reopen on 4 January, so it may take us a little longer than usual to respond. We value the time you invest in considering a career with Baringa and believe your experience deserves thoughtful, human consideration.</p>\n<h3><span style=\"color: rgb(0, 53, 142); font-family: helvetica, arial, sans-serif;\">About Baringa&nbsp;</span></h3>\n<p>Baringa is a global consulting firm that partners with leaders to drive change and create value. With deep industry expertise, and enabled by advanced technology, the firm helps clients to deliver with greater confidence and certainty. With over 2,000 people across the UK, Europe, North America, Asia and Australia, the firm combines global insight with local understanding.</p>\n<p>The firm works across energy and resources, financial services, government and public sector, consumer products and retail, pharmaceuticals and life sciences, manufacturing, and technology, media and telecoms, with capabilities spanning strategy, transformation and operational excellence – all powered by advanced technology, data, AI and digital innovation.</p>\n<p>Clients value Baringa’s collaborative approach and the way its teams integrate seamlessly – all working with a shared understanding of what matters most. The firm is known for its kind, curious experts who listen closely and care deeply about client success as they help clients transform energy markets, modernise financial platforms, expand telecoms and digital networks through advanced data analytics, enable digital services in government, and unlock growth in consumer sectors.</p>\n<p>Certified as a&nbsp;<em>Great Place to Work </em>around the world, Baringa has been recognised by the <em>Financial Times </em>in 22 categories of its UK Leading Management Consultants rankings, and by <em>Forbes </em>for four consecutive years as one of the World’s Best Management Cons…",
+    "tags": [
+      "Technology and Cyber"
+    ],
+    "postedAt": "2026-12-19T21:55:27.000Z",
+    "scrapedAt": "2026-12-19T23:42:59.957Z"
+  },
+  {
+    "id": "arbeitnow:senior-data-engineer-villejuif-41668",
+    "externalId": "senior-data-engineer-villejuif-41668",
+    "source": "arbeitnow",
+    "title": "Senior Data Engineer",
+    "company": "Orakl Oncology",
+    "location": "Villejuif",
+    "remote": false,
+    "url": "https://www.arbeitnow.fr/jobs/companies/orakl-oncology/senior-data-engineer-villejuif-41668",
+    "description": "About Orakl Oncology At Orakl Oncology, we are accelerating the development of oncology treatments. Today, fewer than 5% of new cancer drugs succeed in clinical trials. Clearly, new methods are needed. We combine cutting-edge biology and AI to build the next generation of insight platforms with the world’s largest cohort of patient tumor avatars. These avatars fuel our AI-powered predictive engine , helping to anticipate clinical trial outcomes, validate therapies, and uncover new drug candidates. By generating multimodal, real-world data, we deliver insights that consistently outperform existing solutions.\n Our mission is simple yet ambitious: to bring more effective treatments to patients who need them and to make drug development smarter, faster, and more personalized. We collaborate with top hospitals, research institutes, and pharmaceutical companies worldwide. Backed by leading investors, we are a fast-growing, mission-driven startup at the intersection of science and technology.\n The role We are looking for a curious engineering mind to lead the scaling of Orakl’s omics data within the Computational Biology team.\n Every organoid grown in our lab is sequenced (WGS and RNA-seq). Our pipelines turn the raw reads into processed molecular profiles, and our models turn those profiles into clinical trial predictions, patient segments and new target candidates. Your mission will be to make omics data available to computational biologists and research engineers in a form they can build on. You will gather their needs and, in coordination with the Data & Infra team, design the data representations, storage layouts and access patterns that make model training and experimentation fast and reproducible. As our biobank expands, this will become a massive omics corpus that must efficiently serve client contracts, strategic partnerships and internal R&D projects.\n Starting from processed omics data, you will assess how it is stored and served today, propose solutions to sca…",
+    "tags": [
+      "Computational Biology",
+      "Full Time"
+    ],
+    "jobType": "Full Time",
+    "postedAt": "2026-12-19T21:40:26.000Z",
+    "scrapedAt": "2026-12-19T23:42:59.957Z"
+  },
+  {
     "id": "arbeitnow:digital-united-ecommerce-sr-analytics-engineer-paris-paris-96483",
     "externalId": "digital-united-ecommerce-sr-analytics-engineer-paris-paris-96483",
     "source": "arbeitnow",
@@ -13,25 +47,7 @@
       "Data"
     ],
     "postedAt": "2026-12-19T18:55:28.000Z",
-    "scrapedAt": "2026-12-19T20:50:59.514Z"
-  },
-  {
-    "id": "arbeitnow:senior-finance-analytics-engineer-london-73941",
-    "externalId": "senior-finance-analytics-engineer-london-73941",
-    "source": "arbeitnow",
-    "title": "Senior Finance Analytics Engineer",
-    "company": "Zilch",
-    "location": "Zilch UK",
-    "remote": false,
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/zilch/senior-finance-analytics-engineer-london-73941",
-    "description": "Who we are:\n We're one of Europe's fastest-growing fintech companies – on a mission to create the world's most empowering way to pay.\n We launched the product in 2020 and achieved double unicorn status, valued at $2 billion, and since then have taken on more than 6 million customers.\n Our mission is to become the best way to pay for anything, anywhere and say goodbye to credit costs for everyone. This is huge. Want to join us?\n About the role.\n We’re looking for a Senior Finance Analytics Engineer to own Finance’s data models and reconciliations behind our key financial KPIs and our regulatory and scheme reporting, and the controls and evidence that back them up. It’s a hands-on, technical role in a lean Finance Data team: you’ll build Finance’s reporting models and automated reconciliations, make every number traceable to source, and prove it with reconciliations and tests. You’ll work closely with Finance colleagues, our central Data team, Engineering and Product. You’ll be part of a data team embedded in Finance, building on our central Data team’s platform and working to its engineering standards and approvals. London, Victoria | Hybrid | Reporting to the Senior Finance Analytics Manager.\nWe foster a collaborative, inclusive, and dynamic work environment where creativity and data-driven decision-making are at the heart of everything we do. We offer exciting challenges, ample growth opportunities, and the chance to make a real impact in the fintech industry. If you’re passionate about innovation, automation, and analytics, Zilch is the place to advance your career.\nDay to day responsibilities.\n Modelling & Engineering: Design, build and maintain Finance’s dbt models and SQL in Snowflake, following version control and peer review. Assess the impact of each change on reporting outputs prior to release, and take any change to shared or upstream models through the Data team’s formal review and approval.\n Automation & Monitoring: Automate recurring Finance reporting…",
-    "tags": [
-      "Finance",
-      "Full Time"
-    ],
-    "jobType": "Full Time",
-    "postedAt": "2026-12-19T12:40:15.000Z",
-    "scrapedAt": "2026-12-19T20:50:59.514Z"
+    "scrapedAt": "2026-12-19T23:42:59.957Z"
   },
   {
     "id": "jobicy:169992",
@@ -50,7 +66,7 @@
     ],
     "jobType": "Full-Time",
     "postedAt": "2026-12-19T11:46:07.000Z",
-    "scrapedAt": "2026-12-19T20:50:59.597Z"
+    "scrapedAt": "2026-12-19T23:43:00.160Z"
   },
   {
     "id": "arbeitnow:remote-data-engineer-english-and-french-france-193717",
@@ -67,7 +83,7 @@
       "Remote"
     ],
     "postedAt": "2026-12-19T11:20:08.000Z",
-    "scrapedAt": "2026-12-19T20:50:59.514Z"
+    "scrapedAt": "2026-12-19T23:42:59.957Z"
   },
   {
     "id": "arbeitnow:remote-analytics-engineer-bi-developer-english-and-french-france-39376",
@@ -84,7 +100,7 @@
       "Remote"
     ],
     "postedAt": "2026-12-19T11:20:08.000Z",
-    "scrapedAt": "2026-12-19T20:50:59.514Z"
+    "scrapedAt": "2026-12-19T23:42:59.957Z"
   },
   {
     "id": "arbeitnow:analytics-engineer-amsterdam-243526",
@@ -103,7 +119,7 @@
     ],
     "jobType": "Mid",
     "postedAt": "2026-12-19T00:31:33.000Z",
-    "scrapedAt": "2026-12-19T20:50:59.514Z"
+    "scrapedAt": "2026-12-19T23:42:59.957Z"
   },
   {
     "id": "greenhouse:affirm-8228477003",
@@ -119,7 +135,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:05.000Z",
-    "scrapedAt": "2026-12-19T20:51:00.077Z"
+    "scrapedAt": "2026-12-19T23:43:00.578Z"
   },
   {
     "id": "greenhouse:affirm-8228475003",
@@ -135,7 +151,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:04.000Z",
-    "scrapedAt": "2026-12-19T20:51:00.077Z"
+    "scrapedAt": "2026-12-19T23:43:00.578Z"
   },
   {
     "id": "greenhouse:lyft-8979257002",
@@ -151,7 +167,7 @@
       "SCC Tech"
     ],
     "postedAt": "2026-12-11T00:13:07.000Z",
-    "scrapedAt": "2026-12-19T20:51:00.077Z"
+    "scrapedAt": "2026-12-19T23:43:00.578Z"
   },
   {
     "id": "greenhouse:coinbase-8447396",
@@ -167,7 +183,7 @@
       "Enterprise Applications"
     ],
     "postedAt": "2026-12-08T20:58:56.000Z",
-    "scrapedAt": "2026-12-19T20:51:00.077Z"
+    "scrapedAt": "2026-12-19T23:43:00.578Z"
   },
   {
     "id": "greenhouse:reddit-8444915",
@@ -183,7 +199,7 @@
       "People & Culture"
     ],
     "postedAt": "2026-12-08T20:11:28.000Z",
-    "scrapedAt": "2026-12-19T20:51:00.077Z"
+    "scrapedAt": "2026-12-19T23:43:00.578Z"
   },
   {
     "id": "greenhouse:lyft-8971624002",
@@ -199,7 +215,7 @@
       "Corporate Engineering & IT"
     ],
     "postedAt": "2026-12-04T15:26:20.000Z",
-    "scrapedAt": "2026-12-19T20:51:00.077Z"
+    "scrapedAt": "2026-12-19T23:43:00.578Z"
   },
   {
     "id": "greenhouse:twilio-8393933",
@@ -215,7 +231,7 @@
       "Engineering"
     ],
     "postedAt": "2026-11-26T07:20:26.000Z",
-    "scrapedAt": "2026-12-19T20:51:00.077Z"
+    "scrapedAt": "2026-12-19T23:43:00.578Z"
   },
   {
     "id": "greenhouse:discord-8942144002",
@@ -231,7 +247,7 @@
       "Data Science & Engineering"
     ],
     "postedAt": "2026-11-26T01:13:44.000Z",
-    "scrapedAt": "2026-12-19T20:51:00.077Z"
+    "scrapedAt": "2026-12-19T23:43:00.578Z"
   },
   {
     "id": "greenhouse:cloudflare-8395358",
@@ -247,7 +263,7 @@
       "Security"
     ],
     "postedAt": "2026-11-17T21:48:13.000Z",
-    "scrapedAt": "2026-12-19T20:51:00.077Z"
+    "scrapedAt": "2026-12-19T23:43:00.578Z"
   },
   {
     "id": "greenhouse:block-5485151008",
@@ -263,7 +279,7 @@
       "20254 GTM Strat and Ops"
     ],
     "postedAt": "2026-11-17T15:46:55.000Z",
-    "scrapedAt": "2026-12-19T20:51:00.077Z"
+    "scrapedAt": "2026-12-19T23:43:00.578Z"
   },
   {
     "id": "greenhouse:block-5473605008",
@@ -279,7 +295,7 @@
       "30403 Foundational - Guidance - Corporate Finance & Strategy"
     ],
     "postedAt": "2026-11-12T21:53:17.000Z",
-    "scrapedAt": "2026-12-19T20:51:00.077Z"
+    "scrapedAt": "2026-12-19T23:43:00.578Z"
   },
   {
     "id": "greenhouse:lyft-8931413002",
@@ -295,7 +311,7 @@
       "Lyft Ads"
     ],
     "postedAt": "2026-11-10T15:58:08.000Z",
-    "scrapedAt": "2026-12-19T20:51:00.077Z"
+    "scrapedAt": "2026-12-19T23:43:00.578Z"
   },
   {
     "id": "ashby:notion-73a71747-28d3-4dda-a718-77336056e687",
@@ -313,7 +329,7 @@
     ],
     "jobType": "FullTime",
     "postedAt": "2026-10-28T18:42:47.956Z",
-    "scrapedAt": "2026-12-19T20:51:52.433Z"
+    "scrapedAt": "2026-12-19T23:44:07.194Z"
   },
   {
     "id": "greenhouse:anthropic-5462966008",
@@ -329,7 +345,7 @@
       "Security"
     ],
     "postedAt": "2026-10-26T22:47:43.000Z",
-    "scrapedAt": "2026-12-19T20:51:00.077Z"
+    "scrapedAt": "2026-12-19T23:43:00.578Z"
   },
   {
     "id": "greenhouse:pinterest-8162539",
@@ -345,7 +361,7 @@
       "Infrastructure and SRE"
     ],
     "postedAt": "2026-10-19T18:20:35.000Z",
-    "scrapedAt": "2026-12-19T20:51:00.077Z"
+    "scrapedAt": "2026-12-19T23:43:00.578Z"
   },
   {
     "id": "greenhouse:reddit-8282760",
@@ -361,7 +377,7 @@
       "Data Science"
     ],
     "postedAt": "2026-10-14T22:03:16.000Z",
-    "scrapedAt": "2026-12-19T20:51:00.077Z"
+    "scrapedAt": "2026-12-19T23:43:00.578Z"
   },
   {
     "id": "greenhouse:block-5442647008",
@@ -377,7 +393,7 @@
       "10418 Engineering - Data & Data Science"
     ],
     "postedAt": "2026-10-08T21:28:47.000Z",
-    "scrapedAt": "2026-12-19T20:51:00.077Z"
+    "scrapedAt": "2026-12-19T23:43:00.578Z"
   },
   {
     "id": "greenhouse:block-5434325008",
@@ -393,7 +409,7 @@
       "10410 Engineering - Developer Experience"
     ],
     "postedAt": "2026-09-24T17:40:25.000Z",
-    "scrapedAt": "2026-12-19T20:51:00.077Z"
+    "scrapedAt": "2026-12-19T23:43:00.578Z"
   },
   {
     "id": "greenhouse:pinterest-8209014",
@@ -409,7 +425,7 @@
       "Oversight Engineering"
     ],
     "postedAt": "2026-09-23T18:04:05.000Z",
-    "scrapedAt": "2026-12-19T20:51:00.077Z"
+    "scrapedAt": "2026-12-19T23:43:00.578Z"
   },
   {
     "id": "greenhouse:pinterest-8213988",
@@ -425,7 +441,7 @@
       "Consumer Engineering"
     ],
     "postedAt": "2026-09-19T00:32:32.000Z",
-    "scrapedAt": "2026-12-19T20:51:00.077Z"
+    "scrapedAt": "2026-12-19T23:43:00.578Z"
   },
   {
     "id": "greenhouse:block-5424561008",
@@ -441,7 +457,7 @@
       "10410 Engineering - Developer Experience"
     ],
     "postedAt": "2026-09-17T16:08:50.000Z",
-    "scrapedAt": "2026-12-19T20:51:00.077Z"
+    "scrapedAt": "2026-12-19T23:43:00.578Z"
   },
   {
     "id": "greenhouse:coinbase-8175471",
@@ -457,7 +473,7 @@
       "Internships & Emerging Talent Positions"
     ],
     "postedAt": "2026-09-08T22:20:56.000Z",
-    "scrapedAt": "2026-12-19T20:51:00.077Z"
+    "scrapedAt": "2026-12-19T23:43:00.578Z"
   },
   {
     "id": "greenhouse:coinbase-8180833",
@@ -473,7 +489,7 @@
       "Engineering - Data"
     ],
     "postedAt": "2026-09-04T21:31:02.000Z",
-    "scrapedAt": "2026-12-19T20:51:00.077Z"
+    "scrapedAt": "2026-12-19T23:43:00.578Z"
   },
   {
     "id": "greenhouse:coinbase-8144836",
@@ -489,7 +505,7 @@
       "Engineering"
     ],
     "postedAt": "2026-08-20T21:05:21.000Z",
-    "scrapedAt": "2026-12-19T20:51:00.077Z"
+    "scrapedAt": "2026-12-19T23:43:00.578Z"
   },
   {
     "id": "greenhouse:discord-8691572002",
@@ -505,7 +521,7 @@
       "Data Science & Engineering"
     ],
     "postedAt": "2026-08-10T17:56:48.000Z",
-    "scrapedAt": "2026-12-19T20:51:00.077Z"
+    "scrapedAt": "2026-12-19T23:43:00.578Z"
   },
   {
     "id": "greenhouse:stripe-8112043",
@@ -521,7 +537,7 @@
       "8122 Data Foundations"
     ],
     "postedAt": "2026-08-06T14:27:44.000Z",
-    "scrapedAt": "2026-12-19T20:51:00.077Z"
+    "scrapedAt": "2026-12-19T23:43:00.578Z"
   },
   {
     "id": "greenhouse:lyft-8662205002",
@@ -537,7 +553,7 @@
       "SCC Tech"
     ],
     "postedAt": "2026-08-06T00:02:08.000Z",
-    "scrapedAt": "2026-12-19T20:51:00.077Z"
+    "scrapedAt": "2026-12-19T23:43:00.578Z"
   },
   {
     "id": "greenhouse:coinbase-8082199",
@@ -553,7 +569,7 @@
       "Engineering - Backend"
     ],
     "postedAt": "2026-07-24T19:33:43.000Z",
-    "scrapedAt": "2026-12-19T20:51:00.077Z"
+    "scrapedAt": "2026-12-19T23:43:00.578Z"
   },
   {
     "id": "greenhouse:cloudflare-8055118",
@@ -569,7 +585,7 @@
       "Business Intelligence"
     ],
     "postedAt": "2026-07-14T14:54:05.000Z",
-    "scrapedAt": "2026-12-19T20:51:00.077Z"
+    "scrapedAt": "2026-12-19T23:43:00.578Z"
   },
   {
     "id": "greenhouse:scaleai-4713597005",
@@ -585,7 +601,7 @@
       "Data, Technology & Systems"
     ],
     "postedAt": "2026-07-11T02:29:10.000Z",
-    "scrapedAt": "2026-12-19T20:51:00.077Z"
+    "scrapedAt": "2026-12-19T23:43:00.578Z"
   },
   {
     "id": "greenhouse:robinhood-5616144",
@@ -601,7 +617,7 @@
       "ENG Data Science"
     ],
     "postedAt": "2024-01-23T00:26:13.000Z",
-    "scrapedAt": "2026-12-19T20:51:00.077Z"
+    "scrapedAt": "2026-12-19T23:43:00.578Z"
   },
   {
     "id": "workday:salesforce-JR363793",
@@ -615,7 +631,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-19T20:51:07.060Z"
+    "scrapedAt": "2026-12-19T23:43:07.922Z"
   },
   {
     "id": "workday:salesforce-JR370149",
@@ -629,7 +645,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-19T20:51:07.060Z"
+    "scrapedAt": "2026-12-19T23:43:07.922Z"
   },
   {
     "id": "workday:salesforce-JR368706",
@@ -643,7 +659,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-19T20:51:07.060Z"
+    "scrapedAt": "2026-12-19T23:43:07.922Z"
   },
   {
     "id": "workday:salesforce-JR368702",
@@ -657,7 +673,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-19T20:51:17.073Z"
+    "scrapedAt": "2026-12-19T23:43:19.131Z"
   },
   {
     "id": "workday:salesforce-JR336657",
@@ -671,7 +687,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-19T20:51:17.073Z"
+    "scrapedAt": "2026-12-19T23:43:19.131Z"
   },
   {
     "id": "workday:adobe-R171875",
@@ -685,7 +701,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-19T20:51:17.073Z"
+    "scrapedAt": "2026-12-19T23:43:19.131Z"
   },
   {
     "id": "workday:adobe-R173685",
@@ -699,7 +715,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-19T20:51:17.073Z"
+    "scrapedAt": "2026-12-19T23:43:19.131Z"
   },
   {
     "id": "workday:nvidia-JR2030586",
@@ -713,7 +729,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-19T20:51:26.135Z"
+    "scrapedAt": "2026-12-19T23:43:29.882Z"
   },
   {
     "id": "workday:salesforce-JR359930",
@@ -727,6 +743,6 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-19T20:51:26.135Z"
+    "scrapedAt": "2026-12-19T23:43:29.882Z"
   }
 ]

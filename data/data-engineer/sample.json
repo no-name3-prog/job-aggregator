@@ -1,5 +1,39 @@
 [
   {
+    "id": "arbeitnow:remote-principal-data-engineer-95791",
+    "externalId": "remote-principal-data-engineer-95791",
+    "source": "arbeitnow",
+    "title": "Principal Data Engineer",
+    "company": "Baringa",
+    "location": "Remote",
+    "remote": true,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/baringa/remote-principal-data-engineer-95791",
+    "description": "<div class=\"content-intro\"><p><strong>*Keeping recruitment human - </strong>Baringa’s offices are closed over the festive period and reopen on 4 January, so it may take us a little longer than usual to respond. We value the time you invest in considering a career with Baringa and believe your experience deserves thoughtful, human consideration.</p>\n<h3><span style=\"color: rgb(0, 53, 142); font-family: helvetica, arial, sans-serif;\">About Baringa&nbsp;</span></h3>\n<p>Baringa is a global consulting firm that partners with leaders to drive change and create value. With deep industry expertise, and enabled by advanced technology, the firm helps clients to deliver with greater confidence and certainty. With over 2,000 people across the UK, Europe, North America, Asia and Australia, the firm combines global insight with local understanding.</p>\n<p>The firm works across energy and resources, financial services, government and public sector, consumer products and retail, pharmaceuticals and life sciences, manufacturing, and technology, media and telecoms, with capabilities spanning strategy, transformation and operational excellence – all powered by advanced technology, data, AI and digital innovation.</p>\n<p>Clients value Baringa’s collaborative approach and the way its teams integrate seamlessly – all working with a shared understanding of what matters most. The firm is known for its kind, curious experts who listen closely and care deeply about client success as they help clients transform energy markets, modernise financial platforms, expand telecoms and digital networks through advanced data analytics, enable digital services in government, and unlock growth in consumer sectors.</p>\n<p>Certified as a&nbsp;<em>Great Place to Work </em>around the world, Baringa has been recognised by the <em>Financial Times </em>in 22 categories of its UK Leading Management Consultants rankings, and by <em>Forbes </em>for four consecutive years as one of the World’s Best Management Cons…",
+    "tags": [
+      "Technology and Cyber"
+    ],
+    "postedAt": "2026-12-19T21:55:27.000Z",
+    "scrapedAt": "2026-12-19T23:42:59.957Z"
+  },
+  {
+    "id": "arbeitnow:senior-data-engineer-villejuif-41668",
+    "externalId": "senior-data-engineer-villejuif-41668",
+    "source": "arbeitnow",
+    "title": "Senior Data Engineer",
+    "company": "Orakl Oncology",
+    "location": "Villejuif",
+    "remote": false,
+    "url": "https://www.arbeitnow.fr/jobs/companies/orakl-oncology/senior-data-engineer-villejuif-41668",
+    "description": "About Orakl Oncology At Orakl Oncology, we are accelerating the development of oncology treatments. Today, fewer than 5% of new cancer drugs succeed in clinical trials. Clearly, new methods are needed. We combine cutting-edge biology and AI to build the next generation of insight platforms with the world’s largest cohort of patient tumor avatars. These avatars fuel our AI-powered predictive engine , helping to anticipate clinical trial outcomes, validate therapies, and uncover new drug candidates. By generating multimodal, real-world data, we deliver insights that consistently outperform existing solutions.\n Our mission is simple yet ambitious: to bring more effective treatments to patients who need them and to make drug development smarter, faster, and more personalized. We collaborate with top hospitals, research institutes, and pharmaceutical companies worldwide. Backed by leading investors, we are a fast-growing, mission-driven startup at the intersection of science and technology.\n The role We are looking for a curious engineering mind to lead the scaling of Orakl’s omics data within the Computational Biology team.\n Every organoid grown in our lab is sequenced (WGS and RNA-seq). Our pipelines turn the raw reads into processed molecular profiles, and our models turn those profiles into clinical trial predictions, patient segments and new target candidates. Your mission will be to make omics data available to computational biologists and research engineers in a form they can build on. You will gather their needs and, in coordination with the Data & Infra team, design the data representations, storage layouts and access patterns that make model training and experimentation fast and reproducible. As our biobank expands, this will become a massive omics corpus that must efficiently serve client contracts, strategic partnerships and internal R&D projects.\n Starting from processed omics data, you will assess how it is stored and served today, propose solutions to sca…",
+    "tags": [
+      "Computational Biology",
+      "Full Time"
+    ],
+    "jobType": "Full Time",
+    "postedAt": "2026-12-19T21:40:26.000Z",
+    "scrapedAt": "2026-12-19T23:42:59.957Z"
+  },
+  {
     "id": "arbeitnow:digital-united-ecommerce-sr-analytics-engineer-paris-paris-96483",
     "externalId": "digital-united-ecommerce-sr-analytics-engineer-paris-paris-96483",
     "source": "arbeitnow",
@@ -13,25 +47,7 @@
       "Data"
     ],
     "postedAt": "2026-12-19T18:55:28.000Z",
-    "scrapedAt": "2026-12-19T20:50:59.514Z"
-  },
-  {
-    "id": "arbeitnow:senior-finance-analytics-engineer-london-73941",
-    "externalId": "senior-finance-analytics-engineer-london-73941",
-    "source": "arbeitnow",
-    "title": "Senior Finance Analytics Engineer",
-    "company": "Zilch",
-    "location": "Zilch UK",
-    "remote": false,
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/zilch/senior-finance-analytics-engineer-london-73941",
-    "description": "Who we are:\n We're one of Europe's fastest-growing fintech companies – on a mission to create the world's most empowering way to pay.\n We launched the product in 2020 and achieved double unicorn status, valued at $2 billion, and since then have taken on more than 6 million customers.\n Our mission is to become the best way to pay for anything, anywhere and say goodbye to credit costs for everyone. This is huge. Want to join us?\n About the role.\n We’re looking for a Senior Finance Analytics Engineer to own Finance’s data models and reconciliations behind our key financial KPIs and our regulatory and scheme reporting, and the controls and evidence that back them up. It’s a hands-on, technical role in a lean Finance Data team: you’ll build Finance’s reporting models and automated reconciliations, make every number traceable to source, and prove it with reconciliations and tests. You’ll work closely with Finance colleagues, our central Data team, Engineering and Product. You’ll be part of a data team embedded in Finance, building on our central Data team’s platform and working to its engineering standards and approvals. London, Victoria | Hybrid | Reporting to the Senior Finance Analytics Manager.\nWe foster a collaborative, inclusive, and dynamic work environment where creativity and data-driven decision-making are at the heart of everything we do. We offer exciting challenges, ample growth opportunities, and the chance to make a real impact in the fintech industry. If you’re passionate about innovation, automation, and analytics, Zilch is the place to advance your career.\nDay to day responsibilities.\n Modelling & Engineering: Design, build and maintain Finance’s dbt models and SQL in Snowflake, following version control and peer review. Assess the impact of each change on reporting outputs prior to release, and take any change to shared or upstream models through the Data team’s formal review and approval.\n Automation & Monitoring: Automate recurring Finance reporting…",
-    "tags": [
-      "Finance",
-      "Full Time"
-    ],
-    "jobType": "Full Time",
-    "postedAt": "2026-12-19T12:40:15.000Z",
-    "scrapedAt": "2026-12-19T20:50:59.514Z"
+    "scrapedAt": "2026-12-19T23:42:59.957Z"
   },
   {
     "id": "jobicy:169992",
@@ -50,7 +66,7 @@
     ],
     "jobType": "Full-Time",
     "postedAt": "2026-12-19T11:46:07.000Z",
-    "scrapedAt": "2026-12-19T20:50:59.597Z"
+    "scrapedAt": "2026-12-19T23:43:00.160Z"
   },
   {
     "id": "arbeitnow:remote-data-engineer-english-and-french-france-193717",
@@ -67,7 +83,7 @@
       "Remote"
     ],
     "postedAt": "2026-12-19T11:20:08.000Z",
-    "scrapedAt": "2026-12-19T20:50:59.514Z"
+    "scrapedAt": "2026-12-19T23:42:59.957Z"
   },
   {
     "id": "arbeitnow:remote-analytics-engineer-bi-developer-english-and-french-france-39376",
@@ -84,7 +100,7 @@
       "Remote"
     ],
     "postedAt": "2026-12-19T11:20:08.000Z",
-    "scrapedAt": "2026-12-19T20:50:59.514Z"
+    "scrapedAt": "2026-12-19T23:42:59.957Z"
   },
   {
     "id": "arbeitnow:analytics-engineer-amsterdam-243526",
@@ -103,7 +119,7 @@
     ],
     "jobType": "Mid",
     "postedAt": "2026-12-19T00:31:33.000Z",
-    "scrapedAt": "2026-12-19T20:50:59.514Z"
+    "scrapedAt": "2026-12-19T23:42:59.957Z"
   },
   {
     "id": "greenhouse:affirm-8228477003",
@@ -119,7 +135,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:05.000Z",
-    "scrapedAt": "2026-12-19T20:51:00.077Z"
+    "scrapedAt": "2026-12-19T23:43:00.578Z"
   },
   {
     "id": "greenhouse:affirm-8228475003",
@@ -135,7 +151,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:04.000Z",
-    "scrapedAt": "2026-12-19T20:51:00.077Z"
+    "scrapedAt": "2026-12-19T23:43:00.578Z"
   },
   {
     "id": "greenhouse:lyft-8979257002",
@@ -151,22 +167,6 @@
       "SCC Tech"
     ],
     "postedAt": "2026-12-11T00:13:07.000Z",
-    "scrapedAt": "2026-12-19T20:51:00.077Z"
-  },
-  {
-    "id": "greenhouse:coinbase-8447396",
-    "externalId": "coinbase:8447396",
-    "source": "greenhouse",
-    "title": "Data Analytics Engineer",
-    "company": "Coinbase",
-    "location": "Remote - USA",
-    "remote": true,
-    "url": "https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396",
-    "description": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.\n Join the Governance & Analytics team within IT as a Data Analytics Engineer and help build the governed data layer that EE & IT leadership uses to make decisions. The team ingests source data, models it into tested and version-controlled Snowflake tables, and exposes it through BI tools so every number in a leadership forum can be traced, tested, and trusted. You'll build and maintain the pipelines and models behind those numbers for assigned business domains.\n What you'll do:\n Build and maintain ETL/ELT pipelines in dbt and Airflow that load source system data into Snowflake with tested, reliable, and timely delivery.\n Design modular, reusable data models (star and snowflake schemas) for assigned business domains that serve as the single source of truth for downstream teams.\n Strengthen data quality by writing tests, monitoring checks, and documentation, and by resolving pipeline failures and data issues at their source.\n Partner with Engineering, Product, and analyst stakeholders to identify data gaps, clarify requirements, and deliver data products that support ad hoc analysis and business metrics.\n Support dashboards and visualization layers in tools like Hex, Looker, or Tableau by preparing and validating the datasets behind them.\n Develop reusable Pytho…",
-    "tags": [
-      "Enterprise Applications"
-    ],
-    "postedAt": "2026-12-08T20:58:56.000Z",
-    "scrapedAt": "2026-12-19T20:51:00.077Z"
+    "scrapedAt": "2026-12-19T23:43:00.578Z"
   }
 ]
