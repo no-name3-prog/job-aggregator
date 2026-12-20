@@ -1,82 +1,82 @@
 [
   {
-    "id": "arbeitnow:site-reliability-engineer-gpu-cluster-qualification-performance-amsterdam-312386",
-    "externalId": "site-reliability-engineer-gpu-cluster-qualification-performance-amsterdam-312386",
+    "id": "arbeitnow:account-manager-social-media-f-h-paris-394906",
+    "externalId": "account-manager-social-media-f-h-paris-394906",
     "source": "arbeitnow",
-    "title": "Site Reliability Engineer - GPU Cluster Qualification & Performance",
-    "company": "Nebius",
-    "location": "Amsterdam",
+    "title": "Account manager social media F/H",
+    "company": "Ogilvy",
+    "location": "Paris",
     "remote": false,
-    "url": "https://www.arbeitnow.nl/jobs/companies/nebius/site-reliability-engineer-gpu-cluster-qualification-performance-amsterdam-312386",
-    "description": "<div class=\"content-intro\"><p><strong>About Nebius:</strong></p>\n<p>Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.</p>\n<p>Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.</p>\n<p>Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&amp;D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&amp;D.</p></div><h4><strong>The role</strong></h4>\n<div>We are looking for a Site Reliability Engineer to own&nbsp;<strong>bare-metal qualification, performance investigation, and remediation</strong> during the bring-up of new GPU infrastructure.<br>You will take GPU clusters through qualification from initial testing to validated acceptance: running and analysing benchmarks, investigating failures and performance outliers, coordinating remediation, and confirming that systems meet expected performance criteria.<br>You will work with an established benchmarking methodology while improving the tooling, diagnostics, and test coverage based on findings from real deployments.<strong><br></strong></div>\n<h4><strong>What you will do</strong></h4>\n<ul>\n<li>Run bare-metal qualification and performance tests across GPU clusters ranging from hundreds to thousands of nodes.</li>\n<li>Analyse performance across GPU compute and memory, NCCL, NVLink/NVSwitch, InfiniBand/RDMA, CPU and memory, PCIe/NUMA, storage, thermals, and power.</li>\n<li>Identify failing or underperforming nodes, devices, links, and configurations against established baselines.</li>\n<li>Investigate fail…",
+    "url": "https://www.arbeitnow.fr/jobs/companies/ogilvy/account-manager-social-media-f-h-paris-394906",
+    "description": "<div class=\"content-intro\"><p><strong>About Ogilvy &nbsp;</strong></p>\n<p>Ogilvy has been creating impact for brands through iconic, culture-changing, value-driving ideas since the company was founded by David Ogilvy more than 75 years ago. It builds on that rich legacy through Borderless Creativity—innovating at the intersection of intelligence, imagination and influence, with experts across advertising, sports &amp; entertainment, PR &amp; social, consulting, and health collaborating seamlessly across more than 120 offices spanning 90 countries. Ogilvy was named <a href=\"https://www.ogilvy.com/ideas/ogilvy-brings-home-network-year-2026-cannes-lions-international-festival-creativity\">Network of the Year</a> at the 2026 Cannes Lions International Festival of Creativity and<span class=\"Apple-converted-space\">&nbsp;</span><a href=\"https://www.ogilvy.com/ideas/ogilvy-tops-warc-effective-100-creative-100-4th-straight-year\" data-outlook-id=\"e2c78315-ff05-4544-925f-9288319dea2c\">ranks</a><span class=\"Apple-converted-space\">&nbsp;</span>as the #1 global agency network for creative excellence and effectiveness by WARC for the fourth consecutive year, signifying its ability to deliver creative solutions that drive unreasonable impact for clients and communities. Ogilvy is part of WPP, the trusted growth partner for the world's leading brands. Powered by exceptional talent and our agentic marketing platform WPP Open, WPP unites cutting-edge media intelligence and data solutions, creativity, production, enterprise solutions and expert strategic counsel.<span class=\"Apple-converted-space\">&nbsp;</span>For more information, visit <a href=\"http://www.ogilvy.com/\" target=\"_blank\" data-outlook-id=\"39833259-880d-4fd8-930f-0d84b1c14850\">Ogilvy.com</a>, and follow us on<span class=\"Apple-converted-space\">&nbsp;</span><a href=\"https://www.linkedin.com/company/ogilvy/\" data-outlook-id=\"735e393e-6e8a-4ca8-804a-74f1bd8166b6\">LinkedIn</a>, <a href=\"https://twitter.com/ogilvy\" data-outlook…",
     "tags": [
-      "Infrastructure"
+      "Social/Performance"
     ],
-    "postedAt": "2026-12-20T00:55:25.000Z",
-    "scrapedAt": "2026-12-20T03:29:31.375Z"
+    "postedAt": "2026-12-20T09:55:23.000Z",
+    "scrapedAt": "2026-12-20T11:33:54.224Z"
   },
   {
-    "id": "arbeitnow:senior-systems-software-engineer-gpu-compute-amsterdam-246192",
-    "externalId": "senior-systems-software-engineer-gpu-compute-amsterdam-246192",
+    "id": "arbeitnow:infrastructure-engineer-data-london-48914",
+    "externalId": "infrastructure-engineer-data-london-48914",
     "source": "arbeitnow",
-    "title": "Senior Systems Software Engineer, GPU Compute",
-    "company": "Nebius",
-    "location": "Amsterdam",
+    "title": "Infrastructure Engineer, Data",
+    "company": "Telnyx",
+    "location": "London",
     "remote": false,
-    "url": "https://www.arbeitnow.nl/jobs/companies/nebius/senior-systems-software-engineer-gpu-compute-amsterdam-246192",
-    "description": "<div class=\"content-intro\"><p><strong>About Nebius:</strong></p>\n<p>Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.</p>\n<p>Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.</p>\n<p>Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&amp;D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&amp;D.</p></div><h3><strong><span data-contrast=\"auto\">The role</span></strong></h3>\n<p>We’re looking for a Senior Software Systems Engineer to join our team and play a key role in the development of our cutting-edge hyperscaler platform. The GPU &amp; InfiniBand team is responsible for enhancing and optimizing the core components of our Cloud platform, with a specific focus on GPU computing, InfiniBand networks, and the KVM/QEMU stack. You’ll work closely with hardware virtualization and device emulation technologies, ensuring high performance and security in multi-GPU, HPC environments. The role involves analyzing, troubleshooting, and improving infrastructure to support new hardware, fine-tuning system performance, and automating fault detection and resolution in a complex system.</p>\n<p><strong>In this position, you will be responsible for:</strong></p>\n<ul>\n<li><strong>Tuning the performance</strong>&nbsp;of GPU clusters and InfiniBand networks to&nbsp;ensure optimal operation in HPC and GPU-based environments. </li>\n<li><strong>Analyzing and troubleshooting</strong>&nbsp;the root cause of issues related to GPUs and InfiniBand networks, and proposing cor…",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/telnyx/infrastructure-engineer-data-london-48914",
+    "description": "<div class=\"content-intro\"><p><strong>About Telnyx</strong></p>\n<p><em><span style=\"font-weight: 400;\">Telnyx is an industry leader that's not just imagining the future of global connectivity—we're building it. From architecting and amplifying the reach of a </span></em><a href=\"https://telnyx.com/our-network\"><em><span style=\"font-weight: 400;\">private, global, multi-cloud IP network</span></em></a><em><span style=\"font-weight: 400;\">, to bringing </span></em><a href=\"https://telnyx.com/resources/about-edge-connectivity\"><em><span style=\"font-weight: 400;\">hyperlocal edge</span></em></a><em><span style=\"font-weight: 400;\"> technology right to your fingertips through intuitive APIs, we're shaping a new era of seamless interconnection between people, devices, and applications.</span></em></p>\n<p><em><span style=\"font-weight: 400;\">We're driven by a desire to transform and modernize what's antiquated, automate the manual, and solve real-world problems through innovative connectivity solutions. As a testament to our success, we're proud to stand as a financially stable and profitable company. Our robust profitability allows us not only to invest in pioneering technologies but also to foster an environment of continuous learning and growth for our team.</span></em></p>\n<p><em><span style=\"font-weight: 400;\">Our collective vision is a world where borderless connectivity fuels limitless innovation. By joining us, you can be part of laying the foundations for this interconnected future. We're currently seeking passionate individuals who are excited about the opportunity to contribute to an industry-shaping company while growing their own skills and careers.</span></em></p></div><p><strong>The Role</strong></p>\n<p>Telnyx infrastructure team is building a next-generation platform that spans across multiple cloud providers and multiple continents. We leverage the Telnyx private backbone network with cross-connects to major cloud providers like AWS, Azure, GCP, and IBM Cloud…",
     "tags": [
-      "System Engineers"
+      "Infrastructure Engineering"
     ],
-    "postedAt": "2026-12-20T00:55:25.000Z",
-    "scrapedAt": "2026-12-20T03:29:31.375Z"
+    "postedAt": "2026-12-20T09:55:22.000Z",
+    "scrapedAt": "2026-12-20T11:33:54.224Z"
   },
   {
-    "id": "arbeitnow:senior-system-engineer-storage-virtualization-team-amsterdam-402469",
-    "externalId": "senior-system-engineer-storage-virtualization-team-amsterdam-402469",
+    "id": "arbeitnow:senior-influence-executive-london-315346",
+    "externalId": "senior-influence-executive-london-315346",
     "source": "arbeitnow",
-    "title": "Senior System Engineer (Storage Virtualization Team)",
-    "company": "Nebius",
-    "location": "Amsterdam",
+    "title": "Senior Influence Executive",
+    "company": "Ogilvy",
+    "location": "London",
     "remote": false,
-    "url": "https://www.arbeitnow.nl/jobs/companies/nebius/senior-system-engineer-storage-virtualization-team-amsterdam-402469",
-    "description": "<div class=\"content-intro\"><p><strong>About Nebius:</strong></p>\n<p>Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.</p>\n<p>Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.</p>\n<p>Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&amp;D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&amp;D.</p></div><h3><strong><span data-contrast=\"auto\">The role</span></strong><span data-ccp-props=\"{}\">&nbsp;</span></h3>\n<p>We’re looking for a Senior System Engineer to join our Storage Virtualization Team, building a distributed, fault-tolerant storage system for Nebius’ hyperscaler cloud.&nbsp;</p>\n<p>You’ll work on high-performance block and filesystem storage that delivers sub-millisecond latency, millions of IOPS and terabytes per second of throughput, even in the face of hardware failures.&nbsp;</p>\n<p><strong><span data-contrast=\"auto\">What You’ll Work On:</span><span data-ccp-props=\"{}\">&nbsp;</span></strong></p>\n<ul>\n<li><span data-contrast=\"auto\">Virtualization: virtio-blk and virtio-fs, QEMU and vhost-user, performance-critical I/O paths</span><span data-ccp-props=\"{}\">&nbsp;</span></li>\n<li><span data-contrast=\"auto\">Networking: high-throughput VM-to-storage transport over TCP and RoCEv2 (RDMA)</span><span data-ccp-props=\"{}\">&nbsp;</span></li>\n<li><span data-contrast=\"auto\">Storage systems: replication, consensus, self-healing, and data migration</span><span data-ccp-props=\"{}\">&nbsp;</span></li>\n</ul>\n<p><strong>Must-haves:</strong></p>\n<ul>…",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/ogilvy/senior-influence-executive-london-315346",
+    "description": "<div class=\"content-intro\"><p><strong>About Ogilvy &nbsp;</strong></p>\n<p>Ogilvy has been creating impact for brands through iconic, culture-changing, value-driving ideas since the company was founded by David Ogilvy more than 75 years ago. It builds on that rich legacy through Borderless Creativity—innovating at the intersection of intelligence, imagination and influence, with experts across advertising, sports &amp; entertainment, PR &amp; social, consulting, and health collaborating seamlessly across more than 120 offices spanning 90 countries. Ogilvy was named <a href=\"https://www.ogilvy.com/ideas/ogilvy-brings-home-network-year-2026-cannes-lions-international-festival-creativity\">Network of the Year</a> at the 2026 Cannes Lions International Festival of Creativity and<span class=\"Apple-converted-space\">&nbsp;</span><a href=\"https://www.ogilvy.com/ideas/ogilvy-tops-warc-effective-100-creative-100-4th-straight-year\" data-outlook-id=\"e2c78315-ff05-4544-925f-9288319dea2c\">ranks</a><span class=\"Apple-converted-space\">&nbsp;</span>as the #1 global agency network for creative excellence and effectiveness by WARC for the fourth consecutive year, signifying its ability to deliver creative solutions that drive unreasonable impact for clients and communities. Ogilvy is part of WPP, the trusted growth partner for the world's leading brands. Powered by exceptional talent and our agentic marketing platform WPP Open, WPP unites cutting-edge media intelligence and data solutions, creativity, production, enterprise solutions and expert strategic counsel.<span class=\"Apple-converted-space\">&nbsp;</span>For more information, visit <a href=\"http://www.ogilvy.com/\" target=\"_blank\" data-outlook-id=\"39833259-880d-4fd8-930f-0d84b1c14850\">Ogilvy.com</a>, and follow us on<span class=\"Apple-converted-space\">&nbsp;</span><a href=\"https://www.linkedin.com/company/ogilvy/\" data-outlook-id=\"735e393e-6e8a-4ca8-804a-74f1bd8166b6\">LinkedIn</a>, <a href=\"https://twitter.com/ogilvy\" data-outlook…",
     "tags": [
-      "System Engineers"
+      "Public Relations"
     ],
-    "postedAt": "2026-12-20T00:55:25.000Z",
-    "scrapedAt": "2026-12-20T03:29:31.375Z"
+    "postedAt": "2026-12-20T09:55:21.000Z",
+    "scrapedAt": "2026-12-20T11:33:54.224Z"
   },
   {
-    "id": "arbeitnow:lead-software-engineer-ydb-team-amsterdam-488826",
-    "externalId": "lead-software-engineer-ydb-team-amsterdam-488826",
+    "id": "arbeitnow:stage-consultant-data-tech-f-h-paris-160151",
+    "externalId": "stage-consultant-data-tech-f-h-paris-160151",
     "source": "arbeitnow",
-    "title": "Lead Software Engineer (YDB Team)",
-    "company": "Nebius",
-    "location": "Amsterdam",
+    "title": "Stage Consultant Data & Tech F/H",
+    "company": "wppmedia",
+    "location": "Paris",
     "remote": false,
-    "url": "https://www.arbeitnow.nl/jobs/companies/nebius/lead-software-engineer-ydb-team-amsterdam-488826",
-    "description": "<div class=\"content-intro\"><p><strong>About Nebius:</strong></p>\n<p>Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.</p>\n<p>Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.</p>\n<p>Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&amp;D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&amp;D.</p></div><h2 class=\"relative z-0 flex min-h-0 w-full flex-1\">The role</h2>\n<p>The YDB Development Team at Nebius is hiring Lead and senior-level software developers with C++ expertise.<br><br><strong>YDB is an open-source platform with two roles within Nebius:</strong></p>\n<ul>\n<li>Providing the binary object storage foundation for S3 Object Storage, Shared Filesystems and Network Block Storage</li>\n<li>Serving as a distributed relational database and message broker for services such as IAM, billing, audit trails and logging</li>\n</ul>\n<p>We operate YDB clusters in more than 10 regions using HDD and NVMe storage. Individual clusters span tens of thousands of nodes, manage hundreds of petabytes of data and deliver terabytes per second of throughput. Our infrastructure includes x86 and Arm-based systems, including NVIDIA GB300 nodes.</p>\n<div>\n<p><strong>What you’ll work on</strong></p>\n<ul>\n<li>Evolve YDB’s architecture for new hardware, redesigning core components when incremental optimization is insufficient:\n<ul>\n<li>QLC NVMe drives: increase storage density while controlling RAM/CPU consumption and write amplification</li>\n<li>Dual 800 Gb/s network…",
+    "url": "https://www.arbeitnow.fr/jobs/companies/wppmedia/stage-consultant-data-tech-f-h-paris-160151",
+    "description": "<div class=\"content-intro\"><p><strong>About WPP Media</strong></p>\n<p>WPP is the trusted growth partner for the world’s leading brands. With exceptional talent, trusted data and intelligence, and world-class partnerships – all united by our pioneering agentic marketing platform, WPP Open – we help clients navigate change, capture opportunity, and deliver transformational growth. </p>\n<p>WPP Media is WPP's AI-driven media operating unit, bringing together media, data, and partnerships to deliver creative personalisation at scale. Connected through WPP Open and powered by Open Intelligence, clients see exactly where, how, and why their media investment is working.</p>\n<p>For more information, visit <a href=\"wppmedia.com\">wppmedia.com</a>.</p></div><p><em>Dans un souci de clarté et d’accessibilité, nous avons choisi de ne pas utiliser l’écriture inclusive dans nos communications. WPP Media est fermement engagé en faveur de la diversité : nous valorisons l'inclusion et l'égalité, en considérant tous les candidats sans distinction d'identité de genre, d'origine ethnique ou de religion. Tous nos postes sont également ouverts aux personnes en situation de handicap.</em></p>\n<p><em>&nbsp;</em></p>\n<p><strong>A propos de WPP Media&nbsp;:</strong></p>\n<p><strong><em>WPP est le partenaire de confiance des plus grandes marques mondiales pour assurer leur croissance.&nbsp;</em></strong>Nous réunissons une intelligence média de pointe, une créativité de classe mondiale, une production de nouvelle génération, des solutions pour transformer le marketing à l’ère de l’IA et un conseil stratégique d’expert au sein d’une seule compagnie.&nbsp;<br>Propulsés par des talents exceptionnels et WPP Open, notre plateforme de marketing agentique, nous déployons l’IA à grande échelle pour aider nos clients à naviguer dans un monde en pleines mutations et à optimiser leurs investissements marketing.&nbsp;<br>Pour plus d’informations, visitez <a href=\"http://www.wpp.com/\">www.wpp.com</a>.</p>\n<p…",
     "tags": [
-      "Backend"
+      "Technology & Data"
     ],
-    "postedAt": "2026-12-20T00:55:25.000Z",
-    "scrapedAt": "2026-12-20T03:29:31.375Z"
+    "postedAt": "2026-12-20T09:55:21.000Z",
+    "scrapedAt": "2026-12-20T11:33:54.224Z"
   },
   {
-    "id": "arbeitnow:lead-software-engineer-ydb-team-419087",
-    "externalId": "lead-software-engineer-ydb-team-419087",
+    "id": "arbeitnow:senior-associate-video-uk-london-236356",
+    "externalId": "senior-associate-video-uk-london-236356",
     "source": "arbeitnow",
-    "title": "Lead Software Engineer (YDB Team)",
-    "company": "Nebius",
-    "location": "Unknown",
+    "title": "Senior Associate, Video, UK",
+    "company": "wppmedia",
+    "location": "London",
     "remote": false,
-    "url": "https://www.arbeitnow.ch/jobs/companies/nebius/lead-software-engineer-ydb-team-419087",
-    "description": "<div class=\"content-intro\"><p><strong>About Nebius:</strong></p>\n<p>Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.</p>\n<p>Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.</p>\n<p>Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&amp;D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&amp;D.</p></div><h2 class=\"relative z-0 flex min-h-0 w-full flex-1\">The role</h2>\n<p>The YDB Development Team at Nebius is hiring Lead and senior-level software developers with C++ expertise.<br><br><strong>YDB is an open-source platform with two roles within Nebius:</strong></p>\n<ul>\n<li>Providing the binary object storage foundation for S3 Object Storage, Shared Filesystems and Network Block Storage</li>\n<li>Serving as a distributed relational database and message broker for services such as IAM, billing, audit trails and logging</li>\n</ul>\n<p>We operate YDB clusters in more than 10 regions using HDD and NVMe storage. Individual clusters span tens of thousands of nodes, manage hundreds of petabytes of data and deliver terabytes per second of throughput. Our infrastructure includes x86 and Arm-based systems, including NVIDIA GB300 nodes.</p>\n<div>\n<p><strong>What you’ll work on</strong></p>\n<ul>\n<li>Evolve YDB’s architecture for new hardware, redesigning core components when incremental optimization is insufficient:\n<ul>\n<li>QLC NVMe drives: increase storage density while controlling RAM/CPU consumption and write amplification</li>\n<li>Dual 800 Gb/s network…",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/wppmedia/senior-associate-video-uk-london-236356",
+    "description": "<div class=\"content-intro\"><p><strong>About WPP Media</strong></p>\n<p>WPP is the trusted growth partner for the world’s leading brands. With exceptional talent, trusted data and intelligence, and world-class partnerships – all united by our pioneering agentic marketing platform, WPP Open – we help clients navigate change, capture opportunity, and deliver transformational growth. </p>\n<p>WPP Media is WPP's AI-driven media operating unit, bringing together media, data, and partnerships to deliver creative personalisation at scale. Connected through WPP Open and powered by Open Intelligence, clients see exactly where, how, and why their media investment is working.</p>\n<p>For more information, visit <a href=\"wppmedia.com\">wppmedia.com</a>.</p></div><p><strong>4321 - Senior Associate, Video, UK</strong></p>\n<p><strong>Role Summary and Impact</strong></p>\n<p>We are looking for a diligent AV Buyer to work across Reckitts. The successful candidate will be working closely with the Implementation, Investment and Communications Planning teams to deliver best in class AV campaigns, whilst ensuring the buying delivers against price and quality guarantees.</p>\n<p>The majority of your time will be spent communicating with the TV sales houses, managing TV airtime to ensure you deliver in line with plan. You will manage the delivery of airtime at an overall level (volume), but also looking after quality, ensuring you access more than your fair share of peak, PIBs and centres.</p>\n<p>In addition to this you will be given the opportunity to learn how we plan AV media, eventually progressing into a role which has client exposure, making recommendations in answer to their business challenges.</p>\n<p>As part of the AV team, you will be a vital part of the breakthrough thinking at the agency, which leads our planning process. Understanding and developing AV and the digital transformation is fundamental to us delivering brilliant work for our clients and is behind much of our award-winni…",
     "tags": [
-      "Backend"
+      "Media Management & Delivery"
     ],
-    "postedAt": "2026-12-20T00:55:24.000Z",
-    "scrapedAt": "2026-12-20T03:29:31.375Z"
+    "postedAt": "2026-12-20T09:55:20.000Z",
+    "scrapedAt": "2026-12-20T11:33:54.224Z"
   }
 ]
