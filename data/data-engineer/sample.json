@@ -13,7 +13,7 @@
       "Engineering"
     ],
     "postedAt": "2026-12-20T12:55:20.000Z",
-    "scrapedAt": "2026-12-20T16:46:02.054Z"
+    "scrapedAt": "2026-12-20T21:02:33.693Z"
   },
   {
     "id": "arbeitnow:associate-data-engineering-uk-entry-level-london-219692",
@@ -29,23 +29,7 @@
       "Technology & Data"
     ],
     "postedAt": "2026-12-20T09:55:19.000Z",
-    "scrapedAt": "2026-12-20T16:46:02.054Z"
-  },
-  {
-    "id": "arbeitnow:senior-data-platform-engineer-london-114374",
-    "externalId": "senior-data-platform-engineer-london-114374",
-    "source": "arbeitnow",
-    "title": "Senior Data Platform Engineer",
-    "company": "Schonfeld",
-    "location": "London",
-    "remote": false,
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/schonfeld/senior-data-platform-engineer-london-114374",
-    "description": "<p><strong>The Role</strong></p>\n<p>We are seeking a hands-on Senior Data Platform Engineer to build and scale enterprise data services centered on SingleStore Helios and PostgreSQL. You will combine database architecture and production engineering with data pipeline development, data curation, platform migrations, self-service enablement and cost optimization. You will work with teams across regions to deliver reliable, well-governed data services.</p>\n<h4>What you'll do</h4>\n<ul>\n<li>Design, develop and optimize SingleStore and PostgreSQL schemas, SQL queries, physical data models, indexing and workload performance.</li>\n<li>Build and maintain reliable batch, streaming and CDC ingestion pipelines from relational databases, object storage and other enterprise sources into SingleStore; implement validation, transformation, enrichment and data curation.</li>\n<li>Lead technical assessments and migrations of existing applications and data workloads to SingleStore, while onboarding new teams, applications and services.</li>\n<li>Build reusable self-service onboarding capabilities, including APIs, configuration templates, automated provisioning, access requests, pipeline deployment and operational guardrails.</li>\n<li>Optimize cloud database spend through workload right-sizing, consolidation, scheduling and performance tuning; develop transparent SingleStore cluster, application and team-level cost allocation and showback.</li>\n<li>Own production readiness and database reliability: monitoring, incident triage, root-cause analysis, recoverability, deployment controls and collaboration with SingleStore Helios support.</li>\n<li>Integrate data quality, lineage, ownership and access controls into delivery workflows; work with the enterprise data catalog and governance teams.</li>\n<li>Create engineering standards, CI/CD pipelines, automated tests, documentation and cross-region handoffs that reduce manual operational work.</li>\n</ul>\n<h4>What you'll bring</h4>\n<p><strong>What…",
-    "tags": [
-      "Data Engineering"
-    ],
-    "postedAt": "2026-12-20T09:55:18.000Z",
-    "scrapedAt": "2026-12-20T16:46:02.054Z"
+    "scrapedAt": "2026-12-20T21:02:33.693Z"
   },
   {
     "id": "jobicy:170147",
@@ -64,42 +48,7 @@
     ],
     "jobType": "Full-Time",
     "postedAt": "2026-12-20T09:17:19.000Z",
-    "scrapedAt": "2026-12-20T16:46:02.268Z"
-  },
-  {
-    "id": "jobicy:170138",
-    "externalId": "170138",
-    "source": "jobicy",
-    "title": "Lead Data Engineer (Active SC clearance)",
-    "company": "Aker Systems",
-    "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/12/4217a5a8c083-221.webp",
-    "location": "UK",
-    "remote": true,
-    "url": "https://jobicy.com/jobs/170138-lead-data-engineer-active-sc-clearance-2",
-    "description": "Aker Systems was founded in 2017 by a team of experienced technology professionals who recognised an opportunity to provide highly secure enterprise data platforms to large organisations. We build and operate ground-breaking, ultra-secure, high performance, cloud-based data infrastructure for the enterprise. Our proprietary technology solutions drive performance and reduce costs while helping our clients to improve the management and sharing of data across their organisations.\n In 2024, Aker Systems won the Breakthrough Culture Awards highlighting growth companies putting culture first. In 2020 Aker Systems was recognised as a ‘One to Watch’ on the Sunday Times Tech Track. The Company was also recognised at the Thames Valley Tech Awards 2020; winning the Thames Valley Tech Company of the year, the Emerging Tech Company and High Growth Tech Business categories. We encourage people of all different backgrounds and identities to apply. We are committed to maintaining an inclusive, and supportive place for you to do your very best work.\n A UK Government Security Check (SC) clearance is required for this role. SC clearance is mandatory for this role.\n As a Lead Data Engineer, you will assist in the development of a secure batch/real-time data platform for a government client leveraging the latest commercial and open-source technologies. This involves getting data from a variety of different sources, getting it into the right format, assuring alignment to target models, and ensuring that data can be made available to downstream consumers.\n You will:\n Code, test, and document new or modified data pipelines that meet functional / non- functional business requirements\n Conduct logical and physical database design\n Expand and grows data platform capabilities to solve new data and analytics problems\n Conduct data analysis, identifying feasible solutions and enhancements to data\nprocessing challenges\n Ensure that data models are consistent with the data architecture (e.g. enti…",
-    "tags": [
-      "Data Science & Analytics",
-      "Senior"
-    ],
-    "jobType": "Full-Time",
-    "postedAt": "2026-12-20T09:15:44.000Z",
-    "scrapedAt": "2026-12-20T16:46:02.268Z"
-  },
-  {
-    "id": "arbeitnow:data-platform-engineer-210583",
-    "externalId": "data-platform-engineer-210583",
-    "source": "arbeitnow",
-    "title": "Data Platform Engineer",
-    "company": "orcristtechnologies",
-    "location": "Unknown",
-    "remote": false,
-    "url": "https://www.arbeitnow.com/jobs/companies/orcristtechnologies/data-platform-engineer-210583",
-    "description": "<div class=\"content-intro\"><p>Orcrist is building a next generation data intelligence platform using cutting-edge technologies. We're handling petabyte-scale data with sub-second queries. Our product is a Kubernetes‑based platform delivered as B2B SaaS or as a self‑hosted on‑prem solution, including air‑gapped deployments. We enable customers across defense, law enforcement, and enterprise to turn mission-critical data into actionable intelligence.</p></div><h3>Rolle</h3>\n<p>Wir suchen erfahrene Data Platform Engineers für ein Projekt im sicherheitskritischen Umfeld. Du verarbeitest große Datenmengen auf einer vorhandenen Plattform und bereitest sie so auf, dass ein Application-Team darauf Anwendungen bauen kann. Du baust, entwickelst weiter und betreibst den Data Layer und machst Daten zuverlässig verarbeitbar, speicherbar und abfragbar. Du arbeitest auf einer vorhandenen Kubernetes-/OpenShift-Basis und verantwortest alles darüber: Datenframeworks, Storage- und Processing-Technologien, Rechte und Rollen, Monitoring und Auditierbarkeit. Technische Entscheidungen triffst du mit eigener fachlicher Einschätzung und lässt sie gerne challengen. Dabei arbeitest du eng mit Software Architects und den Verantwortlichen für Datenmodell und Semantik zusammen. Damit schaffst du die Grundlage, auf der Anwender Daten deutlich schneller und besser nutzen können.<br>Die Stelle ist sehr hands-on und erfordert Eigenverantwortung. Zum Projektstart arbeitest du vor Ort im Raum München. <strong>Voraussetzung für die Mitarbeit ist eine bereits bestehende, gültige Sicherheitsfreigabe auf höchster Stufe.</strong></p>\n<h3><strong>Was du tun wirst</strong></h3>\n<ul>\n<li>Massendaten-Processing, Storage und Retrieval aufbauen und weiterentwickeln; passende Datenframeworks auswählen und einrichten.</li>\n<li>Technologien wie Apache Iceberg und bestehende NiFi-Lösungen bewerten und Best Practices aus verschiedenen Branchen einbringen.</li>\n<li>Datenflüsse und Integrationen gestalten, Batch- und…",
-    "tags": [
-      "Engineering"
-    ],
-    "postedAt": "2026-12-20T00:55:23.000Z",
-    "scrapedAt": "2026-12-20T16:46:02.054Z"
+    "scrapedAt": "2026-12-20T21:02:33.799Z"
   },
   {
     "id": "arbeitnow:senior-data-engineer-villejuif-41668",
@@ -117,23 +66,7 @@
     ],
     "jobType": "Full Time",
     "postedAt": "2026-12-19T21:40:26.000Z",
-    "scrapedAt": "2026-12-20T16:46:02.054Z"
-  },
-  {
-    "id": "arbeitnow:digital-united-ecommerce-sr-analytics-engineer-paris-paris-96483",
-    "externalId": "digital-united-ecommerce-sr-analytics-engineer-paris-paris-96483",
-    "source": "arbeitnow",
-    "title": "Digital United eCommerce - Sr Analytics Engineer (f/m/d)",
-    "company": "Decathlontechnology",
-    "location": "Paris, Paris",
-    "remote": false,
-    "url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/digital-united-ecommerce-sr-analytics-engineer-paris-paris-96483",
-    "description": "<p><strong>Rejoignez les équipes Digital eCommerce United pour façonner la nouvelle génération de notre architecture analytique : des fondations data gouvernées jusqu'à l'analytique agentique.</strong></p>\n<p>Au sein de l'équipe e-Commerce United, nous engageons une transformation majeure de notre écosystème DATA. Notre ambition est claire : sortir de la logique de multiplication des tableaux de bord systématiques pour bâtir un véritable environnement de self-service analytics et préparer le terrain pour des usages Agentic.</p>\n<p>Pour réussir ce virage, nous déployons une stratégie articulée autour d'une Semantic Layer unifiée, garantissant à chaque métier un accès fiable, fluide et cohérent aux indicateurs clés. Vous évoluerez dans un environnement international stimulant, en collaboration étroite avec nos homologues basés en Allemagne, nos équipes Data centrales (propriétaires des collections du datalake) et la Data Governance.</p>\n<h3><strong>Vos missions principales</strong></h3>\n<p>En tant qu'Analytics Engineer, vous occupez une position résolument transverse, à la croisée de l'ingénierie data, de la compréhension fonctionnelle métier et de la visualisation:</p>\n<ol>\n<li><strong> Leadership technique (Delivery &amp; Run)</strong></li>\n</ol>\n<ul>\n<li>\n<ul>\n<li><strong>Refonte &amp; Modélisation Data</strong>: refactorer notre architecture existante pour concevoir des modèles de données robustes, scalables et au bon niveau de granularité pour garantir des exécutions rapides, fiables et à coûts maîtrisés.</li>\n<li><strong>Interopérabilité 1P/3P &amp; Conformité</strong>: bâtir des modèles de données interopérables permettant de basculer de manière fluide d'un modèle 1P (First-Party) à un modèle 3P (Third-Party), tout en intégrant strictement les contraintes réglementaires d'accès, de cloisonnement et de sécurisation des données.</li>\n<li><strong>Gouvernance &amp; Semantic Layer</strong>: co-construire avec la Data Governance les marts gouvernés des KPIs stratégi…",
-    "tags": [
-      "Data"
-    ],
-    "postedAt": "2026-12-19T18:55:28.000Z",
-    "scrapedAt": "2026-12-20T16:46:02.054Z"
+    "scrapedAt": "2026-12-20T21:02:33.693Z"
   },
   {
     "id": "greenhouse:affirm-8228477003",
@@ -149,7 +82,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:05.000Z",
-    "scrapedAt": "2026-12-20T16:46:03.045Z"
+    "scrapedAt": "2026-12-20T21:02:34.315Z"
   },
   {
     "id": "greenhouse:affirm-8228475003",
@@ -165,6 +98,70 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:04.000Z",
-    "scrapedAt": "2026-12-20T16:46:03.045Z"
+    "scrapedAt": "2026-12-20T21:02:34.315Z"
+  },
+  {
+    "id": "greenhouse:lyft-8979257002",
+    "externalId": "lyft:8979257002",
+    "source": "greenhouse",
+    "title": "Data Engineer, Safety & Customer Care",
+    "company": "Lyft",
+    "location": "Mexico City, Mexico",
+    "remote": false,
+    "url": "https://app.careerpuck.com/job-board/lyft/job/8979257002?gh_jid=8979257002",
+    "description": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.\n The Safety and Customer Care (SCC) team at Lyft manages over 1.7 million monthly human and AI interactions and serves as Lyft's primary direct touchpoint with riders and drivers. We handle critical infrastructure that powers both human associates and AI agents to make riders and drivers feel safe and comfortable while riding or driving with Lyft, transforming every support interaction into a moment of genuine connection.\n As a Data Engineer on the SCC team, you will have ownership over the data modeling and pipelines that power SCC’s Associate and AI Agent Platform . Your efforts will be critical to the reliability of our pipelines, execution of third party data integrations, accurate reporting of agents performance, and efficiency improvements that can save millions of dollars / year. You will work cross-functionally to bridge Lyft's business goals with data engineering. Your efforts will allow access to business and user behavior insights, using huge amounts of Lyft data to fuel several teams such as Analytics, Data Science, Engineering, and many others.\n Responsibilities:\n Owner of the core data pipeline, responsible for scaling up data processing flow to meet the rapid data growth at Lyft\n Evolve data model and data schema based on business and engineering needs\n Implement systems tracking data quality and consistency\n Develop tools supporting self-service data pipeline management (ETL)\n SQL and MapReduce job tuning to improve data processing performance\n Write well-crafted, well-tested, readable, maintainable code\n Participate in code reviews to ensure code quality and distribute knowledge\n Collaborate cross-functionally with product, engineering, data science, and marketing teams to understand business problems and align on prioritization and solutions\n Experience:\n Bachelor's degree in Compu…",
+    "tags": [
+      "SCC Tech"
+    ],
+    "postedAt": "2026-12-11T00:13:07.000Z",
+    "scrapedAt": "2026-12-20T21:02:34.315Z"
+  },
+  {
+    "id": "greenhouse:coinbase-8447396",
+    "externalId": "coinbase:8447396",
+    "source": "greenhouse",
+    "title": "Data Analytics Engineer",
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "remote": true,
+    "url": "https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396",
+    "description": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.\n Join the Governance & Analytics team within IT as a Data Analytics Engineer and help build the governed data layer that EE & IT leadership uses to make decisions. The team ingests source data, models it into tested and version-controlled Snowflake tables, and exposes it through BI tools so every number in a leadership forum can be traced, tested, and trusted. You'll build and maintain the pipelines and models behind those numbers for assigned business domains.\n What you'll do:\n Build and maintain ETL/ELT pipelines in dbt and Airflow that load source system data into Snowflake with tested, reliable, and timely delivery.\n Design modular, reusable data models (star and snowflake schemas) for assigned business domains that serve as the single source of truth for downstream teams.\n Strengthen data quality by writing tests, monitoring checks, and documentation, and by resolving pipeline failures and data issues at their source.\n Partner with Engineering, Product, and analyst stakeholders to identify data gaps, clarify requirements, and deliver data products that support ad hoc analysis and business metrics.\n Support dashboards and visualization layers in tools like Hex, Looker, or Tableau by preparing and validating the datasets behind them.\n Develop reusable Pytho…",
+    "tags": [
+      "Enterprise Applications"
+    ],
+    "postedAt": "2026-12-08T20:58:56.000Z",
+    "scrapedAt": "2026-12-20T21:02:34.315Z"
+  },
+  {
+    "id": "greenhouse:reddit-8444915",
+    "externalId": "reddit:8444915",
+    "source": "greenhouse",
+    "title": "Staff People Analytics Engineer",
+    "company": "Reddit",
+    "location": "Remote - United States",
+    "remote": true,
+    "url": "https://job-boards.greenhouse.io/reddit/jobs/8444915",
+    "description": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com .\n Location: Remote - United States\n We are looking for a People Analytics Engineer to own the People Data pipeline end to end within Reddit’s People and Culture Platform and Data Team. You will set the technical strategy and architectural direction for our People Data foundation and personally design, build, and operate the data warehouse schemas, pipelines, integrations, and data models that bring it to life including workflow orchestration and data access controls.\n Your work will empower People and Culture teams to shape data-informed strategy, build and evaluate impactful programs, and operate more efficiently. From building trusted workforce metrics to enabling future AI-supported capabilities for the People team and the business, you will help transform how Reddit uses People Data to make decisions and get work done. This is an opportunity to co-build the future of People Data at Reddit, with meaningful ownership of both the technical foundation and the capabilities it makes possible.\n Working at the intersection of People Analytics and Data Science, People Systems, and Data Engineering, you will connect our data foundation to the workforce questions that matter most. In partnership with analytics stakeholders, you will also define and build metrics, develop dashboards, and translate complex business needs into analytical tools.\n Responsibilities:\n Own the end-to-end People Data architecture and technical roadmap, anticipating growth in data volume, source systems, and analytical needs. Assess and communicate trad…",
+    "tags": [
+      "People & Culture"
+    ],
+    "postedAt": "2026-12-08T20:11:28.000Z",
+    "scrapedAt": "2026-12-20T21:02:34.315Z"
+  },
+  {
+    "id": "greenhouse:lyft-8971624002",
+    "externalId": "lyft:8971624002",
+    "source": "greenhouse",
+    "title": "Data Engineer - Corporate Data, Analytics & AI",
+    "company": "Lyft",
+    "location": "Toronto, Canada",
+    "remote": false,
+    "url": "https://app.careerpuck.com/job-board/lyft/job/8971624002?gh_jid=8971624002",
+    "description": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.\n We believe that our data is one of our greatest assets, and the insights we derive from it are crucial to our success. The Corporate Data and Analytics team’s mission is to enable trusted Analytics, Data Science, and AI for all Corporate functions, including Finance, Marketing, People, and Enterprise.\n As a Data Engineer , you will be responsible for independently owning and delivering features and small projects that support our team's goals. You will own key components of our data systems, ensuring they are reliable, scalable, and well-maintained.\n What You’ll Do\n Feature and Project Ownership\n Independently own and deliver features and small projects on data engineering, from design to deployment, that advance the team's goals.\n Take responsibility for the development, operation, and maintenance of specific components within our data ecosystem.\n Engineering & Operational Excellence\n Contribute to investments that improve code quality, reduce technical debt, and modernize our technology stack.\n Write reliable, performant, and scalable code.\n Ensure comprehensive testing for your features, including unit and end-to-end tests.\n Monitor the stability of your deployed code, proactively identifying and fixing bugs.\n Contribute to the team's operational responsibilities, including on-call rotations and SEV handling, and propose improvements to processes.\n Develop and optimize DAGs for reliability, performance, and maintainability using Apache Airflow 2.0 and Astronomer.\n Planning & Collaboration\n Accurately evaluate and estimate the effort for assigned tasks and features.\n Participate in roadmapping discussions and provide valuable feedback.\n Write clear technical documentation and runbooks for your work.\n Lead with support as needed in code reviews, post-mortems, and planning discussions.\n Collaborate…",
+    "tags": [
+      "Corporate Engineering & IT"
+    ],
+    "postedAt": "2026-12-04T15:26:20.000Z",
+    "scrapedAt": "2026-12-20T21:02:34.315Z"
   }
 ]
