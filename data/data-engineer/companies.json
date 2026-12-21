@@ -196,6 +196,24 @@
     ]
   },
   {
+    "company": "MARGO",
+    "jobCount": 2,
+    "sources": [
+      "arbeitnow"
+    ],
+    "locations": [
+      "Paris"
+    ],
+    "sampleTitles": [
+      "Senior Data Engineer | Practice Data & Architecture",
+      "Data Engineer | Practice Data & Architecture"
+    ],
+    "officialUrls": [
+      "https://www.arbeitnow.fr/jobs/companies/margo/senior-data-engineer-practice-data-architecture-paris-247889",
+      "https://www.arbeitnow.fr/jobs/companies/margo/data-engineer-practice-data-architecture-paris-418174"
+    ]
+  },
+  {
     "company": "Reddit",
     "jobCount": 2,
     "sources": [
@@ -230,19 +248,35 @@
     ]
   },
   {
-    "company": "Databricks",
+    "company": "Insify",
+    "jobCount": 1,
+    "sources": [
+      "arbeitnow"
+    ],
+    "locations": [
+      "Amsterdam"
+    ],
+    "sampleTitles": [
+      "Data Engineering & Analytics Manager"
+    ],
+    "officialUrls": [
+      "https://www.arbeitnow.nl/jobs/companies/insify/data-engineering-analytics-manager-amsterdam-370873"
+    ]
+  },
+  {
+    "company": "Lingaro",
     "jobCount": 1,
     "sources": [
       "jobicy"
     ],
     "locations": [
-      "UAE"
+      "Poland"
     ],
     "sampleTitles": [
-      "Sr. Specialist Solutions Architect - Data Engineering & Warehousing UAE"
+      "Data Engineering Tech Lead - freelance"
     ],
     "officialUrls": [
-      "https://jobicy.com/jobs/170147-sr-specialist-solutions-architect-data-engineering-warehousing-uae"
+      "https://jobicy.com/jobs/170268-data-engineering-tech-lead-freelance"
     ]
   },
   {
@@ -310,6 +344,22 @@
     ]
   },
   {
+    "company": "Solace",
+    "jobCount": 1,
+    "sources": [
+      "jobicy"
+    ],
+    "locations": [
+      "USA"
+    ],
+    "sampleTitles": [
+      "Data Engineer"
+    ],
+    "officialUrls": [
+      "https://jobicy.com/jobs/170303-data-engineer-9"
+    ]
+  },
+  {
     "company": "Stripe",
     "jobCount": 1,
     "sources": [
@@ -339,38 +389,6 @@
     ],
     "officialUrls": [
       "https://job-boards.greenhouse.io/twilio/jobs/8393933"
-    ]
-  },
-  {
-    "company": "Ultratendency",
-    "jobCount": 1,
-    "sources": [
-      "arbeitnow"
-    ],
-    "locations": [
-      "Magdeburg, Saxony-Anhalt"
-    ],
-    "sampleTitles": [
-      "Data Engineer (m/f/*)"
-    ],
-    "officialUrls": [
-      "https://www.arbeitnow.com/jobs/companies/ultratendency/data-engineer-m-f-magdeburg-saxony-anhalt-384250"
-    ]
-  },
-  {
-    "company": "Workday",
-    "jobCount": 1,
-    "sources": [
-      "workday"
-    ],
-    "locations": [
-      "2 Locations"
-    ],
-    "sampleTitles": [
-      "Senior Cybersecurity Data Engineer - Data Platform & Lakehouse SME"
-    ],
-    "officialUrls": [
-      "https://workday.wd5.myworkdayjobs.com/Workday/job/USAVAReston/Senior-Cybersecurity-Data-Engineer---Data-Platform---Lakehouse-SME_JR-0107830"
     ]
   }
 ]

@@ -1,38 +1,95 @@
 [
   {
-    "id": "arbeitnow:data-engineer-m-f-magdeburg-saxony-anhalt-384250",
-    "externalId": "data-engineer-m-f-magdeburg-saxony-anhalt-384250",
-    "source": "arbeitnow",
-    "title": "Data Engineer (m/f/*)",
-    "company": "Ultratendency",
-    "location": "Magdeburg, Saxony-Anhalt",
-    "remote": false,
-    "url": "https://www.arbeitnow.com/jobs/companies/ultratendency/data-engineer-m-f-magdeburg-saxony-anhalt-384250",
-    "description": "<p><span data-contrast=\"auto\">Ultra Tendency is a global Data &amp; AI consultancy with teams across Europe, Asia, and the Americas. As we continue to expand our presence across Europe, we are looking for a (</span><strong><span data-contrast=\"auto\">Senior) Data Engineer</span></strong><span data-contrast=\"auto\">&nbsp;to join our growing team and contribute to the development of scalable data platforms for international clients.</span><span data-ccp-props=\"{\"134233117\":false,\"134233118\":false,\"335559738\":240,\"335559739\":240}\">&nbsp;</span></p>\n<p><span data-contrast=\"auto\">In this role, you will work closely with data engineers, data scientists, architects, and business stakeholders to design and implement robust data solutions using modern cloud and data technologies.</span><span data-ccp-props=\"{\"134233117\":false,\"134233118\":false,\"335559738\":240,\"335559739\":240}\">&nbsp;</span></p>\n<p><span data-contrast=\"auto\">We offer a competitive compensation package aligned with German market standards, based on experience, location, and qualifications.</span><span data-ccp-props=\"{\"134233117\":false,\"134233118\":false,\"335559738\":240,\"335559739\":240}\">&nbsp;</span></p>\n<p><span data-ccp-props=\"{}\">&nbsp;</span></p>\n<p><strong><span data-contrast=\"none\"><span data-ccp-parastyle=\"heading 2\">Your Responsibilities</span></span></strong><span data-ccp-props=\"{\"134233117\":false,\"134233118\":false,\"134245418\":true,\"134245529\":true,\"335559738\":299,\"335559739\":299}\">&nbsp;</span></p>\n<ul>\n<li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"1\" data-list-defn-props=\"{\"335552541\":1,\"335559685\":720,\"335559991\":360,\"469769226\":\"Symbol\",\"469769242\":[8226],\"469777803\":\"left\",\"469777804\":\"\",\"469777815\":\"hybridMultilevel\"}\" data-aria-posinset=\"1\" data-aria-level=\"1\"><span data-contrast=\"auto\">Design, implement, and maintain scalable data pipelines on the Databricks Lakehouse Platform using technologies such as Apache Spark and Delta Lake.</span><span data-ccp-props=\"{\"134233117\":false,\"1342…",
-    "tags": [
-      "Engineering"
-    ],
-    "postedAt": "2026-12-20T12:55:20.000Z",
-    "scrapedAt": "2026-12-21T03:48:51.064Z"
-  },
-  {
-    "id": "jobicy:170147",
-    "externalId": "170147",
+    "id": "jobicy:170303",
+    "externalId": "170303",
     "source": "jobicy",
-    "title": "Sr. Specialist Solutions Architect - Data Engineering & Warehousing UAE",
-    "company": "Databricks",
-    "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2021/12/4e3f864ba9cf3c62d471e1c62414d098.jpg",
-    "location": "UAE",
+    "title": "Data Engineer",
+    "company": "Solace",
+    "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/4e37a66b-221.png",
+    "location": "USA",
     "remote": true,
-    "url": "https://jobicy.com/jobs/170147-sr-specialist-solutions-architect-data-engineering-warehousing-uae",
-    "description": "FEQ427R551\n Sr. Specialist Solutions Architect - Data Engineering & Warehousing UAE\n As a Data Engineering and Warehousing Specialist Solutions Architect (SSA), you will lead the advanced technical strategy for your customers — owning complex architecture discussions, driving platform adoption, and serving as a trusted advisor to customer technical leads and architects. You combine deep technical expertise with strategic thinking to position Databricks as the foundation of your customers’ data and AI strategy. You are further developing a technical specialization and are recognized within the Field Engineering team for depth in the specific domain.\n This position can be remote.\n The Impact You Will Have\n Own the end-to-end technical strategy for your accounts, from discovery through production deployment and consumption growth\n Lead complex architecture discussions — designing scalable, production-grade solutions spanning data engineering and real-time analytics\n Serve as a trusted technical advisor to customer architects, engineering leads, and Directors\n Drive technical wins in competitive scenarios by demonstrating Databricks’ differentiation through custom-built solutions\n Develop and declare an emerging technical specialization (archetype) — becoming a go-to resource for your team in that domain\n Orchestrate cross-functional resources (DSAs, SAs, Partners) to deliver comprehensive solutions for complex customer needs\n Influence product direction by providing structured feedback on customer requirements and competitive gaps\n What We Look For\n 6+ years in solutions architecture, technical pre-sales, or a senior hands-on technical role in the following areas:\n Data and Software Engineering: Deep hands-on experience with Apache Spark™ ecosystem (Spark Core, Spark SQL, Spark Streaming), message queues (e.g., Kafka), batch ingestion, performance tuning, and troubleshooting complex Spark workloads\n Data Applications Engineering: Experience building or supporting data…",
+    "url": "https://jobicy.com/jobs/170303-data-engineer-9",
+    "description": "About Solace\n Healthcare in the U.S. is fundamentally broken. The system is so complex that 88% of U.S. adults do not have the health literacy necessary to navigate it without help. Solace cuts through the red tape of healthcare by pairing patients with expert advocates and giving them the tools to make better decisions—and get better outcomes.\n We're a Series C startup, founded in 2022 and backed by Inspired Capital, Craft Ventures, Torch Capital, Menlo Ventures, Signalfire, and IVP. Our U.S. based team is lean, mission-driven, and growing quickly.\n Solace isn't a place to coast. We're here to redefine healthcare—and that demands urgency, precision, and heart. If you're looking to stretch yourself, sharpen your edge, and do the best work of your life alongside a team that cares deeply, you're in the right place. We’re intense, and we like it that way.\n Read more in our Bloomberg funding announcement here .\n About the Role\n At Solace, we are building the data foundation that will power patient outcomes. We are a small but growing team where everyone wears many hats and moves fast. We are looking for a Data Engineer who loves solving hard problems with clean, maintainable code and thrives in this high-growth startup environment.\n In this role, you will architect the infrastructure that allows us to scale. You will be a core builder of our data platform, establishing the frameworks, standards, and best practices that will define our engineering culture for years to come. From raw data ingestion to complex modeling, your work will ensure that our data is not just available, but trusted, reliable, and ready for action. You'll also help own the FastAPI data API that puts that data to work inside our application, powering data-driven decisions for our users.\n What You’ll Do\n Architect Robust Pipelines: Design, build, and optimize scalable data pipelines using Airflow, Python, dbt, and Snowflake. You will replace brittle manual processes with resilient, automated workflow…",
     "tags": [
-      "Sales",
-      "Director"
+      "Data Science & Analytics",
+      "Any"
     ],
     "jobType": "Full-Time",
-    "postedAt": "2026-12-20T09:17:19.000Z",
-    "scrapedAt": "2026-12-21T03:48:51.280Z"
+    "postedAt": "2026-12-21T10:50:21.000Z",
+    "scrapedAt": "2026-12-21T14:06:56.298Z"
+  },
+  {
+    "id": "jobicy:170268",
+    "externalId": "170268",
+    "source": "jobicy",
+    "title": "Data Engineering Tech Lead - freelance",
+    "company": "Lingaro",
+    "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/12/0aa4249a7e47-221.webp",
+    "location": "Poland",
+    "remote": true,
+    "url": "https://jobicy.com/jobs/170268-data-engineering-tech-lead-freelance",
+    "description": "Growth through diversity, equity, and inclusion. As an ethical business, we do what is right — including ensuring equal opportunities and fostering a safe, respectful workplace for each of us. We believe diversity fuels both personal and business growth. We're committed to building an inclusive community where all our people thrive regardless of their backgrounds, identities, or other personal characteristics.\n Freelance Cooperation – What Does It Mean?\n Open-ended freelance agreement. An active sole proprietorship (B2B) is required throughout the duration of the agreement.\n Part-time engagement. Work up to 50% of full-time workload, depending on current project needs.\n Flexibility that fits your schedule. We’ll reach out whenever a suitable project opportunity comes up. If you’re available and interested, you can choose to join the project. If the timing isn’t right, you’re always free to decline without terminating the agreement.\n No need to worry about the equipment. Freelancers typically work using equipment provided by us. Depending on the project, you may receive access to a virtual machine instead.\n Tasks\n Provide leadership and guidance to the data engineering team, including mentoring, coaching, and fostering a collaborative work environment. Set clear goals, assign tasks, and manage resources to ensure successful project delivery. Work closely with developers to support them and improve data engineering processes.\n Support team members with troubleshooting and resolving complex technical issues and challenges.\n Provide technical expertise and direction in data engineering, guiding the team in selecting appropriate tools, technologies, and methodologies. Stay updated with the latest advancements in data engineering and ensure the team follows best practices and industry standards.\n Collaborate with stakeholders to understand project requirements, define scope, and create project plans.\n Support project managers to ensure that projects are executed effectiv…",
+    "tags": [
+      "Data Science & Analytics",
+      "Senior"
+    ],
+    "jobType": "Contract",
+    "postedAt": "2026-12-21T10:43:19.000Z",
+    "scrapedAt": "2026-12-21T14:06:56.298Z"
+  },
+  {
+    "id": "arbeitnow:senior-data-engineer-practice-data-architecture-paris-247889",
+    "externalId": "senior-data-engineer-practice-data-architecture-paris-247889",
+    "source": "arbeitnow",
+    "title": "Senior Data Engineer | Practice Data & Architecture",
+    "company": "MARGO",
+    "location": "Paris",
+    "remote": false,
+    "url": "https://www.arbeitnow.fr/jobs/companies/margo/senior-data-engineer-practice-data-architecture-paris-247889",
+    "description": "Chez MARGO, nos consultants travaillent sur ce qui compte vraiment : des projets complexes qui allient challenge intellectuel et impact business réel.\n C’est pourquoi nous accompagnons les plus grands acteurs de la finance, de l’industrie et de la tech sur leurs projets les plus stratégiques en Data Science, Machine Learning et Intelligence Artificielle.\n Vos missions\n Nous recherchons un Senior Data Engineer pour participer à la construction d’une plateforme Data développée from scratch, destinée à des équipes travaillant sur des problématiques de recherche et de calcul intensif.\n L’objectif de cette plateforme est de gérer l’ensemble du cycle de vie des données : ingestion, traitements distribués, backtesting à grande échelle et mise à disposition des données pour des usages de recherche et de production.\n L’un des enjeux techniques majeurs du projet concerne le calcul distribué et l’intégration de Spark au cœur de l’architecture de la plateforme.\n Dans ce contexte, vous interviendrez notamment sur :\n le développement des composants de calcul distribué,\n la conception et l’optimisation de pipelines de données à forte volumétrie,\n les problématiques de performance et de scalabilité liées aux traitements massifs,\n l’évolution de l’architecture Data,\n la qualité et la maintenabilité du code Python utilisé en production.\n Pourquoi rejoindre la practice ?\n Vous rejoindrez une practice en pleine construction, portée par une forte ambition technologique autour des infrastructures cloud, des plateformes data et des systèmes distribués.\n L’objectif n’est pas simplement d’accompagner des projets, mais de construire une communauté d’ingénieurs capables d’intervenir sur des sujets techniques exigeants : architecture cloud, calcul distribué, plateformes data, performance et scalabilité.\n Vous évoluerez dans un environnement où l’autonomie, la profondeur technique et la capacité à prendre des responsabilités sont valorisées dès le départ.\n Profil recherché\n Vous maîtrisez Pyth…",
+    "tags": [
+      "Cloud Transformation",
+      "Permanent contract"
+    ],
+    "jobType": "Permanent contract",
+    "postedAt": "2026-12-21T03:27:08.000Z",
+    "scrapedAt": "2026-12-21T14:06:56.015Z"
+  },
+  {
+    "id": "arbeitnow:data-engineer-practice-data-architecture-paris-418174",
+    "externalId": "data-engineer-practice-data-architecture-paris-418174",
+    "source": "arbeitnow",
+    "title": "Data Engineer | Practice Data & Architecture",
+    "company": "MARGO",
+    "location": "Paris",
+    "remote": false,
+    "url": "https://www.arbeitnow.fr/jobs/companies/margo/data-engineer-practice-data-architecture-paris-418174",
+    "description": "QUI SOMMES NOUS?\n Chez MARGO, nos consultants travaillent sur ce qui compte vraiment : des projets complexes qui allient challenge intellectuel et impact business réel.\n C’est pourquoi nous accompagnons les plus grands acteurs de la finance, de l’industrie et de la tech sur leurs projets les plus stratégiques en Data Science, Machine Learning et Intelligence Artificielle.\n POURQUOI REJOINDRE LA PRACTICE CT?\n Vous évoluerez au sein d’une équipe encadrée par un Practice Manager CT chez MARGO, également en mission chez un de nos clients.\n Travailler à ses côtés, c’est intégrer une équipe d’experts passionnés, être challengé sur le plan technique et méthodologique, et contribuer à des projets à fort impact pour les clients.\n VOS MISSIONS ?\n Nous recherchons actuellement un Data Engineer pour intervenir chez un de nos clients du secteur de l’énergie au sein d’un pôle data transverse. Le périmètre couvre l’ensemble des use cases émanant des différents métiers (trading, data, RH, etc).\n Son rôle est de fournir les briques IT et Data fondamentales qui servent à l’ensemble des équipes.\n Concrètement, l’équipe recrute des Data Engineers et profils Data capables d’intervenir sur ces projets transverses à fort impact.\n Principales missions :\n - Accompagnement des autres équipes dans leurs projets data/IA\n - Interventions transversales pour accélérer et industrialiser les use cases\n - Déploiement et mise en production de projets data/IA\n - Travailler sur des technologies modernes et monter en compétences sur le cloud AWS\n - Impact direct sur des sujets concrets tels que la transition énergétique, le mix énergétique, l’écologie, des sujets qui ont du “ sens “\n - Haut niveau des collaborateurs (séniorité élevée)\n - Enjeux d’optimisation continue\n - Grosse volumétrie de données et variété de données\n - Participation à un virage DATA\n PROFIL RECHERCHE ?\n Nous cherchons des ingénieurs et data engineers exigeants, passionnés par la tech et souhaitant évoluer dans des environnements c…",
+    "tags": [
+      "Data & Architecture",
+      "Permanent contract"
+    ],
+    "jobType": "Permanent contract",
+    "postedAt": "2026-12-21T03:27:08.000Z",
+    "scrapedAt": "2026-12-21T14:06:56.015Z"
+  },
+  {
+    "id": "arbeitnow:data-engineering-analytics-manager-amsterdam-370873",
+    "externalId": "data-engineering-analytics-manager-amsterdam-370873",
+    "source": "arbeitnow",
+    "title": "Data Engineering & Analytics Manager",
+    "company": "Insify",
+    "location": "Amsterdam",
+    "remote": false,
+    "url": "https://www.arbeitnow.nl/jobs/companies/insify/data-engineering-analytics-manager-amsterdam-370873",
+    "description": "Insurance is a numbers business, and most of those numbers are harder to trust than they look. You would lead the team that defines the numbers Insify runs on, from the event a customer fires on our website to the report a risk carrier audits months later.\n About the Role\n You would lead our Data & Analytics team of 3-4 engineers end to end: ingestion, the warehouse and its models, the metric layer, and the analysis and reporting built on top of it. It is a small team with a big surface, so there is nowhere to hide and nothing you can't reach.\n We are deliberately not splitting data engineering from analytics. At our size the hard problems sit in the handover between the two, and we want one person who enjoys that whole puzzle.\n The team serves four groups with genuinely different needs. Growth wants hourly to daily signals and can live with approximately right. Carrier reporting and corporate finance are calendar-locked and need numbers that reconcile and survive an audit months later. Actuarial needs depth and lineage over speed. Prioritising here is arbitration between things that fail in different ways, and the arbitration is yours.\n It's a hands-on role. You can open the warehouse and read the models, you review a new data model before it ships, and your team trusts your technical judgement because you still use it. The job is still the team: its own game, its communication, and each person in it. When something slips, hands-on work is the first thing that yields.\n What you'll be doing\n Leading a team of 3-4 data engineers and analysts end to end: what it builds, how it runs in production, and who you hire and grow to get there\n Running discovery with the teams we serve: understanding what they need from data, and bringing the platform and datasets that enable them\n Owning the trade-offs between Growth, carrier reporting, finance and actuarial: deciding what the team works on, driving alignment with key partners across other teams, and saying no when the answe…",
+    "tags": [
+      "Tech",
+      "Full-time"
+    ],
+    "jobType": "Full-time",
+    "postedAt": "2026-12-21T03:27:07.000Z",
+    "scrapedAt": "2026-12-21T14:06:56.015Z"
   },
   {
     "id": "greenhouse:affirm-8228477003",
@@ -48,7 +105,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:05.000Z",
-    "scrapedAt": "2026-12-21T03:48:51.839Z"
+    "scrapedAt": "2026-12-21T14:06:56.844Z"
   },
   {
     "id": "greenhouse:affirm-8228475003",
@@ -64,7 +121,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:04.000Z",
-    "scrapedAt": "2026-12-21T03:48:51.839Z"
+    "scrapedAt": "2026-12-21T14:06:56.844Z"
   },
   {
     "id": "greenhouse:lyft-8979257002",
@@ -80,7 +137,7 @@
       "SCC Tech"
     ],
     "postedAt": "2026-12-11T00:13:07.000Z",
-    "scrapedAt": "2026-12-21T03:48:51.839Z"
+    "scrapedAt": "2026-12-21T14:06:56.844Z"
   },
   {
     "id": "greenhouse:coinbase-8447396",
@@ -96,7 +153,7 @@
       "Enterprise Applications"
     ],
     "postedAt": "2026-12-08T20:58:56.000Z",
-    "scrapedAt": "2026-12-21T03:48:51.839Z"
+    "scrapedAt": "2026-12-21T14:06:56.844Z"
   },
   {
     "id": "greenhouse:reddit-8444915",
@@ -112,7 +169,7 @@
       "People & Culture"
     ],
     "postedAt": "2026-12-08T20:11:28.000Z",
-    "scrapedAt": "2026-12-21T03:48:51.839Z"
+    "scrapedAt": "2026-12-21T14:06:56.844Z"
   },
   {
     "id": "greenhouse:lyft-8971624002",
@@ -128,7 +185,7 @@
       "Corporate Engineering & IT"
     ],
     "postedAt": "2026-12-04T15:26:20.000Z",
-    "scrapedAt": "2026-12-21T03:48:51.839Z"
+    "scrapedAt": "2026-12-21T14:06:56.844Z"
   },
   {
     "id": "greenhouse:twilio-8393933",
@@ -144,7 +201,7 @@
       "Engineering"
     ],
     "postedAt": "2026-11-26T07:20:26.000Z",
-    "scrapedAt": "2026-12-21T03:48:51.839Z"
+    "scrapedAt": "2026-12-21T14:06:56.844Z"
   },
   {
     "id": "greenhouse:discord-8942144002",
@@ -160,7 +217,7 @@
       "Data Science & Engineering"
     ],
     "postedAt": "2026-11-26T01:13:44.000Z",
-    "scrapedAt": "2026-12-21T03:48:51.839Z"
+    "scrapedAt": "2026-12-21T14:06:56.844Z"
   },
   {
     "id": "greenhouse:cloudflare-8395358",
@@ -176,7 +233,7 @@
       "Security"
     ],
     "postedAt": "2026-11-17T21:48:13.000Z",
-    "scrapedAt": "2026-12-21T03:48:51.839Z"
+    "scrapedAt": "2026-12-21T14:06:56.844Z"
   },
   {
     "id": "greenhouse:block-5485151008",
@@ -192,7 +249,7 @@
       "20254 GTM Strat and Ops"
     ],
     "postedAt": "2026-11-17T15:46:55.000Z",
-    "scrapedAt": "2026-12-21T03:48:51.839Z"
+    "scrapedAt": "2026-12-21T14:06:56.844Z"
   },
   {
     "id": "greenhouse:block-5473605008",
@@ -208,7 +265,7 @@
       "30403 Foundational - Guidance - Corporate Finance & Strategy"
     ],
     "postedAt": "2026-11-12T21:53:17.000Z",
-    "scrapedAt": "2026-12-21T03:48:51.839Z"
+    "scrapedAt": "2026-12-21T14:06:56.844Z"
   },
   {
     "id": "greenhouse:lyft-8931413002",
@@ -224,7 +281,7 @@
       "Lyft Ads"
     ],
     "postedAt": "2026-11-10T15:58:08.000Z",
-    "scrapedAt": "2026-12-21T03:48:51.839Z"
+    "scrapedAt": "2026-12-21T14:06:56.844Z"
   },
   {
     "id": "ashby:notion-73a71747-28d3-4dda-a718-77336056e687",
@@ -242,7 +299,7 @@
     ],
     "jobType": "FullTime",
     "postedAt": "2026-10-28T18:42:47.956Z",
-    "scrapedAt": "2026-12-21T03:49:50.496Z"
+    "scrapedAt": "2026-12-21T14:08:10.152Z"
   },
   {
     "id": "greenhouse:anthropic-5462966008",
@@ -258,7 +315,7 @@
       "Security"
     ],
     "postedAt": "2026-10-26T22:47:43.000Z",
-    "scrapedAt": "2026-12-21T03:48:51.839Z"
+    "scrapedAt": "2026-12-21T14:06:56.844Z"
   },
   {
     "id": "greenhouse:pinterest-8162539",
@@ -274,7 +331,7 @@
       "Infrastructure and SRE"
     ],
     "postedAt": "2026-10-19T18:20:35.000Z",
-    "scrapedAt": "2026-12-21T03:48:51.839Z"
+    "scrapedAt": "2026-12-21T14:06:56.844Z"
   },
   {
     "id": "greenhouse:reddit-8282760",
@@ -290,7 +347,7 @@
       "Data Science"
     ],
     "postedAt": "2026-10-14T22:03:16.000Z",
-    "scrapedAt": "2026-12-21T03:48:51.839Z"
+    "scrapedAt": "2026-12-21T14:06:56.844Z"
   },
   {
     "id": "greenhouse:block-5442647008",
@@ -306,7 +363,7 @@
       "10418 Engineering - Data & Data Science"
     ],
     "postedAt": "2026-10-08T21:28:47.000Z",
-    "scrapedAt": "2026-12-21T03:48:51.839Z"
+    "scrapedAt": "2026-12-21T14:06:56.844Z"
   },
   {
     "id": "greenhouse:block-5434325008",
@@ -322,7 +379,7 @@
       "10410 Engineering - Developer Experience"
     ],
     "postedAt": "2026-09-24T17:40:25.000Z",
-    "scrapedAt": "2026-12-21T03:48:51.839Z"
+    "scrapedAt": "2026-12-21T14:06:56.844Z"
   },
   {
     "id": "greenhouse:pinterest-8209014",
@@ -338,7 +395,7 @@
       "Oversight Engineering"
     ],
     "postedAt": "2026-09-23T18:04:05.000Z",
-    "scrapedAt": "2026-12-21T03:48:51.839Z"
+    "scrapedAt": "2026-12-21T14:06:56.844Z"
   },
   {
     "id": "greenhouse:pinterest-8213988",
@@ -354,7 +411,7 @@
       "Consumer Engineering"
     ],
     "postedAt": "2026-09-19T00:32:32.000Z",
-    "scrapedAt": "2026-12-21T03:48:51.839Z"
+    "scrapedAt": "2026-12-21T14:06:56.844Z"
   },
   {
     "id": "greenhouse:block-5424561008",
@@ -370,7 +427,7 @@
       "10410 Engineering - Developer Experience"
     ],
     "postedAt": "2026-09-17T16:08:50.000Z",
-    "scrapedAt": "2026-12-21T03:48:51.839Z"
+    "scrapedAt": "2026-12-21T14:06:56.844Z"
   },
   {
     "id": "greenhouse:coinbase-8175471",
@@ -386,7 +443,7 @@
       "Internships & Emerging Talent Positions"
     ],
     "postedAt": "2026-09-08T22:20:56.000Z",
-    "scrapedAt": "2026-12-21T03:48:51.839Z"
+    "scrapedAt": "2026-12-21T14:06:56.844Z"
   },
   {
     "id": "greenhouse:coinbase-8180833",
@@ -402,7 +459,7 @@
       "Engineering - Data"
     ],
     "postedAt": "2026-09-04T21:31:02.000Z",
-    "scrapedAt": "2026-12-21T03:48:51.839Z"
+    "scrapedAt": "2026-12-21T14:06:56.844Z"
   },
   {
     "id": "greenhouse:coinbase-8144836",
@@ -418,7 +475,7 @@
       "Engineering"
     ],
     "postedAt": "2026-08-20T21:05:21.000Z",
-    "scrapedAt": "2026-12-21T03:48:51.839Z"
+    "scrapedAt": "2026-12-21T14:06:56.844Z"
   },
   {
     "id": "greenhouse:discord-8691572002",
@@ -434,7 +491,7 @@
       "Data Science & Engineering"
     ],
     "postedAt": "2026-08-10T17:56:48.000Z",
-    "scrapedAt": "2026-12-21T03:48:51.839Z"
+    "scrapedAt": "2026-12-21T14:06:56.844Z"
   },
   {
     "id": "greenhouse:stripe-8112043",
@@ -450,7 +507,7 @@
       "8122 Data Foundations"
     ],
     "postedAt": "2026-08-06T14:27:44.000Z",
-    "scrapedAt": "2026-12-21T03:48:51.839Z"
+    "scrapedAt": "2026-12-21T14:06:56.844Z"
   },
   {
     "id": "greenhouse:lyft-8662205002",
@@ -466,7 +523,7 @@
       "SCC Tech"
     ],
     "postedAt": "2026-08-06T00:02:08.000Z",
-    "scrapedAt": "2026-12-21T03:48:51.839Z"
+    "scrapedAt": "2026-12-21T14:06:56.844Z"
   },
   {
     "id": "greenhouse:coinbase-8082199",
@@ -482,7 +539,7 @@
       "Engineering - Backend"
     ],
     "postedAt": "2026-07-24T19:33:43.000Z",
-    "scrapedAt": "2026-12-21T03:48:51.839Z"
+    "scrapedAt": "2026-12-21T14:06:56.844Z"
   },
   {
     "id": "greenhouse:cloudflare-8055118",
@@ -498,7 +555,7 @@
       "Business Intelligence"
     ],
     "postedAt": "2026-07-14T14:54:05.000Z",
-    "scrapedAt": "2026-12-21T03:48:51.839Z"
+    "scrapedAt": "2026-12-21T14:06:56.844Z"
   },
   {
     "id": "greenhouse:scaleai-4713597005",
@@ -514,7 +571,7 @@
       "Data, Technology & Systems"
     ],
     "postedAt": "2026-07-11T02:29:10.000Z",
-    "scrapedAt": "2026-12-21T03:48:51.839Z"
+    "scrapedAt": "2026-12-21T14:06:56.844Z"
   },
   {
     "id": "greenhouse:robinhood-5616144",
@@ -530,7 +587,7 @@
       "ENG Data Science"
     ],
     "postedAt": "2024-01-23T00:26:13.000Z",
-    "scrapedAt": "2026-12-21T03:48:51.839Z"
+    "scrapedAt": "2026-12-21T14:06:56.844Z"
   },
   {
     "id": "workday:salesforce-JR363793",
@@ -544,7 +601,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-21T03:48:59.004Z"
+    "scrapedAt": "2026-12-21T14:07:04.194Z"
   },
   {
     "id": "workday:salesforce-JR370149",
@@ -558,7 +615,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-21T03:48:59.004Z"
+    "scrapedAt": "2026-12-21T14:07:04.194Z"
   },
   {
     "id": "workday:salesforce-JR368706",
@@ -572,7 +629,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-21T03:48:59.004Z"
+    "scrapedAt": "2026-12-21T14:07:04.194Z"
   },
   {
     "id": "workday:salesforce-JR368702",
@@ -586,23 +643,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-21T03:48:59.004Z"
-  },
-  {
-    "id": "workday:workday-JR-0107830",
-    "externalId": "workday:JR-0107830",
-    "source": "workday",
-    "title": "Senior Cybersecurity Data Engineer - Data Platform & Lakehouse SME",
-    "company": "Workday",
-    "location": "2 Locations",
-    "remote": false,
-    "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/USAVAReston/Senior-Cybersecurity-Data-Engineer---Data-Platform---Lakehouse-SME_JR-0107830",
-    "description": "",
-    "tags": [
-      "Flex"
-    ],
-    "postedAt": null,
-    "scrapedAt": "2026-12-21T03:49:10.346Z"
+    "scrapedAt": "2026-12-21T14:07:04.194Z"
   },
   {
     "id": "workday:salesforce-JR336657",
@@ -616,7 +657,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-21T03:49:10.346Z"
+    "scrapedAt": "2026-12-21T14:07:18.093Z"
   },
   {
     "id": "workday:adobe-R171875",
@@ -630,7 +671,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-21T03:49:10.346Z"
+    "scrapedAt": "2026-12-21T14:07:18.093Z"
   },
   {
     "id": "workday:adobe-R173685",
@@ -644,7 +685,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-21T03:49:10.346Z"
+    "scrapedAt": "2026-12-21T14:07:18.093Z"
   },
   {
     "id": "workday:nvidia-JR2030586",
@@ -658,7 +699,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-21T03:49:25.751Z"
+    "scrapedAt": "2026-12-21T14:07:30.790Z"
   },
   {
     "id": "workday:salesforce-JR359930",
@@ -672,6 +713,6 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-21T03:49:25.751Z"
+    "scrapedAt": "2026-12-21T14:07:30.790Z"
   }
 ]
