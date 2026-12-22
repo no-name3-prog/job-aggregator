@@ -1,19 +1,84 @@
 [
   {
-    "id": "arbeitnow:lead-principal-data-engineer-london-183016",
-    "externalId": "lead-principal-data-engineer-london-183016",
+    "id": "arbeitnow:senior-data-engineer-modern-data-platform-ai-all-genders-berlin-hybrid-or-remote-20197",
+    "externalId": "senior-data-engineer-modern-data-platform-ai-all-genders-berlin-hybrid-or-remote-20197",
     "source": "arbeitnow",
-    "title": "Lead/Principal Data Engineer",
-    "company": "Sahajsoftware",
-    "location": "London",
-    "remote": false,
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/sahajsoftware/lead-principal-data-engineer-london-183016",
-    "description": "<h1><strong>Lead / Principal Data Engineer</strong></h1>\n<p>Sahaj is an artisanal software engineering firm, built on the values of trust, respect, curiosity, and craftsmanship, delivering purpose-built solutions to drive data-led transformation for organisations. Sahaj strives for creativity and simplicity in order to create and deliver technology-based solutions that provide its customers a competitive advantage. At Sahaj, the emphasis is on craft, as the company creates purpose-built solutions with a razor-sharp focus to solve the business and technology problems.</p>\n<h3><strong>A different kind of organisation</strong></h3>\n<ul>\n<li>High trust and autonomy enables Sahajeevis to act with confidence and focus on client outcomes.</li>\n<li>Small teams, high ownership bring agility, accountability and faster decisions.</li>\n<li>Radical pay transparency builds a culture of openness, fairness and trust.</li>\n<li>Shared success gives everyone a stake in the organisation and the value we create.</li>\n<li>Exceptional people who care about their craft bring the depth of thinking and quality of execution that complex problems demand.</li>\n</ul>\n<h3><strong>Role Canvas</strong></h3>\n<p>As a Lead/Principal Data Engineer, you're often a part of the team the customer meets to discuss their business problem. Equipped with the business understanding, you debate data architecture with the team and present the options to leadership. You will be actively involved in framing the problem with customers, shaping the approach with the team, providing technical direction, and staying hands-on through delivery. You will work in self-managing, experienced, small, and high-impact teams, solving hard problems. This is a consulting &amp; tech delivery role and while you will not have direct reports, you will regularly influence teams, mentor practitioners, manage stakeholders, and guide organisations through complex technology and business decisions. We leave an engagement when we've enable…",
+    "title": "Senior Data Engineer - Modern Data Platform & AI (all genders) | Berlin, hybrid or remote",
+    "company": "Aroundhome",
+    "location": "Berlin",
+    "remote": true,
+    "url": "https://www.arbeitnow.com/jobs/companies/aroundhome/senior-data-engineer-modern-data-platform-ai-all-genders-berlin-hybrid-or-remote-20197",
+    "description": "Responsibilities\n With a mission to empower 15.6 million house owners across Germany and the broader DACH region, we at Aroundhome are building a platform where every strategic decision is powered by data. We're a team of around 250 people, and to accelerate our journey, we're looking for an experienced Senior Data Engineer (Modern Data Platform & AI) to contribute in shaping our data foundation together with our Data Engineers.\n You will report to the Data Platform Team Lead and work closely with different stakeholders to ensure a reliable, scalable, and accessible data platform for the whole company. Touchpoints with other functional areas include Product, Marketing, Finance and Product Analytics.\n Data Modeling & Transformation:\n Design necessary data models and transformations to curate raw data.\n Develop, optimize and maintain existing data models, pipelines, and transformations to support analytics, reporting, and AI use cases such as but not limited to curating, transforming, annotating and modeling data.\n Data Platform Architecture:\n Architect and contribute in implementing a scalable, modern data platform, including data lakehouse or warehouse, to support real-time/near-real-time data flows from Kafka to downstream consumers.\n Optimize ETL/ELT pipelines using tools like DBT, Spark, or Airflow, bridging upstream (e.g., Debezium, MSK) and downstream processes.\n Evaluate and integrate new technologies to support hybrid monolith-microservices architecture and ML and AI enablement.\n Ensure seamless migrations and minimal disruptions during platform evolution.\n Real-Time Data Integration: Build and optimize real-time data pipelines using Kafka, Spark, and Delta Live Tables.\n Data Governance & Quality:\n Support the Team Lead in establishing and enforcing data governance frameworks, including data lineage, quality standards, catalogue, metadata management, SSOT for business glossaries/CBC terms, and policies to ensure reliable reporting.\n Ensure the existence of,…",
     "tags": [
-      "Data Engineering"
+      "Remote",
+      "Data Processing",
+      "Data Engineer",
+      "Permanent employment",
+      "professional / experienced"
     ],
-    "postedAt": "2026-12-21T21:55:30.000Z",
-    "scrapedAt": "2026-12-22T05:23:11.535Z"
+    "jobType": "Permanent employment",
+    "postedAt": "2026-12-22T11:31:28.000Z",
+    "scrapedAt": "2026-12-22T13:25:01.620Z"
+  },
+  {
+    "id": "arbeitnow:data-engineer-databricks-munich-283400",
+    "externalId": "data-engineer-databricks-munich-283400",
+    "source": "arbeitnow",
+    "title": "Data Engineer – Databricks (m/w/d)",
+    "company": "Collaboration Betters The World GmbH",
+    "location": "Munich",
+    "remote": false,
+    "url": "https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/data-engineer-databricks-munich-283400",
+    "description": "Du begeisterst Dich für moderne Datenplattformen, skalierbare Datenpipelines und Cloud-Technologien? Du hast bereits Erfahrung mit Databricks gesammelt und möchtest Deine Expertise in anspruchsvollen Kundenprojekten weiterentwickeln?\n Dann gestalte gemeinsam mit uns die Zukunft datengetriebener Unternehmen!\n Willkommen bei CBTW – Collaboration Betters The World! Mit über 3.000 Mitarbeitenden in 21 Ländern begleiten wir unsere Kunden bei ihrer digitalen Transformation und entwickeln gemeinsam innovative technologische Lösungen.\n Aufgaben Als Data Engineer mit Schwerpunkt Databricks entwickelst Du gemeinsam mit unseren Consultants moderne Datenplattformen und unterstützt unsere Kunden dabei, ihre Daten effizient, sicher und nachhaltig nutzbar zu machen.\n Deine Aufgaben:\n Entwicklung, Implementierung und Optimierung von Datenpipelines (Batch & Streaming) mit Python, SQL, Apache Spark und Databricks\n Aufbau und Weiterentwicklung moderner Datenplattformen auf Basis von Delta Lake und Lakehouse-Architekturen\n Integration, Transformation und Bereitstellung von Daten aus unterschiedlichen Quellsystemen\n Einsatz moderner Databricks-Komponenten wie Unity Catalog und Databricks Workflows\n Sicherstellung und kontinuierliche Verbesserung von Data Quality, Performance und Zuverlässigkeit\n Unterstützung bei der Automatisierung von Datenprozessen und CI/CD-Pipelines\n Mitgestaltung technischer Lösungsansätze und moderner Datenarchitekturen\n Enge Zusammenarbeit mit Kunden und interdisziplinären Projektteams\n Qualifikation Das bringst Du mit:\n Abgeschlossenes Studium im IT- oder naturwissenschaftlichen Bereich oder eine vergleichbare Qualifikation\n Mehrjährige praktische Erfahrung im Data Engineering\n Praktische Projekterfahrung mit Databricks und Apache Spark\n Gute Programmierkenntnisse in Python und SQL\n Erfahrung in der Entwicklung und Implementierung von ETL-/ELT-Prozessen\n Verständnis moderner Datenarchitekturen wie Data Lakehouse, Delta Lake oder DWH\n Erste praktische Erfahrung…",
+    "tags": [
+      "Data Processing",
+      "Data Engineer",
+      "Unbefristeter arbeitsvertrag",
+      "berufserfahren"
+    ],
+    "jobType": "Unbefristeter arbeitsvertrag",
+    "postedAt": "2026-12-22T11:01:08.000Z",
+    "scrapedAt": "2026-12-22T13:25:01.620Z"
+  },
+  {
+    "id": "arbeitnow:data-engineer-databricks-frankfurt-am-main-381467",
+    "externalId": "data-engineer-databricks-frankfurt-am-main-381467",
+    "source": "arbeitnow",
+    "title": "Data Engineer – Databricks (m/w/d)",
+    "company": "Collaboration Betters The World GmbH",
+    "location": "Frankfurt am Main",
+    "remote": false,
+    "url": "https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/data-engineer-databricks-frankfurt-am-main-381467",
+    "description": "Du begeisterst Dich für moderne Datenplattformen, skalierbare Datenpipelines und Cloud-Technologien? Du hast bereits Erfahrung mit Databricks gesammelt und möchtest Deine Expertise in anspruchsvollen Kundenprojekten weiterentwickeln?\n Dann gestalte gemeinsam mit uns die Zukunft datengetriebener Unternehmen!\n Willkommen bei CBTW – Collaboration Betters The World! Mit über 3.000 Mitarbeitenden in 21 Ländern begleiten wir unsere Kunden bei ihrer digitalen Transformation und entwickeln gemeinsam innovative technologische Lösungen.\n Aufgaben Als Data Engineer mit Schwerpunkt Databricks entwickelst Du gemeinsam mit unseren Consultants moderne Datenplattformen und unterstützt unsere Kunden dabei, ihre Daten effizient, sicher und nachhaltig nutzbar zu machen.\n Deine Aufgaben:\n Entwicklung, Implementierung und Optimierung von Datenpipelines (Batch & Streaming) mit Python, SQL, Apache Spark und Databricks\n Aufbau und Weiterentwicklung moderner Datenplattformen auf Basis von Delta Lake und Lakehouse-Architekturen\n Integration, Transformation und Bereitstellung von Daten aus unterschiedlichen Quellsystemen\n Einsatz moderner Databricks-Komponenten wie Unity Catalog und Databricks Workflows\n Sicherstellung und kontinuierliche Verbesserung von Data Quality, Performance und Zuverlässigkeit\n Unterstützung bei der Automatisierung von Datenprozessen und CI/CD-Pipelines\n Mitgestaltung technischer Lösungsansätze und moderner Datenarchitekturen\n Enge Zusammenarbeit mit Kunden und interdisziplinären Projektteams\n Qualifikation Das bringst Du mit:\n Abgeschlossenes Studium im IT- oder naturwissenschaftlichen Bereich oder eine vergleichbare Qualifikation\n Mehrjährige praktische Erfahrung im Data Engineering\n Praktische Projekterfahrung mit Databricks und Apache Spark\n Gute Programmierkenntnisse in Python und SQL\n Erfahrung in der Entwicklung und Implementierung von ETL-/ELT-Prozessen\n Verständnis moderner Datenarchitekturen wie Data Lakehouse, Delta Lake oder DWH\n Erste praktische Erfahrung…",
+    "tags": [
+      "Data Processing",
+      "Data Engineer",
+      "Unbefristeter arbeitsvertrag",
+      "berufserfahren"
+    ],
+    "jobType": "Unbefristeter arbeitsvertrag",
+    "postedAt": "2026-12-22T11:01:07.000Z",
+    "scrapedAt": "2026-12-22T13:25:01.620Z"
+  },
+  {
+    "id": "arbeitnow:senior-datenbank-spezialist-business-data-engineer-analyst-22194-80-100-winterthur-326240",
+    "externalId": "senior-datenbank-spezialist-business-data-engineer-analyst-22194-80-100-winterthur-326240",
+    "source": "arbeitnow",
+    "title": "Senior Datenbank-Spezialist / Business Data Engineer & Analyst (22194 / 80–100%)",
+    "company": "IQ Plus AG",
+    "location": "Winterthur",
+    "remote": true,
+    "url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-datenbank-spezialist-business-data-engineer-analyst-22194-80-100-winterthur-326240",
+    "description": "Für unseren Kunden suchen wir einen Senior Datenbank-Spezialisten / Business Data Engineer & Analyst für die Datenaufbereitung und Datenpflege auf der zentralen Verkaufsplattform des Schweizer öffentlichen Verkehrs. Der Schwerpunkt liegt auf der Netzdatenpflege sowie der Erfassung von Tarifierungsgrundlagen (Zonenpläne, NDV-Tarifierung).\n Sie übernehmen im Rahmen des 3rd-Level-Supports die Analyse von Produktionsstörungen, führen Ursachenanalysen (Root Cause Analysis) durch und unterstützen die Entwicklungsteams bei der Fehlerbehebung. Sie erstellen und pflegen Reports, stellen Ad-hoc-Datenauszüge zur Verfügung und unterstützen das Data-Management-Team durch die Entwicklung von SQL- und PL/SQL-Skripten sowie Workarounds für fehlende GUI-Funktionalitäten.\n Zu Ihren weiteren Aufgaben gehören Datenmutationen mittels Batch-Verarbeitung, die Datenpflege im Rahmen von Fahrplan- und Tarifmassnahmen sowie das Konvertieren und Importieren von CSV- und Excel-Daten. Sie führen Simulationen auf Datenbankebene durch, stellen Testdaten bereit und unterstützen die Fachvertreter bei der Testdurchführung.\n Darüber hinaus analysieren Sie fachliche Anforderungen im Bereich der Schweizer Tarifverbünde, konzipieren neue Datenmodelle, implementieren Werkzeuge für den Datenlebenszyklus, entwickeln Prototypen und leiten Proofs of Concept (PoCs).\n Das Pensum beträgt 80–100%. Nach der Einarbeitung sind wöchentlich 20–40% Homeoffice möglich.\n Tiefgehende Kenntnisse in SQL und PL/SQL zur Entwicklung von Skripten für relationale Datenbanken\n Python-Programmierkenntnisse für die Entwicklung und Wartung von Datenwerkzeugen (Data Tools)\n Kenntnisse und Erfahrung im Schweizer öffentlichen Verkehr (Direkter Verkehr, Tarifverbünde und Transportunternehmen)\n Kenntnisse der Tarifsysteme, Streckennetze und der lokalen Geografie\n Gutes Verständnis fachlicher Konzepte und Fähigkeit, diese in technische Lösungen und Datenstrukturen zu übersetzen\n Ausgeprägtes analytisches Denkvermögen\n Fähigkeit zur Entwi…",
+    "tags": [
+      "Remote",
+      "Database Administration",
+      "Unbefristeter arbeitsvertrag",
+      "berufserfahren"
+    ],
+    "jobType": "Unbefristeter arbeitsvertrag",
+    "postedAt": "2026-12-22T09:31:11.000Z",
+    "scrapedAt": "2026-12-22T13:25:01.620Z"
   },
   {
     "id": "greenhouse:robinhood-8464636",
@@ -29,47 +94,7 @@
       "Corporate Strategy"
     ],
     "postedAt": "2026-12-21T19:19:06.000Z",
-    "scrapedAt": "2026-12-22T05:23:12.147Z"
-  },
-  {
-    "id": "arbeitnow:senior-data-engineer-databricks-stuttgart-91803",
-    "externalId": "senior-data-engineer-databricks-stuttgart-91803",
-    "source": "arbeitnow",
-    "title": "Senior Data Engineer (Databricks) (m/w/d)",
-    "company": "Collaboration Betters The World GmbH",
-    "location": "Stuttgart",
-    "remote": false,
-    "url": "https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/senior-data-engineer-databricks-stuttgart-91803",
-    "description": "Du möchtest skalierbare Datenplattformen entwickeln, komplexe Datenarchitekturen gestalten und das volle Potenzial von Databricks nutzen? Du hast Spaß daran, technische Verantwortung zu übernehmen und moderne Data-Engineering-Lösungen von der Konzeption bis zum produktiven Einsatz zu begleiten?\n Dann gestalte gemeinsam mit uns die Zukunft datengetriebener Unternehmen!\n Willkommen bei CBTW – Collaboration Betters The World! Mit über 3.000 Mitarbeitenden in 21 Ländern begleiten wir unsere Kunden bei ihrer digitalen Transformation und entwickeln gemeinsam innovative technologische Lösungen.\n Aufgaben Als Senior Data Engineer mit Schwerpunkt Databricks entwickelst Du moderne, skalierbare Datenplattformen und unterstützt unsere Kunden dabei, ihre Daten effizient, sicher und nachhaltig nutzbar zu machen.\n Deine Aufgaben:\n Konzeption und Implementierung moderner Datenarchitekturen auf Basis von Databricks, Delta Lake und Lakehouse-Architekturen\n Entwicklung, Automatisierung und Optimierung skalierbarer Datenpipelines (Batch & Streaming) mit Python, SQL und Apache Spark\n Aufbau und Weiterentwicklung von Datenplattformen unter Berücksichtigung von Performance, Skalierbarkeit und Kosten\n Integration zentraler Databricks-Komponenten wie Unity Catalog und AI/BI Genie\n Sicherstellung von Data Quality, Data Governance, Security und Compliance\n Weiterentwicklung von CI/CD-Prozessen und Automatisierung von Datenplattformen\n Eigenverantwortliche Mitgestaltung technischer Architekturentscheidungen und Beratung unserer Kunden\n Unterstützung bei technischen Demos, PoCs und Presales-Aktivitäten\n Qualifikation Das bringst Du mit:\n Abgeschlossenes Studium im IT- oder naturwissenschaftlichen Bereich oder eine vergleichbare Qualifikation\n Mehrjährige praktische Erfahrung im Data Engineering, insbesondere mit Databricks in produktiven Umgebungen\n Fundierte Kenntnisse in Python, SQL und Apache Spark\n Erfahrung mit modernen Datenarchitekturen wie Data Lakehouse, Delta Lake, DWH oder Medallion…",
-    "tags": [
-      "Data Processing",
-      "Data Engineer",
-      "Unbefristeter arbeitsvertrag",
-      "berufserfahren"
-    ],
-    "jobType": "Unbefristeter arbeitsvertrag",
-    "postedAt": "2026-12-21T17:00:48.000Z",
-    "scrapedAt": "2026-12-22T05:23:11.535Z"
-  },
-  {
-    "id": "arbeitnow:senior-data-engineer-databricks-berlin-365259",
-    "externalId": "senior-data-engineer-databricks-berlin-365259",
-    "source": "arbeitnow",
-    "title": "Senior Data Engineer (Databricks) (m/w/d)",
-    "company": "Collaboration Betters The World GmbH",
-    "location": "Berlin",
-    "remote": false,
-    "url": "https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/senior-data-engineer-databricks-berlin-365259",
-    "description": "Du möchtest skalierbare Datenplattformen entwickeln, komplexe Datenarchitekturen gestalten und das volle Potenzial von Databricks nutzen? Du hast Spaß daran, technische Verantwortung zu übernehmen und moderne Data-Engineering-Lösungen von der Konzeption bis zum produktiven Einsatz zu begleiten?\n Dann gestalte gemeinsam mit uns die Zukunft datengetriebener Unternehmen!\n Willkommen bei CBTW – Collaboration Betters The World! Mit über 3.000 Mitarbeitenden in 21 Ländern begleiten wir unsere Kunden bei ihrer digitalen Transformation und entwickeln gemeinsam innovative technologische Lösungen.\n Aufgaben Als Senior Data Engineer mit Schwerpunkt Databricks entwickelst Du moderne, skalierbare Datenplattformen und unterstützt unsere Kunden dabei, ihre Daten effizient, sicher und nachhaltig nutzbar zu machen.\n Deine Aufgaben:\n Konzeption und Implementierung moderner Datenarchitekturen auf Basis von Databricks, Delta Lake und Lakehouse-Architekturen\n Entwicklung, Automatisierung und Optimierung skalierbarer Datenpipelines (Batch & Streaming) mit Python, SQL und Apache Spark\n Aufbau und Weiterentwicklung von Datenplattformen unter Berücksichtigung von Performance, Skalierbarkeit und Kosten\n Integration zentraler Databricks-Komponenten wie Unity Catalog und AI/BI Genie\n Sicherstellung von Data Quality, Data Governance, Security und Compliance\n Weiterentwicklung von CI/CD-Prozessen und Automatisierung von Datenplattformen\n Eigenverantwortliche Mitgestaltung technischer Architekturentscheidungen und Beratung unserer Kunden\n Unterstützung bei technischen Demos, PoCs und Presales-Aktivitäten\n Qualifikation Das bringst Du mit:\n Abgeschlossenes Studium im IT- oder naturwissenschaftlichen Bereich oder eine vergleichbare Qualifikation\n Mehrjährige praktische Erfahrung im Data Engineering, insbesondere mit Databricks in produktiven Umgebungen\n Fundierte Kenntnisse in Python, SQL und Apache Spark\n Erfahrung mit modernen Datenarchitekturen wie Data Lakehouse, Delta Lake, DWH oder Medallion…",
-    "tags": [
-      "Data Processing",
-      "Data Engineer",
-      "Unbefristeter arbeitsvertrag",
-      "berufserfahren"
-    ],
-    "jobType": "Unbefristeter arbeitsvertrag",
-    "postedAt": "2026-12-21T17:00:48.000Z",
-    "scrapedAt": "2026-12-22T05:23:11.535Z"
+    "scrapedAt": "2026-12-22T13:25:02.302Z"
   },
   {
     "id": "arbeitnow:senior-data-engineer-kafka-elasticsearch-bern-322194",
@@ -89,7 +114,7 @@
     ],
     "jobType": "Indefinite contract (unbefristeter arbeitsvertrag)",
     "postedAt": "2026-12-21T14:31:04.000Z",
-    "scrapedAt": "2026-12-22T05:23:11.535Z"
+    "scrapedAt": "2026-12-22T13:25:01.620Z"
   },
   {
     "id": "arbeitnow:senior-data-engineer-kafka-data-streaming-zurich-23168",
@@ -110,63 +135,7 @@
     ],
     "jobType": "Selbstständiger / freelancer",
     "postedAt": "2026-12-21T13:30:47.000Z",
-    "scrapedAt": "2026-12-22T05:23:11.535Z"
-  },
-  {
-    "id": "jobicy:170303",
-    "externalId": "170303",
-    "source": "jobicy",
-    "title": "Data Engineer",
-    "company": "Solace",
-    "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/4e37a66b-221.png",
-    "location": "USA",
-    "remote": true,
-    "url": "https://jobicy.com/jobs/170303-data-engineer-9",
-    "description": "About Solace\n Healthcare in the U.S. is fundamentally broken. The system is so complex that 88% of U.S. adults do not have the health literacy necessary to navigate it without help. Solace cuts through the red tape of healthcare by pairing patients with expert advocates and giving them the tools to make better decisions—and get better outcomes.\n We're a Series C startup, founded in 2022 and backed by Inspired Capital, Craft Ventures, Torch Capital, Menlo Ventures, Signalfire, and IVP. Our U.S. based team is lean, mission-driven, and growing quickly.\n Solace isn't a place to coast. We're here to redefine healthcare—and that demands urgency, precision, and heart. If you're looking to stretch yourself, sharpen your edge, and do the best work of your life alongside a team that cares deeply, you're in the right place. We’re intense, and we like it that way.\n Read more in our Bloomberg funding announcement here .\n About the Role\n At Solace, we are building the data foundation that will power patient outcomes. We are a small but growing team where everyone wears many hats and moves fast. We are looking for a Data Engineer who loves solving hard problems with clean, maintainable code and thrives in this high-growth startup environment.\n In this role, you will architect the infrastructure that allows us to scale. You will be a core builder of our data platform, establishing the frameworks, standards, and best practices that will define our engineering culture for years to come. From raw data ingestion to complex modeling, your work will ensure that our data is not just available, but trusted, reliable, and ready for action. You'll also help own the FastAPI data API that puts that data to work inside our application, powering data-driven decisions for our users.\n What You’ll Do\n Architect Robust Pipelines: Design, build, and optimize scalable data pipelines using Airflow, Python, dbt, and Snowflake. You will replace brittle manual processes with resilient, automated workflow…",
-    "tags": [
-      "Data Science & Analytics",
-      "Any"
-    ],
-    "jobType": "Full-Time",
-    "postedAt": "2026-12-21T10:50:21.000Z",
-    "scrapedAt": "2026-12-22T05:23:11.757Z"
-  },
-  {
-    "id": "jobicy:170268",
-    "externalId": "170268",
-    "source": "jobicy",
-    "title": "Data Engineering Tech Lead - freelance",
-    "company": "Lingaro",
-    "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/12/0aa4249a7e47-221.webp",
-    "location": "Poland",
-    "remote": true,
-    "url": "https://jobicy.com/jobs/170268-data-engineering-tech-lead-freelance",
-    "description": "Growth through diversity, equity, and inclusion. As an ethical business, we do what is right — including ensuring equal opportunities and fostering a safe, respectful workplace for each of us. We believe diversity fuels both personal and business growth. We're committed to building an inclusive community where all our people thrive regardless of their backgrounds, identities, or other personal characteristics.\n Freelance Cooperation – What Does It Mean?\n Open-ended freelance agreement. An active sole proprietorship (B2B) is required throughout the duration of the agreement.\n Part-time engagement. Work up to 50% of full-time workload, depending on current project needs.\n Flexibility that fits your schedule. We’ll reach out whenever a suitable project opportunity comes up. If you’re available and interested, you can choose to join the project. If the timing isn’t right, you’re always free to decline without terminating the agreement.\n No need to worry about the equipment. Freelancers typically work using equipment provided by us. Depending on the project, you may receive access to a virtual machine instead.\n Tasks\n Provide leadership and guidance to the data engineering team, including mentoring, coaching, and fostering a collaborative work environment. Set clear goals, assign tasks, and manage resources to ensure successful project delivery. Work closely with developers to support them and improve data engineering processes.\n Support team members with troubleshooting and resolving complex technical issues and challenges.\n Provide technical expertise and direction in data engineering, guiding the team in selecting appropriate tools, technologies, and methodologies. Stay updated with the latest advancements in data engineering and ensure the team follows best practices and industry standards.\n Collaborate with stakeholders to understand project requirements, define scope, and create project plans.\n Support project managers to ensure that projects are executed effectiv…",
-    "tags": [
-      "Data Science & Analytics",
-      "Senior"
-    ],
-    "jobType": "Contract",
-    "postedAt": "2026-12-21T10:43:19.000Z",
-    "scrapedAt": "2026-12-22T05:23:11.757Z"
-  },
-  {
-    "id": "arbeitnow:data-engineering-analytics-manager-amsterdam-370873",
-    "externalId": "data-engineering-analytics-manager-amsterdam-370873",
-    "source": "arbeitnow",
-    "title": "Data Engineering & Analytics Manager",
-    "company": "Insify",
-    "location": "Amsterdam",
-    "remote": false,
-    "url": "https://www.arbeitnow.nl/jobs/companies/insify/data-engineering-analytics-manager-amsterdam-370873",
-    "description": "Insurance is a numbers business, and most of those numbers are harder to trust than they look. You would lead the team that defines the numbers Insify runs on, from the event a customer fires on our website to the report a risk carrier audits months later.\n About the Role\n You would lead our Data & Analytics team of 3-4 engineers end to end: ingestion, the warehouse and its models, the metric layer, and the analysis and reporting built on top of it. It is a small team with a big surface, so there is nowhere to hide and nothing you can't reach.\n We are deliberately not splitting data engineering from analytics. At our size the hard problems sit in the handover between the two, and we want one person who enjoys that whole puzzle.\n The team serves four groups with genuinely different needs. Growth wants hourly to daily signals and can live with approximately right. Carrier reporting and corporate finance are calendar-locked and need numbers that reconcile and survive an audit months later. Actuarial needs depth and lineage over speed. Prioritising here is arbitration between things that fail in different ways, and the arbitration is yours.\n It's a hands-on role. You can open the warehouse and read the models, you review a new data model before it ships, and your team trusts your technical judgement because you still use it. The job is still the team: its own game, its communication, and each person in it. When something slips, hands-on work is the first thing that yields.\n What you'll be doing\n Leading a team of 3-4 data engineers and analysts end to end: what it builds, how it runs in production, and who you hire and grow to get there\n Running discovery with the teams we serve: understanding what they need from data, and bringing the platform and datasets that enable them\n Owning the trade-offs between Growth, carrier reporting, finance and actuarial: deciding what the team works on, driving alignment with key partners across other teams, and saying no when the answe…",
-    "tags": [
-      "Tech",
-      "Full-time"
-    ],
-    "jobType": "Full-time",
-    "postedAt": "2026-12-21T03:27:07.000Z",
-    "scrapedAt": "2026-12-22T05:23:11.535Z"
+    "scrapedAt": "2026-12-22T13:25:01.620Z"
   },
   {
     "id": "greenhouse:affirm-8228477003",
@@ -182,7 +151,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:05.000Z",
-    "scrapedAt": "2026-12-22T05:23:12.147Z"
+    "scrapedAt": "2026-12-22T13:25:02.302Z"
   },
   {
     "id": "greenhouse:affirm-8228475003",
@@ -198,7 +167,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:04.000Z",
-    "scrapedAt": "2026-12-22T05:23:12.147Z"
+    "scrapedAt": "2026-12-22T13:25:02.302Z"
   },
   {
     "id": "greenhouse:lyft-8979257002",
@@ -214,7 +183,7 @@
       "SCC Tech"
     ],
     "postedAt": "2026-12-11T00:13:07.000Z",
-    "scrapedAt": "2026-12-22T05:23:12.147Z"
+    "scrapedAt": "2026-12-22T13:25:02.302Z"
   },
   {
     "id": "greenhouse:coinbase-8447396",
@@ -230,7 +199,7 @@
       "Enterprise Applications"
     ],
     "postedAt": "2026-12-08T20:58:56.000Z",
-    "scrapedAt": "2026-12-22T05:23:12.147Z"
+    "scrapedAt": "2026-12-22T13:25:02.302Z"
   },
   {
     "id": "greenhouse:reddit-8444915",
@@ -246,7 +215,7 @@
       "People & Culture"
     ],
     "postedAt": "2026-12-08T20:11:28.000Z",
-    "scrapedAt": "2026-12-22T05:23:12.147Z"
+    "scrapedAt": "2026-12-22T13:25:02.302Z"
   },
   {
     "id": "greenhouse:lyft-8971624002",
@@ -262,7 +231,7 @@
       "Corporate Engineering & IT"
     ],
     "postedAt": "2026-12-04T15:26:20.000Z",
-    "scrapedAt": "2026-12-22T05:23:12.147Z"
+    "scrapedAt": "2026-12-22T13:25:02.302Z"
   },
   {
     "id": "greenhouse:twilio-8393933",
@@ -278,7 +247,7 @@
       "Engineering"
     ],
     "postedAt": "2026-11-26T07:20:26.000Z",
-    "scrapedAt": "2026-12-22T05:23:12.147Z"
+    "scrapedAt": "2026-12-22T13:25:02.302Z"
   },
   {
     "id": "greenhouse:discord-8942144002",
@@ -294,7 +263,7 @@
       "Data Science & Engineering"
     ],
     "postedAt": "2026-11-26T01:13:44.000Z",
-    "scrapedAt": "2026-12-22T05:23:12.147Z"
+    "scrapedAt": "2026-12-22T13:25:02.302Z"
   },
   {
     "id": "greenhouse:cloudflare-8395358",
@@ -310,7 +279,7 @@
       "Security"
     ],
     "postedAt": "2026-11-17T21:48:13.000Z",
-    "scrapedAt": "2026-12-22T05:23:12.147Z"
+    "scrapedAt": "2026-12-22T13:25:02.302Z"
   },
   {
     "id": "greenhouse:block-5485151008",
@@ -326,7 +295,7 @@
       "20254 GTM Strat and Ops"
     ],
     "postedAt": "2026-11-17T15:46:55.000Z",
-    "scrapedAt": "2026-12-22T05:23:12.147Z"
+    "scrapedAt": "2026-12-22T13:25:02.302Z"
   },
   {
     "id": "greenhouse:block-5473605008",
@@ -342,7 +311,7 @@
       "30403 Foundational - Guidance - Corporate Finance & Strategy"
     ],
     "postedAt": "2026-11-12T21:53:17.000Z",
-    "scrapedAt": "2026-12-22T05:23:12.147Z"
+    "scrapedAt": "2026-12-22T13:25:02.302Z"
   },
   {
     "id": "greenhouse:lyft-8931413002",
@@ -358,7 +327,7 @@
       "Lyft Ads"
     ],
     "postedAt": "2026-11-10T15:58:08.000Z",
-    "scrapedAt": "2026-12-22T05:23:12.147Z"
+    "scrapedAt": "2026-12-22T13:25:02.302Z"
   },
   {
     "id": "ashby:notion-73a71747-28d3-4dda-a718-77336056e687",
@@ -376,7 +345,7 @@
     ],
     "jobType": "FullTime",
     "postedAt": "2026-10-28T18:42:47.956Z",
-    "scrapedAt": "2026-12-22T05:23:51.382Z"
+    "scrapedAt": "2026-12-22T13:25:46.775Z"
   },
   {
     "id": "greenhouse:anthropic-5462966008",
@@ -392,7 +361,7 @@
       "Security"
     ],
     "postedAt": "2026-10-26T22:47:43.000Z",
-    "scrapedAt": "2026-12-22T05:23:12.147Z"
+    "scrapedAt": "2026-12-22T13:25:02.302Z"
   },
   {
     "id": "greenhouse:pinterest-8162539",
@@ -408,7 +377,7 @@
       "Infrastructure and SRE"
     ],
     "postedAt": "2026-10-19T18:20:35.000Z",
-    "scrapedAt": "2026-12-22T05:23:12.147Z"
+    "scrapedAt": "2026-12-22T13:25:02.302Z"
   },
   {
     "id": "greenhouse:reddit-8282760",
@@ -424,7 +393,7 @@
       "Data Science"
     ],
     "postedAt": "2026-10-14T22:03:16.000Z",
-    "scrapedAt": "2026-12-22T05:23:12.147Z"
+    "scrapedAt": "2026-12-22T13:25:02.302Z"
   },
   {
     "id": "greenhouse:block-5442647008",
@@ -440,7 +409,7 @@
       "10418 Engineering - Data & Data Science"
     ],
     "postedAt": "2026-10-08T21:28:47.000Z",
-    "scrapedAt": "2026-12-22T05:23:12.147Z"
+    "scrapedAt": "2026-12-22T13:25:02.302Z"
   },
   {
     "id": "greenhouse:block-5434325008",
@@ -456,7 +425,7 @@
       "10410 Engineering - Developer Experience"
     ],
     "postedAt": "2026-09-24T17:40:25.000Z",
-    "scrapedAt": "2026-12-22T05:23:12.147Z"
+    "scrapedAt": "2026-12-22T13:25:02.302Z"
   },
   {
     "id": "greenhouse:pinterest-8209014",
@@ -472,7 +441,7 @@
       "Oversight Engineering"
     ],
     "postedAt": "2026-09-23T18:04:05.000Z",
-    "scrapedAt": "2026-12-22T05:23:12.147Z"
+    "scrapedAt": "2026-12-22T13:25:02.302Z"
   },
   {
     "id": "greenhouse:pinterest-8213988",
@@ -488,7 +457,7 @@
       "Consumer Engineering"
     ],
     "postedAt": "2026-09-19T00:32:32.000Z",
-    "scrapedAt": "2026-12-22T05:23:12.147Z"
+    "scrapedAt": "2026-12-22T13:25:02.302Z"
   },
   {
     "id": "greenhouse:block-5424561008",
@@ -504,7 +473,7 @@
       "10410 Engineering - Developer Experience"
     ],
     "postedAt": "2026-09-17T16:08:50.000Z",
-    "scrapedAt": "2026-12-22T05:23:12.147Z"
+    "scrapedAt": "2026-12-22T13:25:02.302Z"
   },
   {
     "id": "greenhouse:coinbase-8180833",
@@ -520,7 +489,7 @@
       "Engineering - Data"
     ],
     "postedAt": "2026-09-04T21:31:02.000Z",
-    "scrapedAt": "2026-12-22T05:23:12.147Z"
+    "scrapedAt": "2026-12-22T13:25:02.302Z"
   },
   {
     "id": "greenhouse:coinbase-8144836",
@@ -536,7 +505,7 @@
       "Engineering"
     ],
     "postedAt": "2026-08-20T21:05:21.000Z",
-    "scrapedAt": "2026-12-22T05:23:12.147Z"
+    "scrapedAt": "2026-12-22T13:25:02.302Z"
   },
   {
     "id": "greenhouse:discord-8691572002",
@@ -552,7 +521,7 @@
       "Data Science & Engineering"
     ],
     "postedAt": "2026-08-10T17:56:48.000Z",
-    "scrapedAt": "2026-12-22T05:23:12.147Z"
+    "scrapedAt": "2026-12-22T13:25:02.302Z"
   },
   {
     "id": "greenhouse:stripe-8112043",
@@ -568,7 +537,7 @@
       "8122 Data Foundations"
     ],
     "postedAt": "2026-08-06T14:27:44.000Z",
-    "scrapedAt": "2026-12-22T05:23:12.147Z"
+    "scrapedAt": "2026-12-22T13:25:02.302Z"
   },
   {
     "id": "greenhouse:lyft-8662205002",
@@ -584,7 +553,7 @@
       "SCC Tech"
     ],
     "postedAt": "2026-08-06T00:02:08.000Z",
-    "scrapedAt": "2026-12-22T05:23:12.147Z"
+    "scrapedAt": "2026-12-22T13:25:02.302Z"
   },
   {
     "id": "greenhouse:coinbase-8082199",
@@ -600,7 +569,7 @@
       "Engineering - Backend"
     ],
     "postedAt": "2026-07-24T19:33:43.000Z",
-    "scrapedAt": "2026-12-22T05:23:12.147Z"
+    "scrapedAt": "2026-12-22T13:25:02.302Z"
   },
   {
     "id": "greenhouse:cloudflare-8055118",
@@ -616,7 +585,7 @@
       "Business Intelligence"
     ],
     "postedAt": "2026-07-14T14:54:05.000Z",
-    "scrapedAt": "2026-12-22T05:23:12.147Z"
+    "scrapedAt": "2026-12-22T13:25:02.302Z"
   },
   {
     "id": "greenhouse:scaleai-4713597005",
@@ -632,7 +601,7 @@
       "Data, Technology & Systems"
     ],
     "postedAt": "2026-07-11T02:29:10.000Z",
-    "scrapedAt": "2026-12-22T05:23:12.147Z"
+    "scrapedAt": "2026-12-22T13:25:02.302Z"
   },
   {
     "id": "greenhouse:airbnb-7998356",
@@ -648,7 +617,7 @@
       "Engineering"
     ],
     "postedAt": "2026-06-10T23:39:45.000Z",
-    "scrapedAt": "2026-12-22T05:23:12.147Z"
+    "scrapedAt": "2026-12-22T13:25:02.302Z"
   },
   {
     "id": "greenhouse:robinhood-5616144",
@@ -664,7 +633,7 @@
       "ENG Data Science"
     ],
     "postedAt": "2024-01-23T00:26:13.000Z",
-    "scrapedAt": "2026-12-22T05:23:12.147Z"
+    "scrapedAt": "2026-12-22T13:25:02.302Z"
   },
   {
     "id": "workday:salesforce-JR336657",
@@ -678,7 +647,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-22T05:23:18.862Z"
+    "scrapedAt": "2026-12-22T13:25:08.951Z"
   },
   {
     "id": "workday:salesforce-JR363793",
@@ -692,7 +661,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-22T05:23:18.862Z"
+    "scrapedAt": "2026-12-22T13:25:08.951Z"
   },
   {
     "id": "workday:salesforce-JR370149",
@@ -706,7 +675,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-22T05:23:18.862Z"
+    "scrapedAt": "2026-12-22T13:25:08.951Z"
   },
   {
     "id": "workday:salesforce-JR368706",
@@ -720,7 +689,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-22T05:23:18.862Z"
+    "scrapedAt": "2026-12-22T13:25:08.951Z"
   },
   {
     "id": "workday:salesforce-JR368702",
@@ -734,7 +703,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-22T05:23:18.862Z"
+    "scrapedAt": "2026-12-22T13:25:08.951Z"
   },
   {
     "id": "workday:salesforce-JR359930",
@@ -748,6 +717,6 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-22T05:23:37.246Z"
+    "scrapedAt": "2026-12-22T13:25:31.923Z"
   }
 ]
