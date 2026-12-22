@@ -98,24 +98,24 @@
     ]
   },
   {
-    "company": "Pinterest",
+    "company": "Adobe",
     "jobCount": 3,
     "sources": [
-      "greenhouse"
+      "workday"
     ],
     "locations": [
-      "New York, NY, US; Remote, US",
-      "San Francisco, CA, US; Remote, US"
+      "Noida",
+      "2 Locations"
     ],
     "sampleTitles": [
-      "Staff Software Engineer, Infrastructure Data Engineering",
-      "Staff Technical Program Manager, Data Engineering",
-      "Data Analytics Engineer II"
+      "Data Engineer 3",
+      "Staff Security Data Engineer",
+      "Data Engineer 3 -  PySpark, Databricks (Data & AI Governance)"
     ],
     "officialUrls": [
-      "https://www.pinterestcareers.com/jobs/?gh_jid=8162539",
-      "https://www.pinterestcareers.com/jobs/?gh_jid=8209014",
-      "https://www.pinterestcareers.com/jobs/?gh_jid=8213988"
+      "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Data-Engineer-3_R173680",
+      "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Staff-Security-Data-Engineer_R171875-1",
+      "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Data-Engineer-3----PySpark--Databricks--Data---AI-Governance-_R173685"
     ]
   },
   {
@@ -156,25 +156,6 @@
     ]
   },
   {
-    "company": "Collaboration Betters The World GmbH",
-    "jobCount": 2,
-    "sources": [
-      "arbeitnow"
-    ],
-    "locations": [
-      "Munich",
-      "Frankfurt am Main"
-    ],
-    "sampleTitles": [
-      "Data Engineer – Databricks (m/w/d)",
-      "Data Engineer – Databricks (m/w/d)"
-    ],
-    "officialUrls": [
-      "https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/data-engineer-databricks-munich-283400",
-      "https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/data-engineer-databricks-frankfurt-am-main-381467"
-    ]
-  },
-  {
     "company": "Discord",
     "jobCount": 2,
     "sources": [
@@ -190,6 +171,25 @@
     "officialUrls": [
       "https://job-boards.greenhouse.io/discord/jobs/8942144002",
       "https://job-boards.greenhouse.io/discord/jobs/8691572002"
+    ]
+  },
+  {
+    "company": "Pinterest",
+    "jobCount": 2,
+    "sources": [
+      "greenhouse"
+    ],
+    "locations": [
+      "New York, NY, US; Remote, US",
+      "San Francisco, CA, US; Remote, US"
+    ],
+    "sampleTitles": [
+      "Staff Software Engineer, Infrastructure Data Engineering",
+      "Staff Technical Program Manager, Data Engineering"
+    ],
+    "officialUrls": [
+      "https://www.pinterestcareers.com/jobs/?gh_jid=8162539",
+      "https://www.pinterestcareers.com/jobs/?gh_jid=8209014"
     ]
   },
   {
@@ -262,38 +262,6 @@
     ]
   },
   {
-    "company": "Aroundhome",
-    "jobCount": 1,
-    "sources": [
-      "arbeitnow"
-    ],
-    "locations": [
-      "Berlin"
-    ],
-    "sampleTitles": [
-      "Senior Data Engineer - Modern Data Platform & AI (all genders) | Berlin, hybrid or remote"
-    ],
-    "officialUrls": [
-      "https://www.arbeitnow.com/jobs/companies/aroundhome/senior-data-engineer-modern-data-platform-ai-all-genders-berlin-hybrid-or-remote-20197"
-    ]
-  },
-  {
-    "company": "Coopers Group AG",
-    "jobCount": 1,
-    "sources": [
-      "arbeitnow"
-    ],
-    "locations": [
-      "Zürich"
-    ],
-    "sampleTitles": [
-      "Senior Data Engineer (Kafka & Data Streaming)"
-    ],
-    "officialUrls": [
-      "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/senior-data-engineer-kafka-data-streaming-zurich-23168"
-    ]
-  },
-  {
     "company": "IQ Plus AG",
     "jobCount": 1,
     "sources": [
@@ -323,22 +291,6 @@
     ],
     "officialUrls": [
       "https://jobs.ashbyhq.com/notion/73a71747-28d3-4dda-a718-77336056e687"
-    ]
-  },
-  {
-    "company": "PROSTAFF Schweiz GmbH",
-    "jobCount": 1,
-    "sources": [
-      "arbeitnow"
-    ],
-    "locations": [
-      "Bern"
-    ],
-    "sampleTitles": [
-      "Senior Data Engineer – Kafka & Elasticsearch"
-    ],
-    "officialUrls": [
-      "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/senior-data-engineer-kafka-elasticsearch-bern-322194"
     ]
   },
   {
@@ -387,6 +339,22 @@
     ],
     "officialUrls": [
       "https://job-boards.greenhouse.io/twilio/jobs/8393933"
+    ]
+  },
+  {
+    "company": "Voize",
+    "jobCount": 1,
+    "sources": [
+      "arbeitnow"
+    ],
+    "locations": [
+      "Berlin"
+    ],
+    "sampleTitles": [
+      "Analytics Engineer - Product (m/f/d)"
+    ],
+    "officialUrls": [
+      "https://www.arbeitnow.com/jobs/companies/voize/analytics-engineer-product-berlin-109253"
     ]
   }
 ]

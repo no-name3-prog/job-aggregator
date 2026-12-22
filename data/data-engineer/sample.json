@@ -1,64 +1,21 @@
 [
   {
-    "id": "arbeitnow:senior-data-engineer-modern-data-platform-ai-all-genders-berlin-hybrid-or-remote-20197",
-    "externalId": "senior-data-engineer-modern-data-platform-ai-all-genders-berlin-hybrid-or-remote-20197",
+    "id": "arbeitnow:analytics-engineer-product-berlin-109253",
+    "externalId": "analytics-engineer-product-berlin-109253",
     "source": "arbeitnow",
-    "title": "Senior Data Engineer - Modern Data Platform & AI (all genders) | Berlin, hybrid or remote",
-    "company": "Aroundhome",
+    "title": "Analytics Engineer - Product (m/f/d)",
+    "company": "Voize",
     "location": "Berlin",
-    "remote": true,
-    "url": "https://www.arbeitnow.com/jobs/companies/aroundhome/senior-data-engineer-modern-data-platform-ai-all-genders-berlin-hybrid-or-remote-20197",
-    "description": "Responsibilities\n With a mission to empower 15.6 million house owners across Germany and the broader DACH region, we at Aroundhome are building a platform where every strategic decision is powered by data. We're a team of around 250 people, and to accelerate our journey, we're looking for an experienced Senior Data Engineer (Modern Data Platform & AI) to contribute in shaping our data foundation together with our Data Engineers.\n You will report to the Data Platform Team Lead and work closely with different stakeholders to ensure a reliable, scalable, and accessible data platform for the whole company. Touchpoints with other functional areas include Product, Marketing, Finance and Product Analytics.\n Data Modeling & Transformation:\n Design necessary data models and transformations to curate raw data.\n Develop, optimize and maintain existing data models, pipelines, and transformations to support analytics, reporting, and AI use cases such as but not limited to curating, transforming, annotating and modeling data.\n Data Platform Architecture:\n Architect and contribute in implementing a scalable, modern data platform, including data lakehouse or warehouse, to support real-time/near-real-time data flows from Kafka to downstream consumers.\n Optimize ETL/ELT pipelines using tools like DBT, Spark, or Airflow, bridging upstream (e.g., Debezium, MSK) and downstream processes.\n Evaluate and integrate new technologies to support hybrid monolith-microservices architecture and ML and AI enablement.\n Ensure seamless migrations and minimal disruptions during platform evolution.\n Real-Time Data Integration: Build and optimize real-time data pipelines using Kafka, Spark, and Delta Live Tables.\n Data Governance & Quality:\n Support the Team Lead in establishing and enforcing data governance frameworks, including data lineage, quality standards, catalogue, metadata management, SSOT for business glossaries/CBC terms, and policies to ensure reliable reporting.\n Ensure the existence of,…",
-    "tags": [
-      "Remote",
-      "Data Processing",
-      "Data Engineer",
-      "Permanent employment",
-      "professional / experienced"
-    ],
-    "jobType": "Permanent employment",
-    "postedAt": "2026-12-22T11:31:28.000Z",
-    "scrapedAt": "2026-12-22T13:25:01.620Z"
-  },
-  {
-    "id": "arbeitnow:data-engineer-databricks-munich-283400",
-    "externalId": "data-engineer-databricks-munich-283400",
-    "source": "arbeitnow",
-    "title": "Data Engineer – Databricks (m/w/d)",
-    "company": "Collaboration Betters The World GmbH",
-    "location": "Munich",
     "remote": false,
-    "url": "https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/data-engineer-databricks-munich-283400",
-    "description": "Du begeisterst Dich für moderne Datenplattformen, skalierbare Datenpipelines und Cloud-Technologien? Du hast bereits Erfahrung mit Databricks gesammelt und möchtest Deine Expertise in anspruchsvollen Kundenprojekten weiterentwickeln?\n Dann gestalte gemeinsam mit uns die Zukunft datengetriebener Unternehmen!\n Willkommen bei CBTW – Collaboration Betters The World! Mit über 3.000 Mitarbeitenden in 21 Ländern begleiten wir unsere Kunden bei ihrer digitalen Transformation und entwickeln gemeinsam innovative technologische Lösungen.\n Aufgaben Als Data Engineer mit Schwerpunkt Databricks entwickelst Du gemeinsam mit unseren Consultants moderne Datenplattformen und unterstützt unsere Kunden dabei, ihre Daten effizient, sicher und nachhaltig nutzbar zu machen.\n Deine Aufgaben:\n Entwicklung, Implementierung und Optimierung von Datenpipelines (Batch & Streaming) mit Python, SQL, Apache Spark und Databricks\n Aufbau und Weiterentwicklung moderner Datenplattformen auf Basis von Delta Lake und Lakehouse-Architekturen\n Integration, Transformation und Bereitstellung von Daten aus unterschiedlichen Quellsystemen\n Einsatz moderner Databricks-Komponenten wie Unity Catalog und Databricks Workflows\n Sicherstellung und kontinuierliche Verbesserung von Data Quality, Performance und Zuverlässigkeit\n Unterstützung bei der Automatisierung von Datenprozessen und CI/CD-Pipelines\n Mitgestaltung technischer Lösungsansätze und moderner Datenarchitekturen\n Enge Zusammenarbeit mit Kunden und interdisziplinären Projektteams\n Qualifikation Das bringst Du mit:\n Abgeschlossenes Studium im IT- oder naturwissenschaftlichen Bereich oder eine vergleichbare Qualifikation\n Mehrjährige praktische Erfahrung im Data Engineering\n Praktische Projekterfahrung mit Databricks und Apache Spark\n Gute Programmierkenntnisse in Python und SQL\n Erfahrung in der Entwicklung und Implementierung von ETL-/ELT-Prozessen\n Verständnis moderner Datenarchitekturen wie Data Lakehouse, Delta Lake oder DWH\n Erste praktische Erfahrung…",
+    "url": "https://www.arbeitnow.com/jobs/companies/voize/analytics-engineer-product-berlin-109253",
+    "description": "Why voize? Because we're more than just a job!\n voize is the voice-based agentic operating system for care. Nurses speak, and voize documents, plans and takes work off their plate, so they get time back for the people they care for . More than 200,000 nurses already use voize across Germany, the US, the UK and France, and we are backed by a $50M Series A led by Balderton Capital, with support from HV Capital, Y Combinator and other leading VCs.\n Care is facing one of the biggest structural shifts of our time. Every year more people need care, whilst the workforce is shrinking drastically. In Germany alone, over 280,000 nurses could be missing by 2049 . The way care work gets done has to change; voize already saves nurses a third of their documentation time per shift, and that is only the start!\n We are building a category-defining company and growing fast, from 30 to 230 people in under 2 years, all aimed at solving a massive problem, with huge social impact. This path has not been walked before. Things are ambiguous, priorities shift and the work asks a lot of you. We work hard for the mission and the nurses who feel the difference, and we care about outcomes and impact, not hours . If you bring ambition and agency, you will thrive here.\n Your Mission As Analytics Engineer (Product) , you will make voize's product data trustworthy and reusable: define the core product metrics, connect them to business outcomes, and give teams the instrumentation and experimentation infrastructure to know whether what we ship actually improves care documentation. You will be one of our first data hires and own this space end to end.\n What you will do Define the core product data model and metrics together with Product and business owners.\n Build trusted, reusable core marts in dbt, so each metric is changed in one place and reused everywhere\n Build the pipelines that connect product data to business data.\n Establish our experimentation infrastructure.\n Evangelise strong data practi…",
     "tags": [
-      "Data Processing",
-      "Data Engineer",
-      "Unbefristeter arbeitsvertrag",
-      "berufserfahren"
+      "Operations",
+      "Full Time"
     ],
-    "jobType": "Unbefristeter arbeitsvertrag",
-    "postedAt": "2026-12-22T11:01:08.000Z",
-    "scrapedAt": "2026-12-22T13:25:01.620Z"
-  },
-  {
-    "id": "arbeitnow:data-engineer-databricks-frankfurt-am-main-381467",
-    "externalId": "data-engineer-databricks-frankfurt-am-main-381467",
-    "source": "arbeitnow",
-    "title": "Data Engineer – Databricks (m/w/d)",
-    "company": "Collaboration Betters The World GmbH",
-    "location": "Frankfurt am Main",
-    "remote": false,
-    "url": "https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/data-engineer-databricks-frankfurt-am-main-381467",
-    "description": "Du begeisterst Dich für moderne Datenplattformen, skalierbare Datenpipelines und Cloud-Technologien? Du hast bereits Erfahrung mit Databricks gesammelt und möchtest Deine Expertise in anspruchsvollen Kundenprojekten weiterentwickeln?\n Dann gestalte gemeinsam mit uns die Zukunft datengetriebener Unternehmen!\n Willkommen bei CBTW – Collaboration Betters The World! Mit über 3.000 Mitarbeitenden in 21 Ländern begleiten wir unsere Kunden bei ihrer digitalen Transformation und entwickeln gemeinsam innovative technologische Lösungen.\n Aufgaben Als Data Engineer mit Schwerpunkt Databricks entwickelst Du gemeinsam mit unseren Consultants moderne Datenplattformen und unterstützt unsere Kunden dabei, ihre Daten effizient, sicher und nachhaltig nutzbar zu machen.\n Deine Aufgaben:\n Entwicklung, Implementierung und Optimierung von Datenpipelines (Batch & Streaming) mit Python, SQL, Apache Spark und Databricks\n Aufbau und Weiterentwicklung moderner Datenplattformen auf Basis von Delta Lake und Lakehouse-Architekturen\n Integration, Transformation und Bereitstellung von Daten aus unterschiedlichen Quellsystemen\n Einsatz moderner Databricks-Komponenten wie Unity Catalog und Databricks Workflows\n Sicherstellung und kontinuierliche Verbesserung von Data Quality, Performance und Zuverlässigkeit\n Unterstützung bei der Automatisierung von Datenprozessen und CI/CD-Pipelines\n Mitgestaltung technischer Lösungsansätze und moderner Datenarchitekturen\n Enge Zusammenarbeit mit Kunden und interdisziplinären Projektteams\n Qualifikation Das bringst Du mit:\n Abgeschlossenes Studium im IT- oder naturwissenschaftlichen Bereich oder eine vergleichbare Qualifikation\n Mehrjährige praktische Erfahrung im Data Engineering\n Praktische Projekterfahrung mit Databricks und Apache Spark\n Gute Programmierkenntnisse in Python und SQL\n Erfahrung in der Entwicklung und Implementierung von ETL-/ELT-Prozessen\n Verständnis moderner Datenarchitekturen wie Data Lakehouse, Delta Lake oder DWH\n Erste praktische Erfahrung…",
-    "tags": [
-      "Data Processing",
-      "Data Engineer",
-      "Unbefristeter arbeitsvertrag",
-      "berufserfahren"
-    ],
-    "jobType": "Unbefristeter arbeitsvertrag",
-    "postedAt": "2026-12-22T11:01:07.000Z",
-    "scrapedAt": "2026-12-22T13:25:01.620Z"
+    "jobType": "Full Time",
+    "postedAt": "2026-12-22T15:40:18.000Z",
+    "scrapedAt": "2026-12-22T20:39:52.748Z"
   },
   {
     "id": "arbeitnow:senior-datenbank-spezialist-business-data-engineer-analyst-22194-80-100-winterthur-326240",
@@ -78,7 +35,7 @@
     ],
     "jobType": "Unbefristeter arbeitsvertrag",
     "postedAt": "2026-12-22T09:31:11.000Z",
-    "scrapedAt": "2026-12-22T13:25:01.620Z"
+    "scrapedAt": "2026-12-22T20:39:52.748Z"
   },
   {
     "id": "greenhouse:robinhood-8464636",
@@ -94,48 +51,7 @@
       "Corporate Strategy"
     ],
     "postedAt": "2026-12-21T19:19:06.000Z",
-    "scrapedAt": "2026-12-22T13:25:02.302Z"
-  },
-  {
-    "id": "arbeitnow:senior-data-engineer-kafka-elasticsearch-bern-322194",
-    "externalId": "senior-data-engineer-kafka-elasticsearch-bern-322194",
-    "source": "arbeitnow",
-    "title": "Senior Data Engineer – Kafka & Elasticsearch",
-    "company": "PROSTAFF Schweiz GmbH",
-    "location": "Bern",
-    "remote": false,
-    "url": "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/senior-data-engineer-kafka-elasticsearch-bern-322194",
-    "description": "For our client in the telecommunications industry, we are looking for an experienced Senior Data Engineer with strong expertise in Kafka, Stream Processing and Elasticsearch to design, develop and implement modern, event-driven data products.\n Analyse existing data structures and map them to the enterprise data model.\n Design and architect Kafka-based data products.\n Define event models, data contracts and Kafka topic structures.\n Establish and implement best practices for Kafka-based data products.\n Develop, integrate and deploy data products on Kafka.\n Automate the entire data operations lifecycle, including development, deployment, validation and monitoring.\n Several years of professional experience in Data Engineering and Data Architecture.\n Strong hands-on experience with Apache Kafka, Kubernetes and Elasticsearch.\n Expert knowledge of at least one of the following technologies:\n Kafka Streams\n ksqlDB\n Apache Flink\n In-depth knowledge of search technologies, particularly Elasticsearch.\n Strong experience with automated DataOps processes and observability.\n University degree or equivalent qualification, with a strong emphasis on practical experience.\n Advanced English proficiency (C1).\n German is not required.\n Find Jobs in Switzerland on Arbeitnow",
-    "tags": [
-      "Data Processing",
-      "Data Engineer",
-      "Indefinite contract (unbefristeter arbeitsvertrag)",
-      "professional / experienced"
-    ],
-    "jobType": "Indefinite contract (unbefristeter arbeitsvertrag)",
-    "postedAt": "2026-12-21T14:31:04.000Z",
-    "scrapedAt": "2026-12-22T13:25:01.620Z"
-  },
-  {
-    "id": "arbeitnow:senior-data-engineer-kafka-data-streaming-zurich-23168",
-    "externalId": "senior-data-engineer-kafka-data-streaming-zurich-23168",
-    "source": "arbeitnow",
-    "title": "Senior Data Engineer (Kafka & Data Streaming)",
-    "company": "Coopers Group AG",
-    "location": "Zürich",
-    "remote": false,
-    "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/senior-data-engineer-kafka-data-streaming-zurich-23168",
-    "description": "................\n Für unseren Kunden aus der Telekommunikationsbranche in Bern, suchen wir eine:n motivierte:n und aufgeschlossene:n Senior Data Engineer (Kafka & Data Streaming).\n In dieser anspruchsvollen Position gestaltest du moderne Datenarchitekturen, entwickelst innovative Datenprodukte und sorgst für deren nahtlose Integration in eine leistungsfähige Datenplattform.\n Deine Aufgaben:\n Analyse bestehender Datenstrukturen und deren Abbildung auf ein übergeordnetes Datenmodell Konzeption und Entwicklung von Kafka-basierten Datenprodukten unter Berücksichtigung moderner Architekturprinzipien Definition von Event-Modellen, Data Contracts und Topic-Strukturen sowie Etablierung entsprechender Best Practices Entwicklung, Implementierung und Integration skalierbarer Datenprodukte auf Basis von Apache Kafka Sicherstellung eines automatisierten Data-Lifecycle-Managements von der Entwicklung über das Deployment bis hin zur Validierung und Überwachung Optimierung bestehender Datenarchitekturen und Datenflüsse hinsichtlich Performance, Skalierbarkeit und Zuverlässigkeit Einsatz moderner Technologien zur effizienten Verarbeitung, Bereitstellung und Suche grosser Datenmengen\n Dein Profil:\n Abgeschlossenes Studium in Informatik, Wirtschaftsinformatik oder eine vergleichbare Ausbildung mit fundierter praktischer Erfahrung Mehrjährige Berufserfahrung im Data Engineering, insbesondere in der Entwicklung und Integration datengetriebener Lösungen Fundierte Kenntnisse in Apache Kafka, Kubernetes und Elasticsearch Expertenwissen in mindestens einer der Technologien Kafka Streams, ksqlDB oder Apache Flink Ausgewiesene Erfahrung in der Konzeption und Implementierung von Event-Driven Architectures und Streaming-Datenpipelines Sehr gute Kenntnisse im automatisierten Betrieb von Datenprodukten, insbesondere in den Bereichen Development, Deployment, Validation und Observability Tiefgehendes Know-how im Bereich Search-Technologien mit Elasticsearch Analytische, strukturierte und lösungsor…",
-    "tags": [
-      "Data Processing",
-      "Data Engineer",
-      "Selbstständiger / freelancer",
-      "freelance",
-      "berufserfahren"
-    ],
-    "jobType": "Selbstständiger / freelancer",
-    "postedAt": "2026-12-21T13:30:47.000Z",
-    "scrapedAt": "2026-12-22T13:25:01.620Z"
+    "scrapedAt": "2026-12-22T20:39:53.574Z"
   },
   {
     "id": "greenhouse:affirm-8228477003",
@@ -151,7 +67,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:05.000Z",
-    "scrapedAt": "2026-12-22T13:25:02.302Z"
+    "scrapedAt": "2026-12-22T20:39:53.574Z"
   },
   {
     "id": "greenhouse:affirm-8228475003",
@@ -167,7 +83,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:04.000Z",
-    "scrapedAt": "2026-12-22T13:25:02.302Z"
+    "scrapedAt": "2026-12-22T20:39:53.574Z"
   },
   {
     "id": "greenhouse:lyft-8979257002",
@@ -183,6 +99,70 @@
       "SCC Tech"
     ],
     "postedAt": "2026-12-11T00:13:07.000Z",
-    "scrapedAt": "2026-12-22T13:25:02.302Z"
+    "scrapedAt": "2026-12-22T20:39:53.574Z"
+  },
+  {
+    "id": "greenhouse:coinbase-8447396",
+    "externalId": "coinbase:8447396",
+    "source": "greenhouse",
+    "title": "Data Analytics Engineer",
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "remote": true,
+    "url": "https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396",
+    "description": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.\n Join the Governance & Analytics team within IT as a Data Analytics Engineer and help build the governed data layer that EE & IT leadership uses to make decisions. The team ingests source data, models it into tested and version-controlled Snowflake tables, and exposes it through BI tools so every number in a leadership forum can be traced, tested, and trusted. You'll build and maintain the pipelines and models behind those numbers for assigned business domains.\n What you'll do:\n Build and maintain ETL/ELT pipelines in dbt and Airflow that load source system data into Snowflake with tested, reliable, and timely delivery.\n Design modular, reusable data models (star and snowflake schemas) for assigned business domains that serve as the single source of truth for downstream teams.\n Strengthen data quality by writing tests, monitoring checks, and documentation, and by resolving pipeline failures and data issues at their source.\n Partner with Engineering, Product, and analyst stakeholders to identify data gaps, clarify requirements, and deliver data products that support ad hoc analysis and business metrics.\n Support dashboards and visualization layers in tools like Hex, Looker, or Tableau by preparing and validating the datasets behind them.\n Develop reusable Pytho…",
+    "tags": [
+      "Enterprise Applications"
+    ],
+    "postedAt": "2026-12-08T20:58:56.000Z",
+    "scrapedAt": "2026-12-22T20:39:53.574Z"
+  },
+  {
+    "id": "greenhouse:reddit-8444915",
+    "externalId": "reddit:8444915",
+    "source": "greenhouse",
+    "title": "Staff People Analytics Engineer",
+    "company": "Reddit",
+    "location": "Remote - United States",
+    "remote": true,
+    "url": "https://job-boards.greenhouse.io/reddit/jobs/8444915",
+    "description": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com .\n Location: Remote - United States\n We are looking for a People Analytics Engineer to own the People Data pipeline end to end within Reddit’s People and Culture Platform and Data Team. You will set the technical strategy and architectural direction for our People Data foundation and personally design, build, and operate the data warehouse schemas, pipelines, integrations, and data models that bring it to life including workflow orchestration and data access controls.\n Your work will empower People and Culture teams to shape data-informed strategy, build and evaluate impactful programs, and operate more efficiently. From building trusted workforce metrics to enabling future AI-supported capabilities for the People team and the business, you will help transform how Reddit uses People Data to make decisions and get work done. This is an opportunity to co-build the future of People Data at Reddit, with meaningful ownership of both the technical foundation and the capabilities it makes possible.\n Working at the intersection of People Analytics and Data Science, People Systems, and Data Engineering, you will connect our data foundation to the workforce questions that matter most. In partnership with analytics stakeholders, you will also define and build metrics, develop dashboards, and translate complex business needs into analytical tools.\n Responsibilities:\n Own the end-to-end People Data architecture and technical roadmap, anticipating growth in data volume, source systems, and analytical needs. Assess and communicate trad…",
+    "tags": [
+      "People & Culture"
+    ],
+    "postedAt": "2026-12-08T20:11:28.000Z",
+    "scrapedAt": "2026-12-22T20:39:53.574Z"
+  },
+  {
+    "id": "greenhouse:lyft-8971624002",
+    "externalId": "lyft:8971624002",
+    "source": "greenhouse",
+    "title": "Data Engineer - Corporate Data, Analytics & AI",
+    "company": "Lyft",
+    "location": "Toronto, Canada",
+    "remote": false,
+    "url": "https://app.careerpuck.com/job-board/lyft/job/8971624002?gh_jid=8971624002",
+    "description": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.\n We believe that our data is one of our greatest assets, and the insights we derive from it are crucial to our success. The Corporate Data and Analytics team’s mission is to enable trusted Analytics, Data Science, and AI for all Corporate functions, including Finance, Marketing, People, and Enterprise.\n As a Data Engineer , you will be responsible for independently owning and delivering features and small projects that support our team's goals. You will own key components of our data systems, ensuring they are reliable, scalable, and well-maintained.\n What You’ll Do\n Feature and Project Ownership\n Independently own and deliver features and small projects on data engineering, from design to deployment, that advance the team's goals.\n Take responsibility for the development, operation, and maintenance of specific components within our data ecosystem.\n Engineering & Operational Excellence\n Contribute to investments that improve code quality, reduce technical debt, and modernize our technology stack.\n Write reliable, performant, and scalable code.\n Ensure comprehensive testing for your features, including unit and end-to-end tests.\n Monitor the stability of your deployed code, proactively identifying and fixing bugs.\n Contribute to the team's operational responsibilities, including on-call rotations and SEV handling, and propose improvements to processes.\n Develop and optimize DAGs for reliability, performance, and maintainability using Apache Airflow 2.0 and Astronomer.\n Planning & Collaboration\n Accurately evaluate and estimate the effort for assigned tasks and features.\n Participate in roadmapping discussions and provide valuable feedback.\n Write clear technical documentation and runbooks for your work.\n Lead with support as needed in code reviews, post-mortems, and planning discussions.\n Collaborate…",
+    "tags": [
+      "Corporate Engineering & IT"
+    ],
+    "postedAt": "2026-12-04T15:26:20.000Z",
+    "scrapedAt": "2026-12-22T20:39:53.574Z"
+  },
+  {
+    "id": "greenhouse:twilio-8393933",
+    "externalId": "twilio:8393933",
+    "source": "greenhouse",
+    "title": "Staff Data Engineer",
+    "company": "Twilio",
+    "location": "Remote - Ireland",
+    "remote": true,
+    "url": "https://job-boards.greenhouse.io/twilio/jobs/8393933",
+    "description": "Who we are\n At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences.\n Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.\n .\n Hiring and how we work\n We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!\n Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.\n .\n See yourself at Twilio\n Join the team as Twilio’s next Staff Data Engineer.\n About the job\n This position is needed to design, build, and optimize Twilio's next-generation unified data platforms and services to power strategic, data-driven business decisions.\n As a senior technical leader on our Enterprise Data Engineering team, you will drive a massive, highly visible transformation to unify disparate data lakes into a single, high-performance platform. By combining classic dimensional modeling with cutting-edge AI, you will accelerate data delivery at an immense scale. This is your chance to solve complex architectural challenges, mentor rising talent, and directly influence Twilio’s strategic direction.\n Responsibilities\n In this role, you’ll:\n Architect and scale high-performance data platforms to unify acquired data lakes, improving delivery speed by leveraging AI-driven workflows.\n Design robust ETL pipelines and data integration frameworks using Spark, dbt, and AWS to support rapidly gro…",
+    "tags": [
+      "Engineering"
+    ],
+    "postedAt": "2026-11-26T07:20:26.000Z",
+    "scrapedAt": "2026-12-22T20:39:53.574Z"
   }
 ]
