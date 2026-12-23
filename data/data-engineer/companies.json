@@ -53,28 +53,6 @@
     ]
   },
   {
-    "company": "Coinbase",
-    "jobCount": 4,
-    "sources": [
-      "greenhouse"
-    ],
-    "locations": [
-      "Remote - USA"
-    ],
-    "sampleTitles": [
-      "Data Analytics Engineer",
-      "Senior Market Data Engineer",
-      "Staff Data Engineer, Market Data",
-      "Senior Software Engineer, Data Engineering Platform"
-    ],
-    "officialUrls": [
-      "https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396",
-      "https://www.coinbase.com/careers/positions/8180833?gh_jid=8180833",
-      "https://www.coinbase.com/careers/positions/8144836?gh_jid=8144836",
-      "https://www.coinbase.com/careers/positions/8082199?gh_jid=8082199"
-    ]
-  },
-  {
     "company": "Lyft",
     "jobCount": 4,
     "sources": [
@@ -95,6 +73,26 @@
       "https://app.careerpuck.com/job-board/lyft/job/8971624002?gh_jid=8971624002",
       "https://app.careerpuck.com/job-board/lyft/job/8931413002?gh_jid=8931413002",
       "https://app.careerpuck.com/job-board/lyft/job/8662205002?gh_jid=8662205002"
+    ]
+  },
+  {
+    "company": "Coinbase",
+    "jobCount": 3,
+    "sources": [
+      "greenhouse"
+    ],
+    "locations": [
+      "Remote - USA"
+    ],
+    "sampleTitles": [
+      "Senior Market Data Engineer",
+      "Staff Data Engineer, Market Data",
+      "Senior Software Engineer, Data Engineering Platform"
+    ],
+    "officialUrls": [
+      "https://www.coinbase.com/careers/positions/8180833?gh_jid=8180833",
+      "https://www.coinbase.com/careers/positions/8144836?gh_jid=8144836",
+      "https://www.coinbase.com/careers/positions/8082199?gh_jid=8082199"
     ]
   },
   {
@@ -222,6 +220,54 @@
     ]
   },
   {
+    "company": "Coopers Group AG",
+    "jobCount": 1,
+    "sources": [
+      "arbeitnow"
+    ],
+    "locations": [
+      "Zürich"
+    ],
+    "sampleTitles": [
+      "Data Engineer – Azure Databricks / Data Lakehouse"
+    ],
+    "officialUrls": [
+      "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/data-engineer-azure-databricks-data-lakehouse-zurich-448388"
+    ]
+  },
+  {
+    "company": "Deliveroo",
+    "jobCount": 1,
+    "sources": [
+      "arbeitnow"
+    ],
+    "locations": [
+      "London, England, United Kingdom"
+    ],
+    "sampleTitles": [
+      "Analytics Engineering Manager"
+    ],
+    "officialUrls": [
+      "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/analytics-engineering-manager-london-321482"
+    ]
+  },
+  {
+    "company": "mewssystems",
+    "jobCount": 1,
+    "sources": [
+      "arbeitnow"
+    ],
+    "locations": [
+      "Unknown"
+    ],
+    "sampleTitles": [
+      "Senior Analytics Engineer - Finance"
+    ],
+    "officialUrls": [
+      "https://www.arbeitnow.fr/jobs/companies/mewssystems/senior-analytics-engineer-finance-53285"
+    ]
+  },
+  {
     "company": "Notion",
     "jobCount": 1,
     "sources": [
@@ -254,19 +300,19 @@
     ]
   },
   {
-    "company": "Recare Deutschland GmbH",
+    "company": "QuBit Consulting & Solutions AG",
     "jobCount": 1,
     "sources": [
       "arbeitnow"
     ],
     "locations": [
-      "Remote job"
+      "Bern, Bern, Schweiz"
     ],
     "sampleTitles": [
-      "Senior Data Engineer (m/f/d)"
+      "Senior Data Engineer - Analyse und Support"
     ],
     "officialUrls": [
-      "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-senior-data-engineer-berlin-482925"
+      "https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/senior-data-engineer-analyse-und-support-bern-22803"
     ]
   },
   {
@@ -283,22 +329,6 @@
     ],
     "officialUrls": [
       "https://job-boards.greenhouse.io/scaleai/jobs/4713597005"
-    ]
-  },
-  {
-    "company": "SmithRx",
-    "jobCount": 1,
-    "sources": [
-      "jobicy"
-    ],
-    "locations": [
-      "USA"
-    ],
-    "sampleTitles": [
-      "Senior Data Engineer"
-    ],
-    "officialUrls": [
-      "https://jobicy.com/jobs/170747-senior-data-engineer-15"
     ]
   },
   {
@@ -331,6 +361,22 @@
     ],
     "officialUrls": [
       "https://job-boards.greenhouse.io/twilio/jobs/8393933"
+    ]
+  },
+  {
+    "company": "virtual7 GmbH",
+    "jobCount": 1,
+    "sources": [
+      "arbeitnow"
+    ],
+    "locations": [
+      "Homeoffice"
+    ],
+    "sampleTitles": [
+      "Data Analytics Engineer (m/w/d)"
+    ],
+    "officialUrls": [
+      "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-345441"
     ]
   }
 ]
