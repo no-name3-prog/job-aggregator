@@ -1,41 +1,42 @@
 [
   {
-    "id": "arbeitnow:analytics-engineer-product-berlin-109253",
-    "externalId": "analytics-engineer-product-berlin-109253",
+    "id": "arbeitnow:remote-senior-data-engineer-berlin-482925",
+    "externalId": "remote-senior-data-engineer-berlin-482925",
     "source": "arbeitnow",
-    "title": "Analytics Engineer - Product (m/f/d)",
-    "company": "Voize",
-    "location": "Berlin",
-    "remote": false,
-    "url": "https://www.arbeitnow.com/jobs/companies/voize/analytics-engineer-product-berlin-109253",
-    "description": "Why voize? Because we're more than just a job!\n voize is the voice-based agentic operating system for care. Nurses speak, and voize documents, plans and takes work off their plate, so they get time back for the people they care for . More than 200,000 nurses already use voize across Germany, the US, the UK and France, and we are backed by a $50M Series A led by Balderton Capital, with support from HV Capital, Y Combinator and other leading VCs.\n Care is facing one of the biggest structural shifts of our time. Every year more people need care, whilst the workforce is shrinking drastically. In Germany alone, over 280,000 nurses could be missing by 2049 . The way care work gets done has to change; voize already saves nurses a third of their documentation time per shift, and that is only the start!\n We are building a category-defining company and growing fast, from 30 to 230 people in under 2 years, all aimed at solving a massive problem, with huge social impact. This path has not been walked before. Things are ambiguous, priorities shift and the work asks a lot of you. We work hard for the mission and the nurses who feel the difference, and we care about outcomes and impact, not hours . If you bring ambition and agency, you will thrive here.\n Your Mission As Analytics Engineer (Product) , you will make voize's product data trustworthy and reusable: define the core product metrics, connect them to business outcomes, and give teams the instrumentation and experimentation infrastructure to know whether what we ship actually improves care documentation. You will be one of our first data hires and own this space end to end.\n What you will do Define the core product data model and metrics together with Product and business owners.\n Build trusted, reusable core marts in dbt, so each metric is changed in one place and reused everywhere\n Build the pipelines that connect product data to business data.\n Establish our experimentation infrastructure.\n Evangelise strong data practi…",
+    "title": "Senior Data Engineer (m/f/d)",
+    "company": "Recare Deutschland GmbH",
+    "location": "Remote job",
+    "remote": true,
+    "url": "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-senior-data-engineer-berlin-482925",
+    "description": "As one of the leading German HealthTech companies, we are reshaping discharge management – technology-driven, patient-centered, and free from bureaucracy. In addition to our market-leading SaaS platform, we develop AI solutions that radically simplify processes in hospitals and for aftercare providers, relieve healthcare professionals, and refocus attention on patients. Today, we already connect two-thirds of all German hospitals with over 650 rehabilitation clinics and 25,000 nursing and homecare providers. With currently around 100 employees, we continue to grow – and we are looking for people with character who want to help us improve the healthcare system and solve administrative complexity across care journeys in Europe.\n Our data flows from our applications, product events and business systems, in a highly regulated healthcare context. This role exists to build the platform that makes sure that data arrives complete, on time and safe to use, so Product, leadership, RevOps and Finance work from the same numbers.\n You will be the first data engineer in a new data team that sits in Product, works across the company and reports to the Head of Data. You will own the platform that moves our data into Snowflake and shape the architecture decisions around it: which tools we build on, how pipelines are orchestrated and monitored, and how data infrastructure is managed as code.\n What to expect This is what you can expect from us as a Senior Data Engineer:\n Purposeful work – your work gives the teams serving hospitals and aftercare providers data they can trust.\n Real ownership – as the first data engineer in a new team, you shape the data platform and its tooling.\n Company culture – we believe in flat hierarchies that promote high performance and strong team dynamics. We foster an environment characterized by mutual respect, loyalty, and recognition. Together, we strive for our goals – and expect the same from you.\n Flexibility – want to pick up your child from daycare…",
     "tags": [
-      "Operations",
-      "Full Time"
+      "Product",
+      "Remote",
+      "Experienced",
+      "fulltime permanent"
     ],
-    "jobType": "Full Time",
-    "postedAt": "2026-12-22T15:40:18.000Z",
-    "scrapedAt": "2026-12-23T00:59:22.829Z"
+    "jobType": "Experienced",
+    "postedAt": "2026-12-23T03:31:45.000Z",
+    "scrapedAt": "2026-12-23T09:30:58.649Z"
   },
   {
-    "id": "arbeitnow:senior-datenbank-spezialist-business-data-engineer-analyst-22194-80-100-winterthur-326240",
-    "externalId": "senior-datenbank-spezialist-business-data-engineer-analyst-22194-80-100-winterthur-326240",
-    "source": "arbeitnow",
-    "title": "Senior Datenbank-Spezialist / Business Data Engineer & Analyst (22194 / 80–100%)",
-    "company": "IQ Plus AG",
-    "location": "Winterthur",
+    "id": "jobicy:170747",
+    "externalId": "170747",
+    "source": "jobicy",
+    "title": "Senior Data Engineer",
+    "company": "SmithRx",
+    "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/07/fa1482ea-221.jpeg",
+    "location": "USA",
     "remote": true,
-    "url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-datenbank-spezialist-business-data-engineer-analyst-22194-80-100-winterthur-326240",
-    "description": "Für unseren Kunden suchen wir einen Senior Datenbank-Spezialisten / Business Data Engineer & Analyst für die Datenaufbereitung und Datenpflege auf der zentralen Verkaufsplattform des Schweizer öffentlichen Verkehrs. Der Schwerpunkt liegt auf der Netzdatenpflege sowie der Erfassung von Tarifierungsgrundlagen (Zonenpläne, NDV-Tarifierung).\n Sie übernehmen im Rahmen des 3rd-Level-Supports die Analyse von Produktionsstörungen, führen Ursachenanalysen (Root Cause Analysis) durch und unterstützen die Entwicklungsteams bei der Fehlerbehebung. Sie erstellen und pflegen Reports, stellen Ad-hoc-Datenauszüge zur Verfügung und unterstützen das Data-Management-Team durch die Entwicklung von SQL- und PL/SQL-Skripten sowie Workarounds für fehlende GUI-Funktionalitäten.\n Zu Ihren weiteren Aufgaben gehören Datenmutationen mittels Batch-Verarbeitung, die Datenpflege im Rahmen von Fahrplan- und Tarifmassnahmen sowie das Konvertieren und Importieren von CSV- und Excel-Daten. Sie führen Simulationen auf Datenbankebene durch, stellen Testdaten bereit und unterstützen die Fachvertreter bei der Testdurchführung.\n Darüber hinaus analysieren Sie fachliche Anforderungen im Bereich der Schweizer Tarifverbünde, konzipieren neue Datenmodelle, implementieren Werkzeuge für den Datenlebenszyklus, entwickeln Prototypen und leiten Proofs of Concept (PoCs).\n Das Pensum beträgt 80–100%. Nach der Einarbeitung sind wöchentlich 20–40% Homeoffice möglich.\n Tiefgehende Kenntnisse in SQL und PL/SQL zur Entwicklung von Skripten für relationale Datenbanken\n Python-Programmierkenntnisse für die Entwicklung und Wartung von Datenwerkzeugen (Data Tools)\n Kenntnisse und Erfahrung im Schweizer öffentlichen Verkehr (Direkter Verkehr, Tarifverbünde und Transportunternehmen)\n Kenntnisse der Tarifsysteme, Streckennetze und der lokalen Geografie\n Gutes Verständnis fachlicher Konzepte und Fähigkeit, diese in technische Lösungen und Datenstrukturen zu übersetzen\n Ausgeprägtes analytisches Denkvermögen\n Fähigkeit zur Entwi…",
+    "url": "https://jobicy.com/jobs/170747-senior-data-engineer-15",
+    "description": "Who We Are:\n SmithRx is a rapidly growing, venture-backed Health-Tech company. Our mission is to disrupt the expensive and inefficient Pharmacy Benefit Management (PBM) sector by building a next-generation drug acquisition platform driven by cutting edge technology, innovative cost saving tools, and best-in-class customer service. With hundreds of millions of members onboarded since 2016, SmithRx has a solution that is resonating with clients all across the country.\n We pride ourselves for our mission-driven and collaborative culture that inspires our employees to do their best work. We believe that the U.S healthcare system is in need of transformation, and we come to work each day dedicated to making that change a reality. At our core, we are guided by our company values:\n Integrity: Our purpose guides our actions and gives us confidence in the path ahead. With unwavering honesty and dependability, we embrace the pressure of challenging the old and exemplify ethical leadership to create the new.\n Courage: We face continuous challenges with grit and resilience. We embrace the discomfort of the unknown by balancing autonomy with empathy, and ownership with vulnerability. We boldly challenge the status quo to keep moving forward—always.\n Together: The success of SmithRx reflects the strength of our partnerships and the commitment of our team. Our shared values bind us together and make us one. When one falls, we all fall; when one rises, we all rise.\n Job Summary:\n On the Data Engineering team we transform streams of data into insights that solve real world Pharmacy Benefits Management challenges. How? By leveraging LLMs where appropriate, to empower our Data Analytics and Machine Learning teams so that drug pricing is transparent and easy to understand. We deliver business impact by designing, implementing, and maintaining distributed systems to collect, aggregate, and govern pharmaceutical data. We leverage a collection of open source tools like Airflow and DBT bu…",
     "tags": [
-      "Remote",
-      "Database Administration",
-      "Unbefristeter arbeitsvertrag",
-      "berufserfahren"
+      "Data Science & Analytics",
+      "Senior"
     ],
-    "jobType": "Unbefristeter arbeitsvertrag",
-    "postedAt": "2026-12-22T09:31:11.000Z",
-    "scrapedAt": "2026-12-23T00:59:22.829Z"
+    "jobType": "Full-Time",
+    "postedAt": "2026-12-23T03:09:02.000Z",
+    "scrapedAt": "2026-12-23T09:30:58.856Z"
   },
   {
     "id": "greenhouse:robinhood-8464636",
@@ -51,7 +52,7 @@
       "Corporate Strategy"
     ],
     "postedAt": "2026-12-21T19:19:06.000Z",
-    "scrapedAt": "2026-12-23T00:59:23.338Z"
+    "scrapedAt": "2026-12-23T09:30:59.503Z"
   },
   {
     "id": "greenhouse:affirm-8228477003",
@@ -67,7 +68,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:05.000Z",
-    "scrapedAt": "2026-12-23T00:59:23.338Z"
+    "scrapedAt": "2026-12-23T09:30:59.503Z"
   },
   {
     "id": "greenhouse:affirm-8228475003",
@@ -83,7 +84,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:04.000Z",
-    "scrapedAt": "2026-12-23T00:59:23.338Z"
+    "scrapedAt": "2026-12-23T09:30:59.503Z"
   },
   {
     "id": "greenhouse:lyft-8979257002",
@@ -99,7 +100,7 @@
       "SCC Tech"
     ],
     "postedAt": "2026-12-11T00:13:07.000Z",
-    "scrapedAt": "2026-12-23T00:59:23.338Z"
+    "scrapedAt": "2026-12-23T09:30:59.503Z"
   },
   {
     "id": "greenhouse:coinbase-8447396",
@@ -115,7 +116,7 @@
       "Enterprise Applications"
     ],
     "postedAt": "2026-12-08T20:58:56.000Z",
-    "scrapedAt": "2026-12-23T00:59:23.338Z"
+    "scrapedAt": "2026-12-23T09:30:59.503Z"
   },
   {
     "id": "greenhouse:reddit-8444915",
@@ -131,7 +132,7 @@
       "People & Culture"
     ],
     "postedAt": "2026-12-08T20:11:28.000Z",
-    "scrapedAt": "2026-12-23T00:59:23.338Z"
+    "scrapedAt": "2026-12-23T09:30:59.503Z"
   },
   {
     "id": "greenhouse:lyft-8971624002",
@@ -147,7 +148,7 @@
       "Corporate Engineering & IT"
     ],
     "postedAt": "2026-12-04T15:26:20.000Z",
-    "scrapedAt": "2026-12-23T00:59:23.338Z"
+    "scrapedAt": "2026-12-23T09:30:59.503Z"
   },
   {
     "id": "greenhouse:twilio-8393933",
@@ -163,6 +164,6 @@
       "Engineering"
     ],
     "postedAt": "2026-11-26T07:20:26.000Z",
-    "scrapedAt": "2026-12-23T00:59:23.338Z"
+    "scrapedAt": "2026-12-23T09:30:59.503Z"
   }
 ]
