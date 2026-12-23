@@ -1,9 +1,9 @@
 {
   "flow": "data-engineer",
-  "lastRunAt": "2026-12-22T20:41:10.420Z",
-  "durationMs": 78092,
-  "totalJobs": 42,
-  "totalCompanies": 19,
+  "lastRunAt": "2026-12-23T01:00:10.208Z",
+  "durationMs": 47620,
+  "totalJobs": 38,
+  "totalCompanies": 18,
   "titleMatcher": "data engineer | analytics engineer | etl/elt | data platform/pipeline/warehouse | …",
   "note": "Jobs come from free public APIs and official company ATS endpoints (Greenhouse/Workday/Lever/Ashby). Not an exhaustive list of every employer worldwide. Add boards in config/ats-boards.json to expand.",
   "sources": [
@@ -24,18 +24,18 @@
     },
     {
       "source": "remoteok",
-      "fetched": 99,
+      "fetched": 100,
       "kept": 0
     },
     {
       "source": "greenhouse",
-      "fetched": 5051,
-      "kept": 30
+      "fetched": 5049,
+      "kept": 29
     },
     {
       "source": "workday",
-      "fetched": 713,
-      "kept": 9
+      "fetched": 660,
+      "kept": 6
     },
     {
       "source": "lever",
