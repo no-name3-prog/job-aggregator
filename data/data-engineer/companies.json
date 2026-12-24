@@ -53,29 +53,6 @@
     ]
   },
   {
-    "company": "Lyft",
-    "jobCount": 4,
-    "sources": [
-      "greenhouse"
-    ],
-    "locations": [
-      "Mexico City, Mexico",
-      "Toronto, Canada"
-    ],
-    "sampleTitles": [
-      "Data Engineer, Safety & Customer Care",
-      "Data Engineer - Corporate Data, Analytics & AI",
-      "Data Engineer",
-      "Data Engineer"
-    ],
-    "officialUrls": [
-      "https://app.careerpuck.com/job-board/lyft/job/8979257002?gh_jid=8979257002",
-      "https://app.careerpuck.com/job-board/lyft/job/8971624002?gh_jid=8971624002",
-      "https://app.careerpuck.com/job-board/lyft/job/8931413002?gh_jid=8931413002",
-      "https://app.careerpuck.com/job-board/lyft/job/8662205002?gh_jid=8662205002"
-    ]
-  },
-  {
     "company": "Coinbase",
     "jobCount": 3,
     "sources": [
@@ -93,6 +70,27 @@
       "https://www.coinbase.com/careers/positions/8180833?gh_jid=8180833",
       "https://www.coinbase.com/careers/positions/8144836?gh_jid=8144836",
       "https://www.coinbase.com/careers/positions/8082199?gh_jid=8082199"
+    ]
+  },
+  {
+    "company": "Lyft",
+    "jobCount": 3,
+    "sources": [
+      "greenhouse"
+    ],
+    "locations": [
+      "Mexico City, Mexico",
+      "Toronto, Canada"
+    ],
+    "sampleTitles": [
+      "Data Engineer, Safety & Customer Care",
+      "Data Engineer - Corporate Data, Analytics & AI",
+      "Data Engineer"
+    ],
+    "officialUrls": [
+      "https://app.careerpuck.com/job-board/lyft/job/8979257002?gh_jid=8979257002",
+      "https://app.careerpuck.com/job-board/lyft/job/8971624002?gh_jid=8971624002",
+      "https://app.careerpuck.com/job-board/lyft/job/8662205002?gh_jid=8662205002"
     ]
   },
   {
@@ -188,6 +186,22 @@
     ]
   },
   {
+    "company": "Adobe",
+    "jobCount": 1,
+    "sources": [
+      "workday"
+    ],
+    "locations": [
+      "Noida"
+    ],
+    "sampleTitles": [
+      "Data Engineer 3 -  PySpark, Databricks (Data & AI Governance)"
+    ],
+    "officialUrls": [
+      "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Data-Engineer-3----PySpark--Databricks--Data---AI-Governance-_R173685"
+    ]
+  },
+  {
     "company": "Airbnb",
     "jobCount": 1,
     "sources": [
@@ -201,6 +215,22 @@
     ],
     "officialUrls": [
       "https://careers.airbnb.com/positions/7998356?gh_jid=7998356"
+    ]
+  },
+  {
+    "company": "ANGI",
+    "jobCount": 1,
+    "sources": [
+      "jobicy"
+    ],
+    "locations": [
+      "USA"
+    ],
+    "sampleTitles": [
+      "Data Engineering Intern"
+    ],
+    "officialUrls": [
+      "https://jobicy.com/jobs/170963-data-engineering-intern-2"
     ]
   },
   {
@@ -242,29 +272,29 @@
       "arbeitnow"
     ],
     "locations": [
-      "London, England, United Kingdom"
+      "London"
     ],
     "sampleTitles": [
       "Analytics Engineering Manager"
     ],
     "officialUrls": [
-      "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/analytics-engineering-manager-london-321482"
+      "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/analytics-engineering-manager-london-24615"
     ]
   },
   {
-    "company": "mewssystems",
+    "company": "Eichholtz",
     "jobCount": 1,
     "sources": [
       "arbeitnow"
     ],
     "locations": [
-      "Unknown"
+      "Noordwijkerhout, Zuid-Holland, Nederland"
     ],
     "sampleTitles": [
-      "Senior Analytics Engineer - Finance"
+      "Analytics Engineer"
     ],
     "officialUrls": [
-      "https://www.arbeitnow.fr/jobs/companies/mewssystems/senior-analytics-engineer-finance-53285"
+      "https://www.arbeitnow.nl/jobs/companies/eichholtz/analytics-engineer-noordwijkerhout-426990"
     ]
   },
   {
@@ -281,6 +311,22 @@
     ],
     "officialUrls": [
       "https://jobs.ashbyhq.com/notion/73a71747-28d3-4dda-a718-77336056e687"
+    ]
+  },
+  {
+    "company": "NVIDIA",
+    "jobCount": 1,
+    "sources": [
+      "workday"
+    ],
+    "locations": [
+      "India, Pune"
+    ],
+    "sampleTitles": [
+      "Senior Data Platform Engineer"
+    ],
+    "officialUrls": [
+      "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/Senior-Data-Platform-Engineer_JR2030586"
     ]
   },
   {
@@ -364,19 +410,19 @@
     ]
   },
   {
-    "company": "virtual7 GmbH",
+    "company": "TYTAN Technologies GmbH",
     "jobCount": 1,
     "sources": [
       "arbeitnow"
     ],
     "locations": [
-      "Homeoffice"
+      "Munich, Bayern, Germany"
     ],
     "sampleTitles": [
-      "Data Analytics Engineer (m/w/d)"
+      "Working Student – Data Engineering & MLOps (m/f/d)"
     ],
     "officialUrls": [
-      "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-345441"
+      "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/working-student-data-engineering-mlops-munich-363574"
     ]
   }
 ]

@@ -1,37 +1,76 @@
 [
   {
-    "id": "arbeitnow:analytics-engineering-manager-london-321482",
-    "externalId": "analytics-engineering-manager-london-321482",
+    "id": "jobicy:170963",
+    "externalId": "170963",
+    "source": "jobicy",
+    "title": "Data Engineering Intern",
+    "company": "ANGI",
+    "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2021/09/50cccf084c34089de2274f72e18841d0.jpg",
+    "location": "USA",
+    "remote": true,
+    "url": "https://jobicy.com/jobs/170963-data-engineering-intern-2",
+    "description": "For over 30 years, Angi has powered the future of the home services industry, creating an environment where homeowners and pros benefit from more jobs done well.\n For homeowners, our platform is a reliable way to find skilled pros. For pros, we're a reliable business partner who helps them find the winnable work they want, when they want. For employees, we're an amazing place to call home. We can't wait to welcome you.\n Angi at a glance:\n Founded in 1995 as Angie’s List and rebranded in 2021\n Global company with 9 brands in 8 countries and employees worldwide\n Homeowners have turned to us for 300 million home projects and counting\n About the team:\n Angi's data engineering team helps product, analytics, data science and sales teams get reliable, self-serve data. We operate with an agent-first workflow : AI agents are our default starting point for ticket triage, initial SQL and merge request (MR) drafts, and documentation. Your role as an AI Data Engineering Intern is to direct the agents, rigorously validate their output, and own the final result in production. While the core of this role focuses on high-impact data operations and platform reliability, you will also have opportunities to take on scoped engineering projects when queue capacity and review bandwidth allow.\n How you'll work:\n Start every task by asking what an agent can do and how you'll check it\n Use our internal agent tooling and AI coding assistants as your main tools\n Verify everything an agent produces: run the query, read the diff, test the change. You own the output, not the model\n Keep a human in the loop on anything that touches data access, PII or production\n When an agent gets something wrong, write down what happened so the team can fix the skill, prompt or runbook\n What you'll do:\n Triage, troubleshoot, and route incoming data mesh support requests using agent-assisted workflows\n Conduct first-pass reviews of lakehouse migration MRs—checking conventions, automated tests, and data parity—ah…",
+    "tags": [
+      "Software Engineering",
+      "Entry-Level, Junior"
+    ],
+    "jobType": "Internship",
+    "postedAt": "2026-12-23T21:41:54.000Z",
+    "scrapedAt": "2026-12-24T01:07:39.504Z"
+  },
+  {
+    "id": "arbeitnow:working-student-data-engineering-mlops-munich-363574",
+    "externalId": "working-student-data-engineering-mlops-munich-363574",
+    "source": "arbeitnow",
+    "title": "Working Student – Data Engineering & MLOps (m/f/d)",
+    "company": "TYTAN Technologies GmbH",
+    "location": "Munich, Bayern, Germany",
+    "remote": false,
+    "url": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/working-student-data-engineering-mlops-munich-363574",
+    "description": "The PACE is fast. The expectations are high. The contribution matters. Working at TYTAN is more than a job, this is a mission. We push boundaries, think big, and hold ourselves to the highest standard. Our mission and values guide everything we do, and we're looking for people who are driven by ownership, embrace challenges, and are energized by meaningful work. If you're motivated by impact and thrive in dynamic environments, you'll fit right in.\n At TYTAN , we aim to set a global standard in autonomous air defense with AI-driven, cost-efficient systems that counter unmanned aerial threats at scale. We protect people. We protect critical infrastructure. We protect European sovereignty.\n We are looking for a working student who wants hands-on experience with real data infrastructure. Your developments will enable engineers to get valuable insights from the product operations in a way which is efficient, scalable and reliable. You can expect a lot of ambitious prototyping, participation in system design rounds and hands-on flight testing operations.\n Your roadmap to make an impact Build and test the tooling that creates, collects and aggregates our data, working alongside engineers in a small, hands-on team\n Develop and test pipelines for data creation, collection and aggregation, from devices in the field to storage\n Write Python tools for ingesting, validating, converting and processing sensor data, logs and video\n Improve and automate our DataOps workflows: data versioning, quality checks, metadata and dataset management\n Containerize tools with Docker and help run them reliably on Linux hosts and edge devices\n Support MLOps tasks such as preparing training datasets, tracking experiments and automating evaluation runs\n Write tests and documentation so your tools can be used and maintained by the whole team\n Currently enrolled in a bachelor’s or master’s programme in Computer Science, Data Science, Electrical Engineering or a related field\n Solid Python skills: yo…",
+    "tags": [
+      "Engineering",
+      "Student college",
+      "parttime fixed term"
+    ],
+    "jobType": "Student college",
+    "postedAt": "2026-12-23T21:31:54.000Z",
+    "scrapedAt": "2026-12-24T01:07:39.275Z"
+  },
+  {
+    "id": "arbeitnow:analytics-engineering-manager-london-24615",
+    "externalId": "analytics-engineering-manager-london-24615",
     "source": "arbeitnow",
     "title": "Analytics Engineering Manager",
     "company": "Deliveroo",
-    "location": "London, England, United Kingdom",
+    "location": "London",
     "remote": false,
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/analytics-engineering-manager-london-321482",
-    "description": "Our Global Structure\nDeliveroo is now part of DoorDash, bringing together teams with even greater reach, scale, and ambition. Depending on your role, you may collaborate with teammates, systems, and leaders across DoorDash and Wolt. Together, we're unlocking new possibilities as one global team.\n Join us in our mission to transform the way people shop and eat, where impact, innovation and growth drive everything we do. Our Analytics organisation sits at the heart of Deliveroo powering decision-making across our 3 sided marketplace.\n We're looking for an Analytics Engineering Manager to join our London team. This is a hybrid role, with 3 days per week on-site. In this role, you'll lead a team of Analytics Engineers embedded in a key business domain, owning the pipelines, models and metrics that power day-to-day decisions and building the data foundations your stakeholders rely on.\n About the Analytics Engineering Org\n Analytics Engineering is a core pillar of Deliveroo's Analytics organisation, alongside Data Science. With over 70 Analytics Engineers across the UK and India, we are embedded directly within product and business domains, owning the pipelines, models and metrics that power decision-making at scale: from self-serve AI-enabled analytics and experimentation through to executive reporting and strategic planning.\n The discipline is evolving fast. With new tooling changing how we work, we are shifting from building data pipelines to building AI first data products, developing rich semantic and data context layers and empowering self-serve data users. This role leads that work across a defined business domain, directly managing a team of Analytics Engineers and helping shape AE standards, culture and direction across the wider org.\n What You'll Be Doing\n Directly lead a team of Analytics Engineers embedded in a defined business domain, owning their performance, development and wellbeing\n Own the AE roadmap for your domain, identifying the highest-leverage inv…",
-    "tags": [],
-    "postedAt": "2026-12-23T15:45:24.000Z",
-    "scrapedAt": "2026-12-23T18:37:20.605Z"
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/analytics-engineering-manager-london-24615",
+    "description": "<div class=\"content-intro\"><p><strong>Our Global Structure</strong></p>\n<p><br>Deliveroo is now part of DoorDash, bringing together teams with even greater reach, scale, and ambition. Depending on your role, you may collaborate with teammates, systems, and leaders across DoorDash and Wolt. Together, we’re unlocking new possibilities as one global team.</p></div><p>Join us in our mission to transform the way people shop and eat, where impact, innovation and growth drive everything we do. Our Analytics organisation sits at the heart of Deliveroo powering decision-making across our 3 sided marketplace.</p>\n<p>We’re looking for an <strong>Analytics Engineering Manager</strong> to join our London team. This is a hybrid role, with 3 days per week on-site. In this role, you’ll lead a team of Analytics Engineers embedded in a key business domain, owning the pipelines, models and metrics that power day-to-day decisions and building the data foundations your stakeholders rely on.</p>\n<p>&nbsp;</p>\n<h1><strong>About the Analytics Engineering Org</strong></h1>\n<p>Analytics Engineering is a core pillar of Deliveroo’s Analytics organisation, alongside Data Science. With over 70 Analytics Engineers across the UK and India, we are embedded directly within product and business domains, owning the pipelines, models and metrics that power decision-making at scale: from self-serve AI-enabled analytics and experimentation through to executive reporting and strategic planning.</p>\n<p>&nbsp;</p>\n<p>The discipline is evolving fast. With new tooling changing how we work, we are shifting from building data pipelines to building AI first data products, developing rich semantic and data context layers and empowering self-serve data users. This role leads that work across a defined business domain, directly managing a team of Analytics Engineers and helping shape AE standards, culture and direction across the wider org.</p>\n<p>&nbsp;</p>\n<h1><strong>What You'll Be Doing</strong></h1>\n<ul>\n<li>…",
+    "tags": [
+      "Analytics Engineering (Data Platform)"
+    ],
+    "postedAt": "2026-12-23T18:55:28.000Z",
+    "scrapedAt": "2026-12-24T01:07:39.275Z"
   },
   {
-    "id": "arbeitnow:remote-data-analytics-engineer-bonn-345441",
-    "externalId": "remote-data-analytics-engineer-bonn-345441",
+    "id": "arbeitnow:analytics-engineer-noordwijkerhout-426990",
+    "externalId": "analytics-engineer-noordwijkerhout-426990",
     "source": "arbeitnow",
-    "title": "Data Analytics Engineer (m/w/d)",
-    "company": "virtual7 GmbH",
-    "location": "Homeoffice",
-    "remote": true,
-    "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-345441",
-    "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden einen Data Analytics Engineer (m/w/d).\n Projektstandort: Bonn\n Zeitraum: 08. Februar 2027 bis 30. Juni 2027\n Arbeitsmix: 82 Tage Remote/ 8 Tage vor Ort\n Wichtig: Remote-Arbeit nur in Deutschland möglich\n Wichtig: Projektsprache in deutsch\n Wichtig: Bereitschaft zur SÜ2 nach § 9 SÜG Geheim/Sabotageschutz\n DEINE MISSION Bei unserem Kunden wird neben der zentralen Datenspeicherung und einer Datenanalyseplattform mit aktuellen Softwaretools zur Analyse auch eine simulationsbasierte Prognosefähigkeit zur zukunftsbezogenen Nutzungssteuerung erarbeitet.\n Die Aufgaben im Detail:\n Die Anwendung auf der grundbefähigten Cloud sicherzustellen und weiterzuentwickeln\n Arbeiten mit PaaS der Data Analytics und Big Data Platform\n Es werden im Rahmen verschiedener Domänen vorhandene Datenquellen zu zentralisiert, aggregiert, aufbereitet und zu analysiert\n Aufbau und Betrieb wesentlicher Anwendungskomponenten\n Deployment-Prozesse CI/CD, Imagebestellung und Bereitstellung, Automatisierung sicherzustellen\n Schnittstellen anzubinden sowie die Nutzung der Anwendung für Analytische Aufgaben\n MUST-HAVES FÜR DIESE POSITION Abgeschlossenes Studium im Bereich Data Analytics, Mathematik, Statistik oder vergleichbare Qualifikation\n mind. 5 Jahre Erfahrung mit Python, plotly/matplotlib/seaborn, Dash, Jupyter, PySpark oder Flink, Panads, Numpy, SciPy, Statsmodels\n mind. 5 Jahre Erfahrung mit ETL/ELT Prozessen/Workflows, MinIO, Apache Airflow, Apache Iceberg, Trino\n mind. 5 Jahre Erfahrung mit Deskriptiven und induktive Statistik, Explorative Datenanalyse zur Muster- und Trenderkennung in Massendaten,\n Statistische Absicherung von Testergebnissen\n mind. 3 Jahre Erfahrung im Bereich Machine Learning, Ano…",
+    "title": "Analytics Engineer",
+    "company": "Eichholtz",
+    "location": "Noordwijkerhout, Zuid-Holland, Nederland",
+    "remote": false,
+    "url": "https://www.arbeitnow.nl/jobs/companies/eichholtz/analytics-engineer-noordwijkerhout-426990",
+    "description": "Eichholtz is an international luxury interior brand with a growing ambition in data, automation and artificial intelligence. We are looking for a pragmatic and ambitious Analytics Engineer who wants to help take our data and AI capabilities to the next level.\n You will join a four-person data and IT team and report directly to the Head of Data Analytics and Business Applications. Your work will sit at the intersection of analytics engineering, business intelligence and AI development. You will build reliable data products, develop advanced analytics solutions and help turn emerging AI opportunities into practical applications across the business.\n What you will do?\n Design, build and maintain reliable data models, datasets and pipelines for reporting and analytics.\n Translate business questions into scalable analytical solutions.\n Develop advanced analytics and AI applications using Python and modern AI development tools.\n Contribute to the development of intelligent assistants, agentic workflows and AI-powered business applications.\n Work with structured and unstructured data from systems such as ERP, CRM, PIM and e-commerce platforms.\n Improve data quality, documentation, governance and reusability across the data environment.\n Collaborate with colleagues from departments such as Sales, Purchase, Logistics, Finance and Marketing.\n Independently lead projects from initial idea and exploration through development and implementation.\n Help establish good engineering practices around version control, testing, deployment and monitoring.\n Stay up to date with developments in AI, analytics engineering and agentic systems, and assess how they can create real value for Eichholtz.\n What we are looking for?\n We are looking for a medior professional who combines technical ability with ownership and business understanding. You do not need to know everything, but you should be comfortable taking responsibility for projects and finding your way through unfamiliar problems.\n You…",
     "tags": [
-      "Customer Cluster Defense & Public Security",
-      "Remote",
-      "Experienced",
-      "freelance"
+      "ICT",
+      "Mid",
+      "fulltime fixed term"
     ],
-    "jobType": "Experienced",
-    "postedAt": "2026-12-23T12:31:53.000Z",
-    "scrapedAt": "2026-12-23T18:37:20.605Z"
+    "jobType": "Mid",
+    "postedAt": "2026-12-23T18:31:35.000Z",
+    "scrapedAt": "2026-12-24T01:07:39.275Z"
   },
   {
     "id": "arbeitnow:data-engineer-azure-databricks-data-lakehouse-zurich-448388",
@@ -42,7 +81,7 @@
     "location": "Zürich",
     "remote": true,
     "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/data-engineer-azure-databricks-data-lakehouse-zurich-448388",
-    "description": "................\n Für unseren Kunden in Österreich (Remote) , suchen wir eine:n erfahrene:n Data Engineer – Azure Databricks / Data Lakehouse.\n Deine Aufgaben:\n Weiterentwicklung und Optimierung einer modernen Data-Lakehouse-Plattform auf Basis von Azure Databricks Umsetzung von Data-Engineering- und AI-Engineering-Lösungen Entwicklung und Optimierung von Spark-Anwendungen für Batch- und Streaming-Verarbeitung Implementierung und Optimierung von Datenpartitionierung sowie Performance- und Verarbeitungsprozessen Arbeit mit Azure-Databricks-Funktionen wie Unity Catalog, Jobs und Databricks Asset Bundles (DABs) Sicherstellung von Clean Code, Engineering Best Practices und einer nachhaltigen Codequalität Anwendung von Git sowie modernen Entwicklungs- und Versionsverwaltungstools Unterstützung und Befähigung der Mitarbeitenden aus den verschiedenen Business Units im Umgang mit der Datenplattform Selbstständige Zusammenarbeit mit dem Kunden sowie fachliche Beratung und Unterstützung Dein Profil:\n Mehrjährige Erfahrung im Data Engineering und idealerweise AI Engineering Sehr gute Kenntnisse in Python und Apache Spark Fundierte Erfahrung mit Azure Databricks, insbesondere Unity Catalog, Jobs und DABs Erfahrung in der Verarbeitung und Optimierung von Batch- und Streaming-Daten Gute Kenntnisse in Clean Code, Software Engineering Best Practices und Git Grundkenntnisse in Azure, insbesondere Storage Accounts und Key Vaults DevOps-Erfahrung von Vorteil Fähigkeit, Mitarbeitende aus Fachbereichen zu befähigen und technische Sachverhalte verständlich zu vermitteln Selbstständige, strukturierte und kundenorientierte Arbeitsweise Fliessende Deutsch- und Englischkenntnisse Find Jobs in Switzerland on Arbeitnow",
+    "description": "................\n Für unseren Kunden in Österreich (Remote) , suchen wir eine:n erfahrene:n Data Engineer – Azure Databricks / Data Lakehouse.\n Deine Aufgaben:\n Weiterentwicklung und Optimierung einer modernen Data-Lakehouse-Plattform auf Basis von Azure Databricks Umsetzung von Data-Engineering- und AI-Engineering-Lösungen Entwicklung und Optimierung von Spark-Anwendungen für Batch- und Streaming-Verarbeitung Implementierung und Optimierung von Datenpartitionierung sowie Performance- und Verarbeitungsprozessen Arbeit mit Azure-Databricks-Funktionen wie Unity Catalog, Jobs und Databricks Asset Bundles (DABs) Sicherstellung von Clean Code, Engineering Best Practices und einer nachhaltigen Codequalität Anwendung von Git sowie modernen Entwicklungs- und Versionsverwaltungstools Unterstützung und Befähigung der Mitarbeitenden aus den verschiedenen Business Units im Umgang mit der Datenplattform Selbstständige Zusammenarbeit mit dem Kunden sowie fachliche Beratung und Unterstützung Dein Profil:\n Mehrjährige Erfahrung im Data Engineering und idealerweise AI Engineering Sehr gute Kenntnisse in Python und Apache Spark Fundierte Erfahrung mit Azure Databricks, insbesondere Unity Catalog, Jobs und DABs Erfahrung in der Verarbeitung und Optimierung von Batch- und Streaming-Daten Gute Kenntnisse in Clean Code, Software Engineering Best Practices und Git Grundkenntnisse in Azure, insbesondere Storage Accounts und Key Vaults DevOps-Erfahrung von Vorteil Fähigkeit, Mitarbeitende aus Fachbereichen zu befähigen und technische Sachverhalte verständlich zu vermitteln Selbstständige, strukturierte und kundenorientierte Arbeitsweise Fliessende Deutsch- und Englischkenntnisse Find more English Speaking Jobs in Switzerland on Arbeitnow",
     "tags": [
       "Remote",
       "Data Processing",
@@ -53,23 +92,7 @@
     ],
     "jobType": "Befristeter arbeitsvertrag",
     "postedAt": "2026-12-23T11:00:41.000Z",
-    "scrapedAt": "2026-12-23T18:37:20.605Z"
-  },
-  {
-    "id": "arbeitnow:senior-analytics-engineer-finance-53285",
-    "externalId": "senior-analytics-engineer-finance-53285",
-    "source": "arbeitnow",
-    "title": "Senior Analytics Engineer - Finance",
-    "company": "mewssystems",
-    "location": "Unknown",
-    "remote": false,
-    "url": "https://www.arbeitnow.fr/jobs/companies/mewssystems/senior-analytics-engineer-finance-53285",
-    "description": "<div class=\"content-intro\"><h4><strong>Help make the world more hospitable </strong></h4>\n<p>The hospitality industry is uniquely human, and it deserves technology that’s just as inspiring as the people behind it. At Mews, we’re transforming the industry with a platform that helps hotels run smarter, move faster and create better guest experiences.</p>\n<p>You’ll work with smart, curious people who care deeply about what they do. You’ll have autonomy and the trust to make good decisions and move quickly. And you’ll enjoy a real sense of purpose as you see the impact of what we’re building.</p>\n<p>If you’re motivated by ownership, curiosity and meaningful impact, and are driven to deliver consistent high performance, you’ll feel at home here.</p>\n<h4><strong>About the role</strong></h4>\n<p>Let's get into the specifics. It’s impossible to capture every nuance of a role – especially at a rapidly growing company like Mews – but if we had to distil it into a job description (which we do because this is a job description), it would be this:</p></div><p data-renderer-start-pos=\"11\" data-local-id=\"93795b139292\">We're looking for a Senior Analytics Engineer to lead the data architecture behind our most business-critical financial work: billing, regulatory reporting (<span data-highlighted=\"true\" data-vc=\"highlighted-text\"><span class=\"_1mT5xdRAKS\"><span class=\"_0nmozVaHVx _2V7sgO2M4S _3BoeIDwZ7G _30zrXRyxdf _0ReiIH7zJH\" data-testid=\"definition-highlighter\">EMI</span></span></span>), <span data-highlighted=\"true\" data-vc=\"highlighted-text\"><span class=\"_1mT5xdRAKS\"><span class=\"_0nmozVaHVx _2V7sgO2M4S _3BoeIDwZ7G _30zrXRyxdf _0ReiIH7zJH\" data-testid=\"definition-highlighter\">SOX</span></span></span> compliance, financial forecasting and executive reporting. You'll design the data solutions that finance, payments and audit teams depend on, set the standards for how analytics work ships, and mentor others on the team.</p>\n<p data-renderer-start-pos=\"400\" data-local-id=\"04e5a5743…",
-    "tags": [
-      "Operations"
-    ],
-    "postedAt": "2026-12-23T09:55:15.000Z",
-    "scrapedAt": "2026-12-23T18:37:20.605Z"
+    "scrapedAt": "2026-12-24T01:07:39.275Z"
   },
   {
     "id": "arbeitnow:senior-data-engineer-analyse-und-support-bern-22803",
@@ -88,7 +111,7 @@
     ],
     "jobType": "Experienced",
     "postedAt": "2026-12-23T09:31:28.000Z",
-    "scrapedAt": "2026-12-23T18:37:20.605Z"
+    "scrapedAt": "2026-12-24T01:07:39.275Z"
   },
   {
     "id": "greenhouse:robinhood-8464636",
@@ -104,7 +127,7 @@
       "Corporate Strategy"
     ],
     "postedAt": "2026-12-21T19:19:06.000Z",
-    "scrapedAt": "2026-12-23T18:37:21.377Z"
+    "scrapedAt": "2026-12-24T01:07:39.980Z"
   },
   {
     "id": "greenhouse:affirm-8228477003",
@@ -120,7 +143,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:05.000Z",
-    "scrapedAt": "2026-12-23T18:37:21.377Z"
+    "scrapedAt": "2026-12-24T01:07:39.980Z"
   },
   {
     "id": "greenhouse:affirm-8228475003",
@@ -136,7 +159,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:04.000Z",
-    "scrapedAt": "2026-12-23T18:37:21.377Z"
+    "scrapedAt": "2026-12-24T01:07:39.980Z"
   },
   {
     "id": "greenhouse:lyft-8979257002",
@@ -152,7 +175,7 @@
       "SCC Tech"
     ],
     "postedAt": "2026-12-11T00:13:07.000Z",
-    "scrapedAt": "2026-12-23T18:37:21.377Z"
+    "scrapedAt": "2026-12-24T01:07:39.980Z"
   },
   {
     "id": "greenhouse:reddit-8444915",
@@ -168,7 +191,7 @@
       "People & Culture"
     ],
     "postedAt": "2026-12-08T20:11:28.000Z",
-    "scrapedAt": "2026-12-23T18:37:21.377Z"
+    "scrapedAt": "2026-12-24T01:07:39.980Z"
   },
   {
     "id": "greenhouse:lyft-8971624002",
@@ -184,7 +207,7 @@
       "Corporate Engineering & IT"
     ],
     "postedAt": "2026-12-04T15:26:20.000Z",
-    "scrapedAt": "2026-12-23T18:37:21.377Z"
+    "scrapedAt": "2026-12-24T01:07:39.980Z"
   },
   {
     "id": "greenhouse:twilio-8393933",
@@ -200,7 +223,7 @@
       "Engineering"
     ],
     "postedAt": "2026-11-26T07:20:26.000Z",
-    "scrapedAt": "2026-12-23T18:37:21.377Z"
+    "scrapedAt": "2026-12-24T01:07:39.980Z"
   },
   {
     "id": "greenhouse:discord-8942144002",
@@ -216,7 +239,7 @@
       "Data Science & Engineering"
     ],
     "postedAt": "2026-11-26T01:13:44.000Z",
-    "scrapedAt": "2026-12-23T18:37:21.377Z"
+    "scrapedAt": "2026-12-24T01:07:39.980Z"
   },
   {
     "id": "greenhouse:cloudflare-8395358",
@@ -232,7 +255,7 @@
       "Security"
     ],
     "postedAt": "2026-11-17T21:48:13.000Z",
-    "scrapedAt": "2026-12-23T18:37:21.377Z"
+    "scrapedAt": "2026-12-24T01:07:39.980Z"
   },
   {
     "id": "greenhouse:block-5485151008",
@@ -248,7 +271,7 @@
       "20254 GTM Strat and Ops"
     ],
     "postedAt": "2026-11-17T15:46:55.000Z",
-    "scrapedAt": "2026-12-23T18:37:21.377Z"
+    "scrapedAt": "2026-12-24T01:07:39.980Z"
   },
   {
     "id": "greenhouse:block-5473605008",
@@ -264,23 +287,7 @@
       "30403 Foundational - Guidance - Corporate Finance & Strategy"
     ],
     "postedAt": "2026-11-12T21:53:17.000Z",
-    "scrapedAt": "2026-12-23T18:37:21.377Z"
-  },
-  {
-    "id": "greenhouse:lyft-8931413002",
-    "externalId": "lyft:8931413002",
-    "source": "greenhouse",
-    "title": "Data Engineer",
-    "company": "Lyft",
-    "location": "Toronto, Canada",
-    "remote": false,
-    "url": "https://app.careerpuck.com/job-board/lyft/job/8931413002?gh_jid=8931413002",
-    "description": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.\n Lyft is looking for experienced software engineers from a scope of disciplines. We are growing our team with people who want to build, improve and incorporate technologies that make the lives of our community more enriched. As an engineer at Lyft, you'll collaborate with teams like product, data science, analytics, and operations on code that empower us to iterate quickly, while focusing on delighting our riders and drivers.\n As a Software Engineer for Lyft Ads - you will work on one of Lyft’s newest lines of business focused on building the world’s largest transportation media network. We build products that allow brands to engage with our unique audience throughout their transportation journeys and beyond. For this role we are seeking software engineers who are passionate about backend and data engineering . You will join our Ad Infra Engineering team and contribute to building the systems and pipelines powering our ad-serving, measurement and audience platform. We work on technologies that let brands engage with our unique audience throughout their transportation journeys. This role is a great opportunity for an early-career engineer to gain experience working with distributed backend systems and large-scale data workflows, collaborating closely with product, analytics, and data science teams.\n Responsibilities:\n Develop and maintain backend systems that support real-time ad serving, campaign management, and reporting.\n Design and implement scalable data models to support analytics, targeting, and measurement use cases.\n Build and maintain data pipelines that handle ingestion, transformation, and distribution of large volumes of advertising data.\n Work with orchestration frameworks (e.g., Airflow) to schedule and monitor reliable, production-grade data workflows.\n Collaborate with cross-function…",
-    "tags": [
-      "Lyft Ads"
-    ],
-    "postedAt": "2026-11-10T15:58:08.000Z",
-    "scrapedAt": "2026-12-23T18:37:21.377Z"
+    "scrapedAt": "2026-12-24T01:07:39.980Z"
   },
   {
     "id": "ashby:notion-73a71747-28d3-4dda-a718-77336056e687",
@@ -298,7 +305,7 @@
     ],
     "jobType": "FullTime",
     "postedAt": "2026-10-28T18:42:47.956Z",
-    "scrapedAt": "2026-12-23T18:38:19.513Z"
+    "scrapedAt": "2026-12-24T01:08:33.300Z"
   },
   {
     "id": "greenhouse:anthropic-5462966008",
@@ -314,7 +321,7 @@
       "Security"
     ],
     "postedAt": "2026-10-26T22:47:43.000Z",
-    "scrapedAt": "2026-12-23T18:37:21.377Z"
+    "scrapedAt": "2026-12-24T01:07:39.980Z"
   },
   {
     "id": "greenhouse:reddit-8282760",
@@ -330,7 +337,7 @@
       "Data Science"
     ],
     "postedAt": "2026-10-14T22:03:16.000Z",
-    "scrapedAt": "2026-12-23T18:37:21.377Z"
+    "scrapedAt": "2026-12-24T01:07:39.980Z"
   },
   {
     "id": "greenhouse:block-5442647008",
@@ -346,7 +353,7 @@
       "10418 Engineering - Data & Data Science"
     ],
     "postedAt": "2026-10-08T21:28:47.000Z",
-    "scrapedAt": "2026-12-23T18:37:21.377Z"
+    "scrapedAt": "2026-12-24T01:07:39.980Z"
   },
   {
     "id": "greenhouse:block-5434325008",
@@ -362,7 +369,7 @@
       "10410 Engineering - Developer Experience"
     ],
     "postedAt": "2026-09-24T17:40:25.000Z",
-    "scrapedAt": "2026-12-23T18:37:21.377Z"
+    "scrapedAt": "2026-12-24T01:07:39.980Z"
   },
   {
     "id": "greenhouse:pinterest-8209014",
@@ -378,7 +385,7 @@
       "Oversight Engineering"
     ],
     "postedAt": "2026-09-23T18:04:05.000Z",
-    "scrapedAt": "2026-12-23T18:37:21.377Z"
+    "scrapedAt": "2026-12-24T01:07:39.980Z"
   },
   {
     "id": "greenhouse:block-5424561008",
@@ -394,7 +401,7 @@
       "10410 Engineering - Developer Experience"
     ],
     "postedAt": "2026-09-17T16:08:50.000Z",
-    "scrapedAt": "2026-12-23T18:37:21.377Z"
+    "scrapedAt": "2026-12-24T01:07:39.980Z"
   },
   {
     "id": "greenhouse:coinbase-8180833",
@@ -410,7 +417,7 @@
       "Engineering - Data"
     ],
     "postedAt": "2026-09-04T21:31:02.000Z",
-    "scrapedAt": "2026-12-23T18:37:21.377Z"
+    "scrapedAt": "2026-12-24T01:07:39.980Z"
   },
   {
     "id": "greenhouse:coinbase-8144836",
@@ -426,7 +433,7 @@
       "Engineering"
     ],
     "postedAt": "2026-08-20T21:05:21.000Z",
-    "scrapedAt": "2026-12-23T18:37:21.377Z"
+    "scrapedAt": "2026-12-24T01:07:39.980Z"
   },
   {
     "id": "greenhouse:discord-8691572002",
@@ -442,7 +449,7 @@
       "Data Science & Engineering"
     ],
     "postedAt": "2026-08-10T17:56:48.000Z",
-    "scrapedAt": "2026-12-23T18:37:21.377Z"
+    "scrapedAt": "2026-12-24T01:07:39.980Z"
   },
   {
     "id": "greenhouse:stripe-8112043",
@@ -458,7 +465,7 @@
       "8122 Data Foundations"
     ],
     "postedAt": "2026-08-06T14:27:44.000Z",
-    "scrapedAt": "2026-12-23T18:37:21.377Z"
+    "scrapedAt": "2026-12-24T01:07:39.980Z"
   },
   {
     "id": "greenhouse:lyft-8662205002",
@@ -474,7 +481,7 @@
       "SCC Tech"
     ],
     "postedAt": "2026-08-06T00:02:08.000Z",
-    "scrapedAt": "2026-12-23T18:37:21.377Z"
+    "scrapedAt": "2026-12-24T01:07:39.980Z"
   },
   {
     "id": "greenhouse:coinbase-8082199",
@@ -490,7 +497,7 @@
       "Engineering - Backend"
     ],
     "postedAt": "2026-07-24T19:33:43.000Z",
-    "scrapedAt": "2026-12-23T18:37:21.377Z"
+    "scrapedAt": "2026-12-24T01:07:39.980Z"
   },
   {
     "id": "greenhouse:cloudflare-8055118",
@@ -506,7 +513,7 @@
       "Business Intelligence"
     ],
     "postedAt": "2026-07-14T14:54:05.000Z",
-    "scrapedAt": "2026-12-23T18:37:21.377Z"
+    "scrapedAt": "2026-12-24T01:07:39.980Z"
   },
   {
     "id": "greenhouse:scaleai-4713597005",
@@ -522,7 +529,7 @@
       "Data, Technology & Systems"
     ],
     "postedAt": "2026-07-11T02:29:10.000Z",
-    "scrapedAt": "2026-12-23T18:37:21.377Z"
+    "scrapedAt": "2026-12-24T01:07:39.980Z"
   },
   {
     "id": "greenhouse:airbnb-7998356",
@@ -538,7 +545,7 @@
       "Engineering"
     ],
     "postedAt": "2026-06-10T23:39:45.000Z",
-    "scrapedAt": "2026-12-23T18:37:21.377Z"
+    "scrapedAt": "2026-12-24T01:07:39.980Z"
   },
   {
     "id": "greenhouse:robinhood-5616144",
@@ -554,7 +561,7 @@
       "ENG Data Science"
     ],
     "postedAt": "2024-01-23T00:26:13.000Z",
-    "scrapedAt": "2026-12-23T18:37:21.377Z"
+    "scrapedAt": "2026-12-24T01:07:39.980Z"
   },
   {
     "id": "workday:salesforce-JR336657",
@@ -568,7 +575,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-23T18:37:28.870Z"
+    "scrapedAt": "2026-12-24T01:07:47.370Z"
   },
   {
     "id": "workday:salesforce-JR363793",
@@ -582,7 +589,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-23T18:37:28.870Z"
+    "scrapedAt": "2026-12-24T01:07:47.370Z"
   },
   {
     "id": "workday:salesforce-JR370149",
@@ -596,7 +603,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-23T18:37:28.870Z"
+    "scrapedAt": "2026-12-24T01:07:47.370Z"
   },
   {
     "id": "workday:salesforce-JR368706",
@@ -610,7 +617,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-23T18:37:28.870Z"
+    "scrapedAt": "2026-12-24T01:07:47.370Z"
   },
   {
     "id": "workday:salesforce-JR368702",
@@ -624,7 +631,21 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-23T18:37:28.870Z"
+    "scrapedAt": "2026-12-24T01:07:47.370Z"
+  },
+  {
+    "id": "workday:nvidia-JR2030586",
+    "externalId": "nvidia:JR2030586",
+    "source": "workday",
+    "title": "Senior Data Platform Engineer",
+    "company": "NVIDIA",
+    "location": "India, Pune",
+    "remote": false,
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/Senior-Data-Platform-Engineer_JR2030586",
+    "description": "",
+    "tags": [],
+    "postedAt": null,
+    "scrapedAt": "2026-12-24T01:08:06.956Z"
   },
   {
     "id": "workday:salesforce-JR359930",
@@ -638,6 +659,20 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-23T18:37:52.039Z"
+    "scrapedAt": "2026-12-24T01:08:06.956Z"
+  },
+  {
+    "id": "workday:adobe-R173685",
+    "externalId": "adobe:R173685",
+    "source": "workday",
+    "title": "Data Engineer 3 -  PySpark, Databricks (Data & AI Governance)",
+    "company": "Adobe",
+    "location": "Noida",
+    "remote": false,
+    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Data-Engineer-3----PySpark--Databricks--Data---AI-Governance-_R173685",
+    "description": "",
+    "tags": [],
+    "postedAt": null,
+    "scrapedAt": "2026-12-24T01:08:06.956Z"
   }
 ]
