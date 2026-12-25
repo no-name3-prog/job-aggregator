@@ -53,6 +53,28 @@
     ]
   },
   {
+    "company": "capco",
+    "jobCount": 4,
+    "sources": [
+      "arbeitnow"
+    ],
+    "locations": [
+      "Unknown"
+    ],
+    "sampleTitles": [
+      "Senior Data Engineer - AWS",
+      "Senior Azure Data Engineer (Databricks)",
+      "Principal Data Engineer - AWS",
+      "Principal Azure Data Engineer (Databricks)"
+    ],
+    "officialUrls": [
+      "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-data-engineer-aws-436404",
+      "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-azure-data-engineer-databricks-341061",
+      "https://www.arbeitnow.co.uk/jobs/companies/capco/principal-data-engineer-aws-86982",
+      "https://www.arbeitnow.co.uk/jobs/companies/capco/principal-azure-data-engineer-databricks-80652"
+    ]
+  },
+  {
     "company": "Coinbase",
     "jobCount": 3,
     "sources": [
@@ -91,25 +113,6 @@
       "https://app.careerpuck.com/job-board/lyft/job/8979257002?gh_jid=8979257002",
       "https://app.careerpuck.com/job-board/lyft/job/8971624002?gh_jid=8971624002",
       "https://app.careerpuck.com/job-board/lyft/job/8662205002?gh_jid=8662205002"
-    ]
-  },
-  {
-    "company": "Adobe",
-    "jobCount": 2,
-    "sources": [
-      "workday"
-    ],
-    "locations": [
-      "2 Locations",
-      "Noida"
-    ],
-    "sampleTitles": [
-      "Staff Security Data Engineer",
-      "Data Engineer 3 -  PySpark, Databricks (Data & AI Governance)"
-    ],
-    "officialUrls": [
-      "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Staff-Security-Data-Engineer_R171875-1",
-      "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Data-Engineer-3----PySpark--Databricks--Data---AI-Governance-_R173685"
     ]
   },
   {
@@ -205,22 +208,6 @@
     ]
   },
   {
-    "company": "Accurx",
-    "jobCount": 1,
-    "sources": [
-      "arbeitnow"
-    ],
-    "locations": [
-      "London (Shoreditch)"
-    ],
-    "sampleTitles": [
-      "Senior Data Engineer"
-    ],
-    "officialUrls": [
-      "https://www.arbeitnow.co.uk/jobs/companies/accurx/senior-data-engineer-london-12139"
-    ]
-  },
-  {
     "company": "Airbnb",
     "jobCount": 1,
     "sources": [
@@ -253,35 +240,19 @@
     ]
   },
   {
-    "company": "European Dynamics",
+    "company": "Athora Netherlands",
     "jobCount": 1,
     "sources": [
       "arbeitnow"
     ],
     "locations": [
-      "Paris, France"
+      "Amsterdam, Noord-Holland, Nederland"
     ],
     "sampleTitles": [
-      "Data Engineer"
+      "Interim - Azure Data Platform Engineer"
     ],
     "officialUrls": [
-      "https://www.arbeitnow.fr/jobs/companies/european-dynamics/remote-data-engineer-paris-60367"
-    ]
-  },
-  {
-    "company": "Nearform",
-    "jobCount": 1,
-    "sources": [
-      "jobicy"
-    ],
-    "locations": [
-      "Poland"
-    ],
-    "sampleTitles": [
-      "Senior Data Engineer"
-    ],
-    "officialUrls": [
-      "https://jobicy.com/jobs/171414-senior-data-engineer-17"
+      "https://www.arbeitnow.nl/jobs/companies/athora-netherlands/interim-azure-data-platform-engineer-amsterdam-65779"
     ]
   },
   {
@@ -298,22 +269,6 @@
     ],
     "officialUrls": [
       "https://jobs.ashbyhq.com/notion/73a71747-28d3-4dda-a718-77336056e687"
-    ]
-  },
-  {
-    "company": "NVIDIA",
-    "jobCount": 1,
-    "sources": [
-      "workday"
-    ],
-    "locations": [
-      "India, Pune"
-    ],
-    "sampleTitles": [
-      "Senior Data Platform Engineer"
-    ],
-    "officialUrls": [
-      "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/Senior-Data-Platform-Engineer_JR2030586"
     ]
   },
   {
@@ -349,38 +304,6 @@
     ]
   },
   {
-    "company": "SkelTech  GmbH",
-    "jobCount": 1,
-    "sources": [
-      "arbeitnow"
-    ],
-    "locations": [
-      "Frechen"
-    ],
-    "sampleTitles": [
-      "Duales Studium Wirtschaftsinformatik - Data Engineering (m/w/d)"
-    ],
-    "officialUrls": [
-      "https://www.arbeitnow.com/jobs/companies/skeltech-gmbh/duales-studium-wirtschaftsinformatik-data-engineering-frechen-176605"
-    ]
-  },
-  {
-    "company": "Socure",
-    "jobCount": 1,
-    "sources": [
-      "jobicy"
-    ],
-    "locations": [
-      "USA"
-    ],
-    "sampleTitles": [
-      "Senior Data Engineer"
-    ],
-    "officialUrls": [
-      "https://jobicy.com/jobs/171353-senior-data-engineer-16"
-    ]
-  },
-  {
     "company": "Stripe",
     "jobCount": 1,
     "sources": [
@@ -410,6 +333,22 @@
     ],
     "officialUrls": [
       "https://job-boards.greenhouse.io/twilio/jobs/8393933"
+    ]
+  },
+  {
+    "company": "virtual7 GmbH",
+    "jobCount": 1,
+    "sources": [
+      "arbeitnow"
+    ],
+    "locations": [
+      "Homeoffice"
+    ],
+    "sampleTitles": [
+      "Senior Oracle Data Engineer (m/w/d)"
+    ],
+    "officialUrls": [
+      "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-133997"
     ]
   }
 ]
