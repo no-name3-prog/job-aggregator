@@ -1,5 +1,26 @@
 [
   {
+    "id": "arbeitnow:remote-data-engineer-paris-60367",
+    "externalId": "remote-data-engineer-paris-60367",
+    "source": "arbeitnow",
+    "title": "Data Engineer",
+    "company": "European Dynamics",
+    "location": "Paris, France",
+    "remote": true,
+    "url": "https://www.arbeitnow.fr/jobs/companies/european-dynamics/remote-data-engineer-paris-60367",
+    "description": "We currently have a vacancy for a Data Engineer fluent in English, to offer his/her services as an expert remotely (within EU) . In the context of the first assignment, the successful candidate will be integrated in the Development team of the company that will closely cooperate with a major client’s IT team.\n Your tasks\n Develop and maintain data pipelines, data marts, ETL processes, data transformations and data export processes; Design and implement analytical data models, including data historization and data lineage; Implement and maintain data quality controls, validation mechanisms and monitoring processes to ensure data accuracy, consistency and reliability; Develop and optimize data processing solutions using Azure Databricks, Python, PySpark, SQL and Delta Lake; Perform testing, troubleshooting, performance optimization and operational diagnostics of data pipelines and transformations; Support continuous application and data operations, maintenance, deployment and shared platform activities; Collaborate with the Lead Data Engineer and other technical teams to ensure reliable and efficient data processing, including regulatory data processing. Requirements\n University degree in IT combined with relevant IT professional experience of minimum 7 years; Experience in data engineering, including the development and maintenance of data pipelines, ETL processes and data marts; Experience with Azure Databricks, Apache Spark, Python and PySpark; Strong knowledge of SQL and experience with complex data transformations and query optimisation; Experience with Delta Lake and analytical data modelling; Experience in implementing data quality controls, data validation, data lineage and data historization; Experience in testing, troubleshooting, performance optimisation and operational diagnostics of data processing solutions; Experience in deployment, maintenance and operational support of data platforms and pipelines; Excellent command of the English language. Benefits…",
+    "tags": [
+      "Computer Software",
+      "PRD",
+      "Remote",
+      "Full time",
+      "mid-senior"
+    ],
+    "jobType": "Full time",
+    "postedAt": "2026-12-24T17:20:04.000Z",
+    "scrapedAt": "2026-12-25T01:02:03.089Z"
+  },
+  {
     "id": "arbeitnow:senior-analytics-engineer-i-london-363637",
     "externalId": "senior-analytics-engineer-i-london-363637",
     "source": "arbeitnow",
@@ -13,7 +34,7 @@
       "Analytics Engineering"
     ],
     "postedAt": "2026-12-24T12:55:25.000Z",
-    "scrapedAt": "2026-12-24T18:15:19.344Z"
+    "scrapedAt": "2026-12-25T01:02:03.089Z"
   },
   {
     "id": "arbeitnow:duales-studium-wirtschaftsinformatik-data-engineering-frechen-176605",
@@ -34,7 +55,7 @@
     ],
     "jobType": "Duales studium",
     "postedAt": "2026-12-24T12:00:53.000Z",
-    "scrapedAt": "2026-12-24T18:15:19.344Z"
+    "scrapedAt": "2026-12-25T01:02:03.089Z"
   },
   {
     "id": "arbeitnow:agentic-databricks-engineer-data-engineering-magdeburg-saxony-anhalt-253379",
@@ -50,7 +71,7 @@
       "Engineering"
     ],
     "postedAt": "2026-12-24T06:55:19.000Z",
-    "scrapedAt": "2026-12-24T18:15:19.344Z"
+    "scrapedAt": "2026-12-25T01:02:03.089Z"
   },
   {
     "id": "greenhouse:robinhood-8464636",
@@ -66,7 +87,7 @@
       "Corporate Strategy"
     ],
     "postedAt": "2026-12-21T19:19:06.000Z",
-    "scrapedAt": "2026-12-24T18:15:19.938Z"
+    "scrapedAt": "2026-12-25T01:02:03.575Z"
   },
   {
     "id": "greenhouse:affirm-8228477003",
@@ -82,7 +103,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:05.000Z",
-    "scrapedAt": "2026-12-24T18:15:19.938Z"
+    "scrapedAt": "2026-12-25T01:02:03.575Z"
   },
   {
     "id": "greenhouse:affirm-8228475003",
@@ -98,7 +119,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:04.000Z",
-    "scrapedAt": "2026-12-24T18:15:19.938Z"
+    "scrapedAt": "2026-12-25T01:02:03.575Z"
   },
   {
     "id": "greenhouse:lyft-8979257002",
@@ -114,7 +135,7 @@
       "SCC Tech"
     ],
     "postedAt": "2026-12-11T00:13:07.000Z",
-    "scrapedAt": "2026-12-24T18:15:19.938Z"
+    "scrapedAt": "2026-12-25T01:02:03.575Z"
   },
   {
     "id": "greenhouse:reddit-8444915",
@@ -130,7 +151,7 @@
       "People & Culture"
     ],
     "postedAt": "2026-12-08T20:11:28.000Z",
-    "scrapedAt": "2026-12-24T18:15:19.938Z"
+    "scrapedAt": "2026-12-25T01:02:03.575Z"
   },
   {
     "id": "greenhouse:lyft-8971624002",
@@ -146,22 +167,6 @@
       "Corporate Engineering & IT"
     ],
     "postedAt": "2026-12-04T15:26:20.000Z",
-    "scrapedAt": "2026-12-24T18:15:19.938Z"
-  },
-  {
-    "id": "greenhouse:twilio-8393933",
-    "externalId": "twilio:8393933",
-    "source": "greenhouse",
-    "title": "Staff Data Engineer",
-    "company": "Twilio",
-    "location": "Remote - Ireland",
-    "remote": true,
-    "url": "https://job-boards.greenhouse.io/twilio/jobs/8393933",
-    "description": "Who we are\n At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences.\n Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.\n .\n Hiring and how we work\n We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!\n Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.\n .\n See yourself at Twilio\n Join the team as Twilio’s next Staff Data Engineer.\n About the job\n This position is needed to design, build, and optimize Twilio's next-generation unified data platforms and services to power strategic, data-driven business decisions.\n As a senior technical leader on our Enterprise Data Engineering team, you will drive a massive, highly visible transformation to unify disparate data lakes into a single, high-performance platform. By combining classic dimensional modeling with cutting-edge AI, you will accelerate data delivery at an immense scale. This is your chance to solve complex architectural challenges, mentor rising talent, and directly influence Twilio’s strategic direction.\n Responsibilities\n In this role, you’ll:\n Architect and scale high-performance data platforms to unify acquired data lakes, improving delivery speed by leveraging AI-driven workflows.\n Design robust ETL pipelines and data integration frameworks using Spark, dbt, and AWS to support rapidly gro…",
-    "tags": [
-      "Engineering"
-    ],
-    "postedAt": "2026-11-26T07:20:26.000Z",
-    "scrapedAt": "2026-12-24T18:15:19.938Z"
+    "scrapedAt": "2026-12-25T01:02:03.575Z"
   }
 ]
