@@ -53,26 +53,6 @@
     ]
   },
   {
-    "company": "capco",
-    "jobCount": 3,
-    "sources": [
-      "arbeitnow"
-    ],
-    "locations": [
-      "Unknown"
-    ],
-    "sampleTitles": [
-      "Senior Data Engineer - AWS",
-      "Senior Azure Data Engineer (Databricks)",
-      "Principal Data Engineer - AWS"
-    ],
-    "officialUrls": [
-      "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-data-engineer-aws-436404",
-      "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-azure-data-engineer-databricks-341061",
-      "https://www.arbeitnow.co.uk/jobs/companies/capco/principal-data-engineer-aws-86982"
-    ]
-  },
-  {
     "company": "Coinbase",
     "jobCount": 3,
     "sources": [
@@ -148,6 +128,24 @@
     "officialUrls": [
       "https://boards.greenhouse.io/cloudflare/jobs/8395358?gh_jid=8395358",
       "https://boards.greenhouse.io/cloudflare/jobs/8055118?gh_jid=8055118"
+    ]
+  },
+  {
+    "company": "dataiku",
+    "jobCount": 2,
+    "sources": [
+      "arbeitnow"
+    ],
+    "locations": [
+      "Remote"
+    ],
+    "sampleTitles": [
+      "Sr Data Platform Engineer",
+      "Sr Data Platform Engineer"
+    ],
+    "officialUrls": [
+      "https://www.arbeitnow.co.uk/jobs/companies/dataiku/remote-sr-data-platform-engineer-448429",
+      "https://www.arbeitnow.fr/jobs/companies/dataiku/remote-sr-data-platform-engineer-440338"
     ]
   },
   {
@@ -254,6 +252,22 @@
     ]
   },
   {
+    "company": "Backmarket",
+    "jobCount": 1,
+    "sources": [
+      "arbeitnow"
+    ],
+    "locations": [
+      "Paris"
+    ],
+    "sampleTitles": [
+      "Experienced Data Engineer"
+    ],
+    "officialUrls": [
+      "https://www.arbeitnow.fr/jobs/companies/backmarket/experienced-data-engineer-paris-247755"
+    ]
+  },
+  {
     "company": "Notion",
     "jobCount": 1,
     "sources": [
@@ -331,22 +345,6 @@
     ],
     "officialUrls": [
       "https://job-boards.greenhouse.io/twilio/jobs/8393933"
-    ]
-  },
-  {
-    "company": "virtual7 GmbH",
-    "jobCount": 1,
-    "sources": [
-      "arbeitnow"
-    ],
-    "locations": [
-      "Homeoffice"
-    ],
-    "sampleTitles": [
-      "Senior Oracle Data Engineer (m/w/d)"
-    ],
-    "officialUrls": [
-      "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-133997"
     ]
   }
 ]
