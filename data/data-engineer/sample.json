@@ -1,19 +1,79 @@
 [
   {
-    "id": "arbeitnow:remote-sr-data-platform-engineer-448429",
-    "externalId": "remote-sr-data-platform-engineer-448429",
-    "source": "arbeitnow",
-    "title": "Sr Data Platform Engineer",
-    "company": "dataiku",
-    "location": "Remote",
+    "id": "jobicy:171845",
+    "externalId": "171845",
+    "source": "jobicy",
+    "title": "Analytics Engineer",
+    "company": "Solace",
+    "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/4e37a66b-221.png",
+    "location": "USA",
     "remote": true,
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/dataiku/remote-sr-data-platform-engineer-448429",
-    "description": "<div class=\"content-intro\"><p><a href=\"https://www.dataiku.com/?utm_source=newswire&amp;utm_medium=press-release&amp;utm_campaign=PlatformforAISuccess\" target=\"_blank\">Dataiku</a> is the Platform for AI Success, the enterprise orchestration layer for building, deploying, and governing AI. In a single environment, teams design and operate analytics, machine learning, and AI agents with the transparency, collaboration, and control enterprises require. Sitting above data platforms, cloud infrastructure, and AI services, Dataiku connects the full enterprise AI stack - empowering organizations to run AI across multi-vendor environments with centralized governance.<br><br>The world’s leading companies rely on Dataiku to operationalize AI and run it as a true business performance engine delivering measurable value. For more, visit the Dataiku <a href=\"https://blog.dataiku.com/?_gl=1*17edvf4*_ga*MjA1Mjk5NzY4OC4xNjY3MjMyMDUz*_ga_B3YXRYMY48*MTY2OTA1MDY5NS4xMi4xLjE2NjkwNTA2OTguNTcuMC4w\" target=\"_blank\">blog</a>, <a href=\"https://www.linkedin.com/company/dataiku/\" target=\"_blank\">LinkedIn</a>, <a href=\"https://x.com/dataiku\" target=\"_blank\">X</a>, and <a href=\"https://www.youtube.com/dataiku\" target=\"_blank\">YouTube</a>.</p></div><p>Dataiku is looking for a Sr. Data Platform Engineer to join our Enterprise Data and Analytics (EDA) team. As a member of the EDA Team, you will play a central role in delivering data &amp; GenAI solutions to fuel analytics and data-driven insights to various stakeholders and teams within the company. You will be a key technical member contributing to the Data Platform that fuels centralized analytics, embedded analytics teams, and self-service users across the organization.</p>\n<p>At this level of seniority, non-technical skills, learning &amp; teaching, and business acumen are critical, along with the expectation of technical excellence, as you will help drive technical decision-making and solutioning of key technical challenges both within the te…",
+    "url": "https://jobicy.com/jobs/171845-analytics-engineer-7",
+    "description": "About Solace\n Healthcare in the U.S. is fundamentally broken. The system is so complex that 88% of U.S. adults do not have the health literacy necessary to navigate it without help. Solace cuts through the red tape of healthcare by pairing patients with expert advocates and giving them the tools to make better decisions—and get better outcomes.\n We're a Series C startup, founded in 2022 and backed by Inspired Capital, Craft Ventures, Torch Capital, Menlo Ventures, Signalfire, and IVP. Our U.S. based team is lean, mission-driven, and growing quickly.\n Solace isn't a place to coast. We're here to redefine healthcare—and that demands urgency, precision, and heart. If you're looking to stretch yourself, sharpen your edge, and do the best work of your life alongside a team that cares deeply, you're in the right place. We’re intense, and we like it that way.\n Read more in our Bloomberg funding announcement here .\n About the Role\n At Solace, every number the business runs on and every answer an AI agent gives comes from the data models our Analytics Engineering team builds. We're looking for an Analytics Engineer who can partner with teams across Operations, Product, Finance, and more to turn an open-ended business question into a precise metric, then ship it as tested, documented code the whole company trusts.\n You'll own your models end to end: the requirements conversation, the pull request, and the follow-through after it ships. You'll turn data from patients, advocates, physicians, and payers into the dbt models and semantic-layer metrics behind self-serve analytics, from dashboards to AI agents. In healthcare data, the details are the difference. You're the kind of person who catches the edge case before it ships and takes pride in getting it right.\n What You'll Own\n A Business Domain, End to End: You'll own the data model for one or more parts of the business. You'll decide how it gets modeled and when it's ready for production.\n The Semantic Layer: You'll design t…",
     "tags": [
-      "Enterprise Data & Analytics"
+      "Data Science & Analytics",
+      "Director"
     ],
-    "postedAt": "2026-12-26T00:55:25.000Z",
-    "scrapedAt": "2026-12-26T09:22:25.824Z"
+    "jobType": "Full-Time",
+    "postedAt": "2026-12-26T13:30:46.000Z",
+    "scrapedAt": "2026-12-26T17:16:34.237Z"
+  },
+  {
+    "id": "jobicy:171818",
+    "externalId": "171818",
+    "source": "jobicy",
+    "title": "Senior Data Engineer",
+    "company": "Nebius",
+    "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/06/d90c0566-221.webp",
+    "location": "Europe,  Israel",
+    "remote": true,
+    "url": "https://jobicy.com/jobs/171818-senior-data-engineer-18",
+    "description": "About Nebius :\n Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.\n Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.\n Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&D.\n The role\n The Data Engineering team builds and operates the data platform that powers analytics, business intelligence, operational reporting, and data-driven products across Nebius. We ingest data from internal and external systems, develop reliable transformation pipelines and data models, and make trusted datasets available to business and product teams.\n We are looking for a Senior Data Engineer to own substantial parts of our data platform and deliver complex data products end to end. You will turn ambiguous business needs into pragmatic technical solutions, make architecture and implementation trade-offs, and improve the reliability, scalability, and usability of our data ecosystem.\n You will work closely with product, platform, and business teams, helping them use data effectively while ensuring that our systems remain maintainable and trustworthy as Nebius grows.\n Your responsibilities:\n Own the design, delivery, and operation of complex data pipelines, datasets, and platform components.\n Translate business and analytical requirements into scalable data models, reliable data products, and clear technical plans.\n Design and evolve data architecture, storage, processing, and orchestration patterns for large-scale wo…",
+    "tags": [
+      "Data Science & Analytics",
+      "Senior"
+    ],
+    "jobType": "Full-Time",
+    "postedAt": "2026-12-26T11:31:06.000Z",
+    "scrapedAt": "2026-12-26T17:16:34.237Z"
+  },
+  {
+    "id": "jobicy:171807",
+    "externalId": "171807",
+    "source": "jobicy",
+    "title": "Data Engineering Intern",
+    "company": "Wurl",
+    "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/11/64fbf796b5d3-221.webp",
+    "location": "Canada,  USA",
+    "remote": true,
+    "url": "https://jobicy.com/jobs/171807-data-engineering-intern-3",
+    "description": "About Wurl , LLC.\n At Wurl, our mission is to create innovative technologies and services that help accelerate the shift to streaming. At our core, we are innovators focused on driving the streaming industry forward with technologies that help connect viewers to the right content and ads. Our technology and data-driven solutions help companies reach new audiences, engage high-value viewers, and ultimately increase their revenue.\n In 2022, Wurl was acquired by AppLovin (Nasdaq: APP), a leading marketing platform, giving our employees the best of both worlds: the dynamic environment of a 150+ person startup as well as the stability of a high-growth public tech company. We invest in providing a culture that fosters passion, drives excellence, and encourages collaboration to drive innovation. Wurl is a fully-remote company that has been globally recognized for our people and technology, having been named a Great Place to Work by Fortune in 2022, 2023, and 2024; an Ad Tech Company of the Year finalist by the UK Business Tech Awards in 2023; a BIG Innovation Awards winner in 2024 and 2025; and the “Innovation in Advertising” winner by the StreamTV Awards in 2024.\n We’re looking for a Data Engineering Intern to assist in enhancing the quality and reliability of our data collection platform. This role will provide hands-on experience in data engineering, security operations, and cloud infrastructure, with guidance from experienced engineers and cross-functional teams.\n What You’ll Do\n Review and validate ETL processes for completeness and data consistency.\n Improve our data-consistency validation processes by migrating legacy and semi-manual validation processes to our new framework.\n Assist in developing monitoring and alerting systems for data consistency and configuration integrity.\n Work with the data team to analyze, streamline, automate, and improve ETL processes, including ingestion of new data sources. In particular, you’ll focus on improving the automation of our…",
+    "tags": [
+      "Data Science & Analytics",
+      "Senior"
+    ],
+    "jobType": "Internship",
+    "postedAt": "2026-12-26T10:26:06.000Z",
+    "scrapedAt": "2026-12-26T17:16:34.237Z"
+  },
+  {
+    "id": "arbeitnow:manager-customer-data-engineering-change-it-customer-services-amsterdam-401705",
+    "externalId": "manager-customer-data-engineering-change-it-customer-services-amsterdam-401705",
+    "source": "arbeitnow",
+    "title": "Manager Customer Data Engineering – Change & IT Customer Services",
+    "company": "Athora Netherlands",
+    "location": "Amsterdam, Noord-Holland, Nederland",
+    "remote": false,
+    "url": "https://www.arbeitnow.nl/jobs/companies/athora-netherlands/manager-customer-data-engineering-change-it-customer-services-amsterdam-401705",
+    "description": "Wil jij bouwen aan de datafundering van de Customer Services-organisatie van morgen?\n Als Manager Customer Data Engineering ontwikkel je een ervaren engineeringteam door naar een strategisch Data Product Team.\n Je brengt data, technologie en business samen en zorgt voor betrouwbare, herleidbare en AI-ready dataproducten.\n Zo maak je met jouw leiderschap direct impact op besluitvorming, klantbediening én de verdere digitale ontwikkeling van Athora.\n Wat je over ons moet weten? Wij zijn Athora Netherlands, een verzekeringsbedrijf met de bekende merken Zwitserleven en Reaal. Wij houden ons voornamelijk bezig met pensioenen en levensverzekeringen op de Nederlandse markt. Dat doen wij als onderdeel van een Europese groep met vestigingen in Ierland, het Verenigd Koninkrijk, België, Duitsland en Italië. Wij zijn een sterk bedrijf met ruim één miljoen klanten en we willen de komende jaren doorgroeien tot een van de belangrijkste spelers in de snel veranderende pensioenmarkt. Daarom zoeken wij mensen die niet terugdeinzen voor verandering, die van aanpakken weten, die de ambitie hebben om resultaten neer te zetten en die daarom het beste uit zichzelf en hun team weten te halen. Slimmer samen, noemen wij dat.\n Wat ga je doen? De Manager Data Customer Engineering rapporteert aan de Director Change & IT Customer Services en geeft leiding aan een team van 10 data engineers en DevOps engineers. Het team is verantwoordelijk voor betrouwbare, herleidbare en bruikbare data voor interne\nbedrijfsvoering en sturing, operationele besluitvorming, externe verantwoordingsrapportages en toekomstige AI-toepassingen binnen het Customer Services en Commerce domein. De Manager Data Engineering is verantwoordelijk voor de doorontwikkeling van het huidige\nuitvoerende data- en rapportageteam naar een strategisch Data Product Team. De rol versterkt de data engineering capability binnen Customer Services door betrouwbare, herleidbare en AI-ready dataproducten te realiseren voor operationele sturing…",
+    "tags": [
+      "Technology",
+      "Manager",
+      "contract"
+    ],
+    "jobType": "Manager",
+    "postedAt": "2026-12-26T09:31:33.000Z",
+    "scrapedAt": "2026-12-26T17:16:33.951Z"
   },
   {
     "id": "arbeitnow:remote-sr-data-platform-engineer-440338",
@@ -29,7 +89,7 @@
       "Enterprise Data & Analytics"
     ],
     "postedAt": "2026-12-26T00:55:25.000Z",
-    "scrapedAt": "2026-12-26T09:22:25.824Z"
+    "scrapedAt": "2026-12-26T17:16:33.951Z"
   },
   {
     "id": "arbeitnow:experienced-data-engineer-paris-247755",
@@ -47,7 +107,7 @@
     ],
     "jobType": "Full Time",
     "postedAt": "2026-12-26T00:40:16.000Z",
-    "scrapedAt": "2026-12-26T09:22:25.824Z"
+    "scrapedAt": "2026-12-26T17:16:33.951Z"
   },
   {
     "id": "arbeitnow:interim-azure-data-platform-engineer-amsterdam-65779",
@@ -58,7 +118,7 @@
     "location": "Amsterdam, Noord-Holland, Nederland",
     "remote": false,
     "url": "https://www.arbeitnow.nl/jobs/companies/athora-netherlands/interim-azure-data-platform-engineer-amsterdam-65779",
-    "description": "Wat je over ons moet weten? Wij zijn Athora Netherlands, een verzekeringsbedrijf met de bekende merken Zwitserleven en Reaal. Wij houden ons voornamelijk bezig met pensioenen en levensverzekeringen op de Nederlandse markt. Dat doen wij als onderdeel van een Europese groep met vestigingen in Ierland, het Verenigd Koninkrijk, België, Duitsland en Italië. Wij zijn een sterk bedrijf met ruim één miljoen klanten en wij willen de komende jaren doorgroeien tot een van de belangrijkste spelers in de snel veranderende pensioenmarkt.\n Wat ga je doen? Wij zoeken een ervaren Azure Data Platform Engineer die zich bezig gaat houden met het uitbreiden van de standaard platform functionaliteiten en beheer.\nBelangrijkste doelen:\n- Selectie en implementatie Issue management oplossing voor Data kwaliteit\n- Uitbreiding van bestaande functionaliteiten voor implementatie Data kwaliteit binnen de organisatie (dashboarding, user interface)\n #LI-DNI\n Wat vragen we van jou? - Aantoonbare ervaring met Azure cloud services en data engineering\n- Kennis van tools zoals Databricks, Azure DevOps en Terraform\n- Ervaring met het bouwen en beheren van webservices\n- Vaardigheden in Python, PySpark, SQL en CI/CD-principes\n Opdrachtgegevens Termijn: 11 maanden\n Startdatum: zo snel mogelijk\n Maximum uurtarief (excl. BTW, incl. reiskosten en brokerfee): €108,00\n Find Jobs in Netherlands on Arbeitnow",
+    "description": "Wat je over ons moet weten? Wij zijn Athora Netherlands, een verzekeringsbedrijf met de bekende merken Zwitserleven en Reaal. Wij houden ons voornamelijk bezig met pensioenen en levensverzekeringen op de Nederlandse markt. Dat doen wij als onderdeel van een Europese groep met vestigingen in Ierland, het Verenigd Koninkrijk, België, Duitsland en Italië. Wij zijn een sterk bedrijf met ruim één miljoen klanten en wij willen de komende jaren doorgroeien tot een van de belangrijkste spelers in de snel veranderende pensioenmarkt.\n Wat ga je doen? Wij zoeken een ervaren Azure Data Platform Engineer die zich bezig gaat houden met het uitbreiden van de standaard platform functionaliteiten en beheer.\nBelangrijkste doelen:\n- Selectie en implementatie Issue management oplossing voor Data kwaliteit\n- Uitbreiding van bestaande functionaliteiten voor implementatie Data kwaliteit binnen de organisatie (dashboarding, user interface)\n #LI-DNI\n Wat vragen we van jou? - Aantoonbare ervaring met Azure cloud services en data engineering\n- Kennis van tools zoals Databricks, Azure DevOps en Terraform\n- Ervaring met het bouwen en beheren van webservices\n- Vaardigheden in Python, PySpark, SQL en CI/CD-principes\n Opdrachtgegevens Termijn: 11 maanden\n Startdatum: zo snel mogelijk\n Maximum uurtarief (excl. BTW, incl. reiskosten en brokerfee): €108,00\n Find more English Speaking Jobs in Netherlands on Arbeitnow",
     "tags": [
       "Technology",
       "Experienced",
@@ -66,7 +126,7 @@
     ],
     "jobType": "Experienced",
     "postedAt": "2026-12-25T15:31:24.000Z",
-    "scrapedAt": "2026-12-26T09:22:25.824Z"
+    "scrapedAt": "2026-12-26T17:16:33.951Z"
   },
   {
     "id": "greenhouse:robinhood-8464636",
@@ -82,7 +142,7 @@
       "Corporate Strategy"
     ],
     "postedAt": "2026-12-21T19:19:06.000Z",
-    "scrapedAt": "2026-12-26T09:22:26.361Z"
+    "scrapedAt": "2026-12-26T17:16:34.790Z"
   },
   {
     "id": "greenhouse:affirm-8228477003",
@@ -98,7 +158,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:05.000Z",
-    "scrapedAt": "2026-12-26T09:22:26.361Z"
+    "scrapedAt": "2026-12-26T17:16:34.790Z"
   },
   {
     "id": "greenhouse:affirm-8228475003",
@@ -114,54 +174,6 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:04.000Z",
-    "scrapedAt": "2026-12-26T09:22:26.361Z"
-  },
-  {
-    "id": "greenhouse:lyft-8979257002",
-    "externalId": "lyft:8979257002",
-    "source": "greenhouse",
-    "title": "Data Engineer, Safety & Customer Care",
-    "company": "Lyft",
-    "location": "Mexico City, Mexico",
-    "remote": false,
-    "url": "https://app.careerpuck.com/job-board/lyft/job/8979257002?gh_jid=8979257002",
-    "description": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.\n The Safety and Customer Care (SCC) team at Lyft manages over 1.7 million monthly human and AI interactions and serves as Lyft's primary direct touchpoint with riders and drivers. We handle critical infrastructure that powers both human associates and AI agents to make riders and drivers feel safe and comfortable while riding or driving with Lyft, transforming every support interaction into a moment of genuine connection.\n As a Data Engineer on the SCC team, you will have ownership over the data modeling and pipelines that power SCC’s Associate and AI Agent Platform . Your efforts will be critical to the reliability of our pipelines, execution of third party data integrations, accurate reporting of agents performance, and efficiency improvements that can save millions of dollars / year. You will work cross-functionally to bridge Lyft's business goals with data engineering. Your efforts will allow access to business and user behavior insights, using huge amounts of Lyft data to fuel several teams such as Analytics, Data Science, Engineering, and many others.\n Responsibilities:\n Owner of the core data pipeline, responsible for scaling up data processing flow to meet the rapid data growth at Lyft\n Evolve data model and data schema based on business and engineering needs\n Implement systems tracking data quality and consistency\n Develop tools supporting self-service data pipeline management (ETL)\n SQL and MapReduce job tuning to improve data processing performance\n Write well-crafted, well-tested, readable, maintainable code\n Participate in code reviews to ensure code quality and distribute knowledge\n Collaborate cross-functionally with product, engineering, data science, and marketing teams to understand business problems and align on prioritization and solutions\n Experience:\n Bachelor's degree in Compu…",
-    "tags": [
-      "SCC Tech"
-    ],
-    "postedAt": "2026-12-11T00:13:07.000Z",
-    "scrapedAt": "2026-12-26T09:22:26.361Z"
-  },
-  {
-    "id": "greenhouse:reddit-8444915",
-    "externalId": "reddit:8444915",
-    "source": "greenhouse",
-    "title": "Staff People Analytics Engineer",
-    "company": "Reddit",
-    "location": "Remote - United States",
-    "remote": true,
-    "url": "https://job-boards.greenhouse.io/reddit/jobs/8444915",
-    "description": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com .\n Location: Remote - United States\n We are looking for a People Analytics Engineer to own the People Data pipeline end to end within Reddit’s People and Culture Platform and Data Team. You will set the technical strategy and architectural direction for our People Data foundation and personally design, build, and operate the data warehouse schemas, pipelines, integrations, and data models that bring it to life including workflow orchestration and data access controls.\n Your work will empower People and Culture teams to shape data-informed strategy, build and evaluate impactful programs, and operate more efficiently. From building trusted workforce metrics to enabling future AI-supported capabilities for the People team and the business, you will help transform how Reddit uses People Data to make decisions and get work done. This is an opportunity to co-build the future of People Data at Reddit, with meaningful ownership of both the technical foundation and the capabilities it makes possible.\n Working at the intersection of People Analytics and Data Science, People Systems, and Data Engineering, you will connect our data foundation to the workforce questions that matter most. In partnership with analytics stakeholders, you will also define and build metrics, develop dashboards, and translate complex business needs into analytical tools.\n Responsibilities:\n Own the end-to-end People Data architecture and technical roadmap, anticipating growth in data volume, source systems, and analytical needs. Assess and communicate trad…",
-    "tags": [
-      "People & Culture"
-    ],
-    "postedAt": "2026-12-08T20:11:28.000Z",
-    "scrapedAt": "2026-12-26T09:22:26.361Z"
-  },
-  {
-    "id": "greenhouse:lyft-8971624002",
-    "externalId": "lyft:8971624002",
-    "source": "greenhouse",
-    "title": "Data Engineer - Corporate Data, Analytics & AI",
-    "company": "Lyft",
-    "location": "Toronto, Canada",
-    "remote": false,
-    "url": "https://app.careerpuck.com/job-board/lyft/job/8971624002?gh_jid=8971624002",
-    "description": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.\n We believe that our data is one of our greatest assets, and the insights we derive from it are crucial to our success. The Corporate Data and Analytics team’s mission is to enable trusted Analytics, Data Science, and AI for all Corporate functions, including Finance, Marketing, People, and Enterprise.\n As a Data Engineer , you will be responsible for independently owning and delivering features and small projects that support our team's goals. You will own key components of our data systems, ensuring they are reliable, scalable, and well-maintained.\n What You’ll Do\n Feature and Project Ownership\n Independently own and deliver features and small projects on data engineering, from design to deployment, that advance the team's goals.\n Take responsibility for the development, operation, and maintenance of specific components within our data ecosystem.\n Engineering & Operational Excellence\n Contribute to investments that improve code quality, reduce technical debt, and modernize our technology stack.\n Write reliable, performant, and scalable code.\n Ensure comprehensive testing for your features, including unit and end-to-end tests.\n Monitor the stability of your deployed code, proactively identifying and fixing bugs.\n Contribute to the team's operational responsibilities, including on-call rotations and SEV handling, and propose improvements to processes.\n Develop and optimize DAGs for reliability, performance, and maintainability using Apache Airflow 2.0 and Astronomer.\n Planning & Collaboration\n Accurately evaluate and estimate the effort for assigned tasks and features.\n Participate in roadmapping discussions and provide valuable feedback.\n Write clear technical documentation and runbooks for your work.\n Lead with support as needed in code reviews, post-mortems, and planning discussions.\n Collaborate…",
-    "tags": [
-      "Corporate Engineering & IT"
-    ],
-    "postedAt": "2026-12-04T15:26:20.000Z",
-    "scrapedAt": "2026-12-26T09:22:26.361Z"
+    "scrapedAt": "2026-12-26T17:16:34.790Z"
   }
 ]
