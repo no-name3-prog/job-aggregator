@@ -1,7 +1,7 @@
 {
-  "lastRunAt": "2026-12-29T05:48:03.746Z",
-  "durationMs": 67992,
-  "totalJobs": 2844,
+  "lastRunAt": "2026-12-29T14:29:02.273Z",
+  "durationMs": 18625,
+  "totalJobs": 2744,
   "sources": [
     {
       "source": "remotive",
@@ -30,8 +30,8 @@
     },
     {
       "source": "workday",
-      "fetched": 203,
-      "kept": 203
+      "fetched": 103,
+      "kept": 103
     },
     {
       "source": "lever",
