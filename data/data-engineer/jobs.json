@@ -1,41 +1,37 @@
 [
   {
-    "id": "arbeitnow:remote-senior-data-engineer-data-platform-analytics-based-in-germany-222907",
-    "externalId": "remote-senior-data-engineer-data-platform-analytics-based-in-germany-222907",
+    "id": "arbeitnow:data-platform-engineer-mid-level-berlin-329247",
+    "externalId": "data-platform-engineer-mid-level-berlin-329247",
     "source": "arbeitnow",
-    "title": "Senior Data Engineer - Data Platform & Analytics (m/f/x) - Based in Germany",
-    "company": "Cara Care",
-    "location": "Germany",
-    "remote": true,
-    "url": "https://www.arbeitnow.com/jobs/companies/cara-care/remote-senior-data-engineer-data-platform-analytics-based-in-germany-222907",
-    "description": "Cara Care, a digital health company backed by Bayer AG, is on a mission to improve people’s digestive health through technology. As we expand our product portfolio and modernize our platform, we’re looking for a versatile, pragmatic, and forward-thinking Senior Data Engineer - Data Platform & Analytics (m/w/x) who is excited about leveraging AI and emerging technologies to shape the future of digital health.\n Your Role As a Data Engineer, you will take ownership of building and continuously evolving our central data platform . You will create the technical foundation to better understand our products, optimize business processes, evaluate marketing performance, and identify sustainable growth opportunities.\n This role combines Data Engineering, Software Engineering, and Business Analytics. Beyond processing existing data, you will actively shape how data is collected, integrated, and utilized across our technical ecosystem.\n Your Responsibilities Data Platform & Architecture Take ownership of building, operating, and continuously evolving our central data platform. Design and implement a scalable, secure, and maintainable data architecture. Develop and optimize reliable ETL/ELT pipelines. Integrate diverse data sources , including mobile applications, backend systems, CRM, marketing platforms, and digital questionnaires. Establish consistent data models and ensure data quality, availability, and traceability.\n Business Intelligence & Analytics Enable data-driven decision-making across Product, Marketing, Growth, Operations, and Management. Collaborate with stakeholders to define relevant KPIs and analytical requirements. Build dashboards, automated reports, and self-service analytics capabilities . Enable funnel analyses and provide insights into acquisition channels, campaign performance, conversion, product usage, and retention. Identify opportunities for product optimization and sustainable business growth through data. Use AI-powered tools to improve engineerin…",
+    "title": "Data Platform Engineer (Mid-Level)",
+    "company": "sumup",
+    "location": "Berlin",
+    "remote": false,
+    "url": "https://www.arbeitnow.com/jobs/companies/sumup/data-platform-engineer-mid-level-berlin-329247",
+    "description": "<p><span style=\"text-decoration: underline;\">Onsite Role - Office First</span></p>\n<h2><strong>Team description</strong></h2>\n<p>As part of the Platform tribe, we're building a self-service, AI-ready <strong>Data Platform</strong> that powers SumUp's next big bets: data, AI, and real-time analytics. Our team designs and runs the infrastructure that lets data engineers, analysts, and ML teams across the business ship reliable pipelines and products without reinventing the wheel each time. This role sits at the centre of that work, giving you a genuine chance to shape how thousands of SumUppers build with data every day.</p>\n<h2><strong>What you'll do</strong></h2>\n<ul>\n<li>Build and evolve the data platform's infrastructure (Terraform, Kubernetes, GCP), so every environment is reproducible, version-controlled, and auditable</li>\n<li>Take end-to-end ownership of the reliability, performance, and scalability of the Data and AI platforms</li>\n<li>Develop self-service features, including for ETL and orchestration, so teams can move faster without bespoke integrations</li>\n<li>Automate operations to keep the platform highly available and cost-efficient as demand grows</li>\n<li>Evaluate emerging technologies and shape adoption strategies that improve platform capabilities and business outcomes</li>\n<li>Partner with product, infrastructure, data engineering, analytics, and AI/ML teams to make the standard path easier and safer than one-off integrations</li>\n</ul>\n<h2><strong>You'll be great for this role if…</strong></h2>\n<ul>\n<li>More than 4 years of experience building <strong>internal platforms</strong> consumed by other teams, in a Data, Platform, or Software Engineering role</li>\n<li>Strong software engineering background in<strong> Python or Go</strong>, along with solid SQL skills</li>\n<li>Hands-on knowledge of infrastructure and containerisation, such as<strong> Terraform,</strong> Helm, Docker, and <strong>Kubernetes</strong></li>\n<li>Comfort working with observab…",
     "tags": [
-      "Health",
-      "Wellness and Fitness",
-      "Remote",
-      "Full time"
+      "Data Engineer/Scientist"
     ],
-    "jobType": "Full time",
-    "postedAt": "2026-12-29T06:20:19.000Z",
-    "scrapedAt": "2026-12-29T14:29:03.309Z"
+    "postedAt": "2026-12-29T18:55:28.000Z",
+    "scrapedAt": "2026-12-29T21:42:32.795Z"
   },
   {
-    "id": "arbeitnow:analytics-engineer-london-161912",
-    "externalId": "analytics-engineer-london-161912",
+    "id": "arbeitnow:senior-data-engineer-london-304763",
+    "externalId": "senior-data-engineer-london-304763",
     "source": "arbeitnow",
-    "title": "Analytics Engineer",
-    "company": "Taptapsend",
-    "location": "London",
+    "title": "Senior Data Engineer",
+    "company": "Square Enix Europe",
+    "location": "London, UK",
     "remote": false,
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/taptapsend/analytics-engineer-london-161912",
-    "description": "Tired of being told “that’s not your scope”?\n Plenty of good analysts hit the same wall: you query the data but never build the pipelines, you’re boxed into one lane, and more scope means waiting your turn. Here, it’s the opposite.\n Taptap Send moves billions of dollars a month across 6 of 7 continents . We’re probably the largest, fastest-growing money movement business you’ve never heard of. Cards, wallets, business-to-business payments, institutional payments, and new markets are all launching now, and each needs its data, reconciliations and reporting built from scratch. That’s your work.\n The job You’ll own the external reports the business can’t operate without, then automate them into reliable, reusable dbt models. From day one you’ll work with Finance, Compliance, Treasury, Product and Data Engineering to make sure every number is modelled correctly.\n Own external reporting: deliver the datasets behind month-end close and regulatory reporting, on time, every cycle.\n Automate: turn multi-day manual work into scheduled pipelines, runbooks and dbt models, so it only gets done once.\n Get ahead of launches: build reports and reconciliations as each product and market goes live, before anyone asks.\n Be first line for data requests: build models so people and AI agents can answer repeat questions themselves.\n Keep data trustworthy: build tests, checks and alerts that catch reconciliation breaks and stale data before they become incidents.\n Share what you know: peer-review code and join our weekly meetups.\n Why you’ll want it Grow as fast as you’re able. We hire for potential, not years of experience. On a lean, talent-dense team, you’ll own real work early and take on more the moment you’re ready.\n Go from querying data to designing systems. Data, product or business analyst? You don’t need to be an analytics engineer yet. Build the pipelines behind the numbers, and learn dbt, testing, automation and AI tooling from senior analytics engineers.\n Don't get boxed in.…",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/square-enix-europe/senior-data-engineer-london-304763",
+    "description": "Job Description Summary Square Enix is a leading publisher of entertainment content, known for iconic franchises such as Final Fantasy , Kingdom Hearts , Dragon Quest , NieR , Life is Strange , and Just Cause . Our mission is to create and deliver experiences that resonate deeply with the hearts and minds of our players.\n The Senior Data Engineer is a senior individual contributor responsible for designing, building and operating reliable data pipelines, services and integrations on Google Cloud. The role combines strong core data engineering with the ability to connect cloud data platforms to downstream analytics, business and customer engagement systems. The role is also outward-facing within the organisation: the Senior Data Engineer works closely with internal stakeholders to understand their data needs and helps communicate the Data Engineering team’s work, capabilities and roadmap across the business.\n Roles, Responsibilities and KPIs Design, build and operate production-grade batch and streaming data pipelines and services on Google Cloud, using technologies such as BigQuery, Pub/Sub, Dataflow and GKE.\n Develop maintainable data models, transformation logic and reusable datasets for analytics, reporting, data science and operational use cases.\n Build and maintain integrations that make trusted customer and audience data available to downstream business, marketing and customer engagement systems.\n Integrate cloud data platforms with internal and external systems using APIs, files, databases, event streams and appropriate data integration patterns, including identity mapping where required.\n Deploy and operate containerised data services and workloads using Docker and Kubernetes, with appropriate CI/CD, monitoring and production support.\n Partner with analytics, CRM, marketing and software teams to understand their needs and translate business and data requirements into scalable technical solutions.\n Act as a trusted point of contact for internal clients: proa…",
     "tags": [
-      "Finance",
+      "Data-Driven Insights",
       "Full Time"
     ],
     "jobType": "Full Time",
-    "postedAt": "2026-12-29T00:40:11.000Z",
-    "scrapedAt": "2026-12-29T14:29:03.309Z"
+    "postedAt": "2026-12-29T15:40:18.000Z",
+    "scrapedAt": "2026-12-29T21:42:32.795Z"
   },
   {
     "id": "greenhouse:robinhood-8464636",
@@ -51,7 +47,7 @@
       "Corporate Strategy"
     ],
     "postedAt": "2026-12-21T19:19:06.000Z",
-    "scrapedAt": "2026-12-29T14:29:03.934Z"
+    "scrapedAt": "2026-12-29T21:42:33.491Z"
   },
   {
     "id": "greenhouse:affirm-8228477003",
@@ -67,7 +63,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:05.000Z",
-    "scrapedAt": "2026-12-29T14:29:03.934Z"
+    "scrapedAt": "2026-12-29T21:42:33.491Z"
   },
   {
     "id": "greenhouse:affirm-8228475003",
@@ -83,7 +79,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:04.000Z",
-    "scrapedAt": "2026-12-29T14:29:03.934Z"
+    "scrapedAt": "2026-12-29T21:42:33.491Z"
   },
   {
     "id": "greenhouse:lyft-8979257002",
@@ -99,7 +95,7 @@
       "SCC Tech"
     ],
     "postedAt": "2026-12-11T00:13:07.000Z",
-    "scrapedAt": "2026-12-29T14:29:03.934Z"
+    "scrapedAt": "2026-12-29T21:42:33.491Z"
   },
   {
     "id": "greenhouse:reddit-8444915",
@@ -115,7 +111,7 @@
       "People & Culture"
     ],
     "postedAt": "2026-12-08T20:11:28.000Z",
-    "scrapedAt": "2026-12-29T14:29:03.934Z"
+    "scrapedAt": "2026-12-29T21:42:33.491Z"
   },
   {
     "id": "greenhouse:lyft-8971624002",
@@ -131,7 +127,7 @@
       "Corporate Engineering & IT"
     ],
     "postedAt": "2026-12-04T15:26:20.000Z",
-    "scrapedAt": "2026-12-29T14:29:03.934Z"
+    "scrapedAt": "2026-12-29T21:42:33.491Z"
   },
   {
     "id": "greenhouse:twilio-8393933",
@@ -147,7 +143,7 @@
       "Engineering"
     ],
     "postedAt": "2026-11-26T07:20:26.000Z",
-    "scrapedAt": "2026-12-29T14:29:03.934Z"
+    "scrapedAt": "2026-12-29T21:42:33.491Z"
   },
   {
     "id": "greenhouse:discord-8942144002",
@@ -163,7 +159,7 @@
       "Data Science & Engineering"
     ],
     "postedAt": "2026-11-26T01:13:44.000Z",
-    "scrapedAt": "2026-12-29T14:29:03.934Z"
+    "scrapedAt": "2026-12-29T21:42:33.491Z"
   },
   {
     "id": "greenhouse:cloudflare-8395358",
@@ -179,7 +175,7 @@
       "Security"
     ],
     "postedAt": "2026-11-17T21:48:13.000Z",
-    "scrapedAt": "2026-12-29T14:29:03.934Z"
+    "scrapedAt": "2026-12-29T21:42:33.491Z"
   },
   {
     "id": "greenhouse:block-5485151008",
@@ -195,7 +191,7 @@
       "20254 GTM Strat and Ops"
     ],
     "postedAt": "2026-11-17T15:46:55.000Z",
-    "scrapedAt": "2026-12-29T14:29:03.934Z"
+    "scrapedAt": "2026-12-29T21:42:33.491Z"
   },
   {
     "id": "greenhouse:block-5473605008",
@@ -211,7 +207,7 @@
       "30403 Foundational - Guidance - Corporate Finance & Strategy"
     ],
     "postedAt": "2026-11-12T21:53:17.000Z",
-    "scrapedAt": "2026-12-29T14:29:03.934Z"
+    "scrapedAt": "2026-12-29T21:42:33.491Z"
   },
   {
     "id": "ashby:notion-73a71747-28d3-4dda-a718-77336056e687",
@@ -229,7 +225,7 @@
     ],
     "jobType": "FullTime",
     "postedAt": "2026-10-28T18:42:47.956Z",
-    "scrapedAt": "2026-12-29T14:29:42.675Z"
+    "scrapedAt": "2026-12-29T21:43:35.607Z"
   },
   {
     "id": "greenhouse:anthropic-5462966008",
@@ -245,7 +241,7 @@
       "Security"
     ],
     "postedAt": "2026-10-26T22:47:43.000Z",
-    "scrapedAt": "2026-12-29T14:29:03.934Z"
+    "scrapedAt": "2026-12-29T21:42:33.491Z"
   },
   {
     "id": "greenhouse:block-5442647008",
@@ -261,7 +257,7 @@
       "10418 Engineering - Data & Data Science"
     ],
     "postedAt": "2026-10-08T21:28:47.000Z",
-    "scrapedAt": "2026-12-29T14:29:03.934Z"
+    "scrapedAt": "2026-12-29T21:42:33.491Z"
   },
   {
     "id": "greenhouse:block-5434325008",
@@ -277,7 +273,7 @@
       "10410 Engineering - Developer Experience"
     ],
     "postedAt": "2026-09-24T17:40:25.000Z",
-    "scrapedAt": "2026-12-29T14:29:03.934Z"
+    "scrapedAt": "2026-12-29T21:42:33.491Z"
   },
   {
     "id": "greenhouse:pinterest-8209014",
@@ -293,7 +289,7 @@
       "Oversight Engineering"
     ],
     "postedAt": "2026-09-23T18:04:05.000Z",
-    "scrapedAt": "2026-12-29T14:29:03.934Z"
+    "scrapedAt": "2026-12-29T21:42:33.491Z"
   },
   {
     "id": "greenhouse:block-5424561008",
@@ -309,7 +305,7 @@
       "10410 Engineering - Developer Experience"
     ],
     "postedAt": "2026-09-17T16:08:50.000Z",
-    "scrapedAt": "2026-12-29T14:29:03.934Z"
+    "scrapedAt": "2026-12-29T21:42:33.491Z"
   },
   {
     "id": "greenhouse:coinbase-8180833",
@@ -325,7 +321,7 @@
       "Engineering - Data"
     ],
     "postedAt": "2026-09-04T21:31:02.000Z",
-    "scrapedAt": "2026-12-29T14:29:03.934Z"
+    "scrapedAt": "2026-12-29T21:42:33.491Z"
   },
   {
     "id": "greenhouse:coinbase-8144836",
@@ -341,7 +337,7 @@
       "Engineering"
     ],
     "postedAt": "2026-08-20T21:05:21.000Z",
-    "scrapedAt": "2026-12-29T14:29:03.934Z"
+    "scrapedAt": "2026-12-29T21:42:33.491Z"
   },
   {
     "id": "greenhouse:discord-8691572002",
@@ -357,7 +353,7 @@
       "Data Science & Engineering"
     ],
     "postedAt": "2026-08-10T17:56:48.000Z",
-    "scrapedAt": "2026-12-29T14:29:03.934Z"
+    "scrapedAt": "2026-12-29T21:42:33.491Z"
   },
   {
     "id": "greenhouse:stripe-8112043",
@@ -373,7 +369,7 @@
       "8122 Data Foundations"
     ],
     "postedAt": "2026-08-06T14:27:44.000Z",
-    "scrapedAt": "2026-12-29T14:29:03.934Z"
+    "scrapedAt": "2026-12-29T21:42:33.491Z"
   },
   {
     "id": "greenhouse:lyft-8662205002",
@@ -389,7 +385,7 @@
       "SCC Tech"
     ],
     "postedAt": "2026-08-06T00:02:08.000Z",
-    "scrapedAt": "2026-12-29T14:29:03.934Z"
+    "scrapedAt": "2026-12-29T21:42:33.491Z"
   },
   {
     "id": "greenhouse:coinbase-8082199",
@@ -405,7 +401,7 @@
       "Engineering - Backend"
     ],
     "postedAt": "2026-07-24T19:33:43.000Z",
-    "scrapedAt": "2026-12-29T14:29:03.934Z"
+    "scrapedAt": "2026-12-29T21:42:33.491Z"
   },
   {
     "id": "greenhouse:cloudflare-8055118",
@@ -421,7 +417,7 @@
       "Business Intelligence"
     ],
     "postedAt": "2026-07-14T14:54:05.000Z",
-    "scrapedAt": "2026-12-29T14:29:03.934Z"
+    "scrapedAt": "2026-12-29T21:42:33.491Z"
   },
   {
     "id": "greenhouse:scaleai-4713597005",
@@ -437,7 +433,7 @@
       "Data, Technology & Systems"
     ],
     "postedAt": "2026-07-11T02:29:10.000Z",
-    "scrapedAt": "2026-12-29T14:29:03.934Z"
+    "scrapedAt": "2026-12-29T21:42:33.491Z"
   },
   {
     "id": "greenhouse:airbnb-7998356",
@@ -453,7 +449,7 @@
       "Engineering"
     ],
     "postedAt": "2026-06-10T23:39:45.000Z",
-    "scrapedAt": "2026-12-29T14:29:03.934Z"
+    "scrapedAt": "2026-12-29T21:42:33.491Z"
   },
   {
     "id": "greenhouse:robinhood-5616144",
@@ -469,7 +465,7 @@
       "ENG Data Science"
     ],
     "postedAt": "2024-01-23T00:26:13.000Z",
-    "scrapedAt": "2026-12-29T14:29:03.934Z"
+    "scrapedAt": "2026-12-29T21:42:33.491Z"
   },
   {
     "id": "workday:salesforce-JR336657",
@@ -483,7 +479,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-29T14:29:10.808Z"
+    "scrapedAt": "2026-12-29T21:42:40.838Z"
   },
   {
     "id": "workday:salesforce-JR363793",
@@ -497,7 +493,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-29T14:29:10.808Z"
+    "scrapedAt": "2026-12-29T21:42:40.838Z"
   },
   {
     "id": "workday:salesforce-JR370149",
@@ -511,7 +507,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-29T14:29:10.808Z"
+    "scrapedAt": "2026-12-29T21:42:40.838Z"
   },
   {
     "id": "workday:salesforce-JR368706",
@@ -525,7 +521,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-29T14:29:10.808Z"
+    "scrapedAt": "2026-12-29T21:42:40.838Z"
   },
   {
     "id": "workday:salesforce-JR368702",
@@ -539,7 +535,49 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-29T14:29:10.808Z"
+    "scrapedAt": "2026-12-29T21:42:40.838Z"
+  },
+  {
+    "id": "workday:adobe-R171875",
+    "externalId": "adobe:R171875",
+    "source": "workday",
+    "title": "Staff Security Data Engineer",
+    "company": "Adobe",
+    "location": "2 Locations",
+    "remote": false,
+    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Staff-Security-Data-Engineer_R171875-1",
+    "description": "",
+    "tags": [],
+    "postedAt": null,
+    "scrapedAt": "2026-12-29T21:42:52.020Z"
+  },
+  {
+    "id": "workday:adobe-R173685",
+    "externalId": "adobe:R173685",
+    "source": "workday",
+    "title": "Data Engineer 3 -  PySpark, Databricks (Data & AI Governance)",
+    "company": "Adobe",
+    "location": "Noida",
+    "remote": false,
+    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Data-Engineer-3----PySpark--Databricks--Data---AI-Governance-_R173685",
+    "description": "",
+    "tags": [],
+    "postedAt": null,
+    "scrapedAt": "2026-12-29T21:42:52.020Z"
+  },
+  {
+    "id": "workday:nvidia-JR2030586",
+    "externalId": "nvidia:JR2030586",
+    "source": "workday",
+    "title": "Senior Data Platform Engineer",
+    "company": "NVIDIA",
+    "location": "India, Pune",
+    "remote": false,
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/Senior-Data-Platform-Engineer_JR2030586",
+    "description": "",
+    "tags": [],
+    "postedAt": null,
+    "scrapedAt": "2026-12-29T21:43:01.033Z"
   },
   {
     "id": "workday:salesforce-JR359930",
@@ -553,6 +591,6 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-29T14:29:28.692Z"
+    "scrapedAt": "2026-12-29T21:43:01.033Z"
   }
 ]
