@@ -1,21 +1,59 @@
 [
   {
-    "id": "arbeitnow:applied-ai-frontier-data-engineering-staff-paris-287088",
-    "externalId": "applied-ai-frontier-data-engineering-staff-paris-287088",
-    "source": "arbeitnow",
-    "title": "Applied AI, Frontier Data Engineering, Staff",
-    "company": "Mistral.ai",
-    "location": "Paris",
-    "remote": false,
-    "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/applied-ai-frontier-data-engineering-staff-paris-287088",
-    "description": "About Mistral Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare, and the public sector, co-creating customized AI systems that they can run on their terms.\n We are a dynamic, collaborative team passionate about AI and its potential to transform society. Our diverse workforce thrives in competitive environments and is committed to driving innovation. Our teams are distributed between Europe, North America, Asia and the Middle East. We are creative, low-ego and team-spirited.\n About The Job\nAs a Applied AI, Frontier Data Engineering, Staff , you will build the systems behind some of the hardest problems Mistral takes on.\nYou join our team of engineers in Applied AI. We gravitate towards hard problems, decide how to solve them, and ship fast. You work closely with our customer-facing teams, and what works goes into production with our customers and across the company. When a project needs it, you work directly on customer engagements.\nWe're looking for a strong software engineer who builds end to end and has shipped ML or GenAI systems to production. You've felt the pain of models that pass every eval and fail on real data, and of quality that drifts after launch. You've also felt the data engineering pain: pipelines that break silently, schemas that change under you, and backfills that take a weekend. Data engineering is your edge. You turn messy, large-scale data into systems that hold up.\nYou think like a founder. You start from the customer's problem, not the technology. You measure success by the value you deliver, and you care about building experiences people love to use. You like working at the edge of what AI can do today, and you push past it.\nYour scope is end to end, from first prototype to production. Your depth in data architecture helps set the standard for ho…",
+    "id": "jobicy:172948",
+    "externalId": "172948",
+    "source": "jobicy",
+    "title": "Data Engineer",
+    "company": "Oddball",
+    "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2022/02/8c034287ffd7b6474f90645b1c72e60a.jpeg",
+    "location": "USA",
+    "remote": true,
+    "url": "https://jobicy.com/jobs/172948-data-engineer",
+    "description": "Oddball believes that the best products are built when companies understand and value the things they are working on. We value learning and growth and the ability to make a big impact at a small company. We believe that we can make big changes happen and improve the daily lives of millions of people by bringing quality software to the federal space.\n We’re looking for a Data Engineer to join our CMS team, building the pipelines that move Medicare claims data between legacy systems and a modern platform.\n What you'll be doing:\n Build and maintain pipelines that move and transform claims and beneficiary data\n Map data between legacy sources and the new platform\n Reconcile source and target data to confirm accuracy and completeness\n Build data quality checks into pipelines\n Troubleshoot pipeline issues and data mismatches\n Work with integration, QA, and security teams\n What you’ll bring:\n Hands-on experience building production data pipelines in cloud environments\n Strong SQL and Python skills\n Experience with AWS data services is a plus\n General healthcare or Medicare claims data experience is a plus\n Experience with legacy or mainframe data sources is a plus\n Thrives in a remote, collaborative Agile environment and genuinely enjoys working closely with data and integration teams\n Communicates clearly and openly, whether documenting a pipeline or tracking down a data issue\n Perform other related duties as assigned\n Requirements:\n Applicants must be authorized to work in the United States. In alignment with federal contract requirements, certain roles may also require U.S. citizenship and the ability to obtain and maintain a federal background investigation and/or a security clearance.\n Education:\n Bachelor's Degree\n Benefits:\n Fully remote\n Tech & Education Stipend\n Comprehensive Benefits Package\n Company Match 401(k) plan\n Flexible PTO, Paid Holidays\n Equal Opportunity Employer/Protected Veterans/Individuals with Disabilities:\n Oddball is an Equal Opportunity Employ…",
     "tags": [
-      "Solutions",
+      "Data Science & Analytics",
+      "Any"
+    ],
+    "jobType": "Full-Time",
+    "postedAt": "2026-12-29T02:16:11.000Z",
+    "scrapedAt": "2026-12-29T05:48:04.923Z"
+  },
+  {
+    "id": "jobicy:172930",
+    "externalId": "172930",
+    "source": "jobicy",
+    "title": "Senior Software Engineer, Backend (Analytics Engineering EU)",
+    "company": "Affirm",
+    "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/fac7714c-221-1.jpg",
+    "location": "Poland",
+    "remote": true,
+    "url": "https://jobicy.com/jobs/172930-senior-software-engineer-backend-analytics-engineering-eu",
+    "description": "At Affirm , we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.\n About the Engineering team\n The Engineering team builds systems that power Affirm's mission. We take pride in our craft, building reliable, performant, and scalable solutions that touch every part of the business. Whether we're enabling new ways to pay, ensuring our platforms can scale to the most demanding levels in the industry, or developing seamless servicing experiences, our focus is on solving complex problems through exceptional engineering.\n About the team\n The Data and Storage Services team is responsible for Affirm's data infrastructure across OLTP and OLAP systems, spanning critical online checkout databases, batch orchestration, streaming infrastructure, event-driven frameworks, BI, analytics tooling, large-scale data platforms, and agentic data tools such as semantic layers and internal platform data applications. Our mission is to provide trustworthy, intuitive, and cost-efficient solutions for Affirmers to secure, store, analyze, and transform data at exceptional scale.\n The vision for our team is a data platform that takes care of governance, privacy, scaling and operations, so every team at Affirm can ship trustworthy data. We build and operate the platforms behind analytics and data engineering at Affirm, including Snowflake, Databricks, dbt, Atlan and Monte Carlo, and we own Affirm's data privacy framework and the controls that Data Protection, Security and Internal Audit rely on. As Affirm grows internationally and in data volume, we are investing in data lineage, SLOs for data pipelines and more efficient platforms. If solving data platform challenges at scale excites you, come join us!\nWhat you'll do\n · You will be responsible for owning and delivering quarterly goals for your team, leading engineers on your team through ambiguity to solve open-ended problems, and e…",
+    "tags": [
+      "Software Engineering",
+      "Senior"
+    ],
+    "jobType": "Full-Time",
+    "postedAt": "2026-12-29T01:18:05.000Z",
+    "scrapedAt": "2026-12-29T05:48:04.923Z"
+  },
+  {
+    "id": "arbeitnow:analytics-engineer-london-161912",
+    "externalId": "analytics-engineer-london-161912",
+    "source": "arbeitnow",
+    "title": "Analytics Engineer",
+    "company": "Taptapsend",
+    "location": "London",
+    "remote": false,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/taptapsend/analytics-engineer-london-161912",
+    "description": "Tired of being told “that’s not your scope”?\n Plenty of good analysts hit the same wall: you query the data but never build the pipelines, you’re boxed into one lane, and more scope means waiting your turn. Here, it’s the opposite.\n Taptap Send moves billions of dollars a month across 6 of 7 continents . We’re probably the largest, fastest-growing money movement business you’ve never heard of. Cards, wallets, business-to-business payments, institutional payments, and new markets are all launching now, and each needs its data, reconciliations and reporting built from scratch. That’s your work.\n The job You’ll own the external reports the business can’t operate without, then automate them into reliable, reusable dbt models. From day one you’ll work with Finance, Compliance, Treasury, Product and Data Engineering to make sure every number is modelled correctly.\n Own external reporting: deliver the datasets behind month-end close and regulatory reporting, on time, every cycle.\n Automate: turn multi-day manual work into scheduled pipelines, runbooks and dbt models, so it only gets done once.\n Get ahead of launches: build reports and reconciliations as each product and market goes live, before anyone asks.\n Be first line for data requests: build models so people and AI agents can answer repeat questions themselves.\n Keep data trustworthy: build tests, checks and alerts that catch reconciliation breaks and stale data before they become incidents.\n Share what you know: peer-review code and join our weekly meetups.\n Why you’ll want it Grow as fast as you’re able. We hire for potential, not years of experience. On a lean, talent-dense team, you’ll own real work early and take on more the moment you’re ready.\n Go from querying data to designing systems. Data, product or business analyst? You don’t need to be an analytics engineer yet. Build the pipelines behind the numbers, and learn dbt, testing, automation and AI tooling from senior analytics engineers.\n Don't get boxed in.…",
+    "tags": [
+      "Finance",
       "Full Time"
     ],
     "jobType": "Full Time",
-    "postedAt": "2026-12-27T21:40:18.000Z",
-    "scrapedAt": "2026-12-28T21:56:40.321Z"
+    "postedAt": "2026-12-29T00:40:11.000Z",
+    "scrapedAt": "2026-12-29T05:48:04.663Z"
   },
   {
     "id": "arbeitnow:manager-customer-data-engineering-change-it-customer-services-amsterdam-401705",
@@ -34,7 +72,7 @@
     ],
     "jobType": "Manager",
     "postedAt": "2026-12-26T09:31:33.000Z",
-    "scrapedAt": "2026-12-28T21:56:40.321Z"
+    "scrapedAt": "2026-12-29T05:48:04.663Z"
   },
   {
     "id": "greenhouse:robinhood-8464636",
@@ -50,7 +88,7 @@
       "Corporate Strategy"
     ],
     "postedAt": "2026-12-21T19:19:06.000Z",
-    "scrapedAt": "2026-12-28T21:56:40.998Z"
+    "scrapedAt": "2026-12-29T05:48:57.670Z"
   },
   {
     "id": "greenhouse:affirm-8228477003",
@@ -66,7 +104,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:05.000Z",
-    "scrapedAt": "2026-12-28T21:56:40.998Z"
+    "scrapedAt": "2026-12-29T05:48:57.670Z"
   },
   {
     "id": "greenhouse:affirm-8228475003",
@@ -82,7 +120,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:04.000Z",
-    "scrapedAt": "2026-12-28T21:56:40.998Z"
+    "scrapedAt": "2026-12-29T05:48:57.670Z"
   },
   {
     "id": "greenhouse:lyft-8979257002",
@@ -98,7 +136,7 @@
       "SCC Tech"
     ],
     "postedAt": "2026-12-11T00:13:07.000Z",
-    "scrapedAt": "2026-12-28T21:56:40.998Z"
+    "scrapedAt": "2026-12-29T05:48:57.670Z"
   },
   {
     "id": "greenhouse:reddit-8444915",
@@ -114,7 +152,7 @@
       "People & Culture"
     ],
     "postedAt": "2026-12-08T20:11:28.000Z",
-    "scrapedAt": "2026-12-28T21:56:40.998Z"
+    "scrapedAt": "2026-12-29T05:48:57.670Z"
   },
   {
     "id": "greenhouse:lyft-8971624002",
@@ -130,7 +168,7 @@
       "Corporate Engineering & IT"
     ],
     "postedAt": "2026-12-04T15:26:20.000Z",
-    "scrapedAt": "2026-12-28T21:56:40.998Z"
+    "scrapedAt": "2026-12-29T05:48:57.670Z"
   },
   {
     "id": "greenhouse:twilio-8393933",
@@ -146,7 +184,7 @@
       "Engineering"
     ],
     "postedAt": "2026-11-26T07:20:26.000Z",
-    "scrapedAt": "2026-12-28T21:56:40.998Z"
+    "scrapedAt": "2026-12-29T05:48:57.670Z"
   },
   {
     "id": "greenhouse:discord-8942144002",
@@ -162,7 +200,7 @@
       "Data Science & Engineering"
     ],
     "postedAt": "2026-11-26T01:13:44.000Z",
-    "scrapedAt": "2026-12-28T21:56:40.998Z"
+    "scrapedAt": "2026-12-29T05:48:57.670Z"
   },
   {
     "id": "greenhouse:cloudflare-8395358",
@@ -178,7 +216,7 @@
       "Security"
     ],
     "postedAt": "2026-11-17T21:48:13.000Z",
-    "scrapedAt": "2026-12-28T21:56:40.998Z"
+    "scrapedAt": "2026-12-29T05:48:57.670Z"
   },
   {
     "id": "greenhouse:block-5485151008",
@@ -194,7 +232,7 @@
       "20254 GTM Strat and Ops"
     ],
     "postedAt": "2026-11-17T15:46:55.000Z",
-    "scrapedAt": "2026-12-28T21:56:40.998Z"
+    "scrapedAt": "2026-12-29T05:48:57.670Z"
   },
   {
     "id": "greenhouse:block-5473605008",
@@ -210,7 +248,7 @@
       "30403 Foundational - Guidance - Corporate Finance & Strategy"
     ],
     "postedAt": "2026-11-12T21:53:17.000Z",
-    "scrapedAt": "2026-12-28T21:56:40.998Z"
+    "scrapedAt": "2026-12-29T05:48:57.670Z"
   },
   {
     "id": "ashby:notion-73a71747-28d3-4dda-a718-77336056e687",
@@ -228,7 +266,7 @@
     ],
     "jobType": "FullTime",
     "postedAt": "2026-10-28T18:42:47.956Z",
-    "scrapedAt": "2026-12-28T21:57:21.557Z"
+    "scrapedAt": "2026-12-29T05:50:39.879Z"
   },
   {
     "id": "greenhouse:anthropic-5462966008",
@@ -244,7 +282,7 @@
       "Security"
     ],
     "postedAt": "2026-10-26T22:47:43.000Z",
-    "scrapedAt": "2026-12-28T21:56:40.998Z"
+    "scrapedAt": "2026-12-29T05:48:57.670Z"
   },
   {
     "id": "greenhouse:block-5442647008",
@@ -260,7 +298,7 @@
       "10418 Engineering - Data & Data Science"
     ],
     "postedAt": "2026-10-08T21:28:47.000Z",
-    "scrapedAt": "2026-12-28T21:56:40.998Z"
+    "scrapedAt": "2026-12-29T05:48:57.670Z"
   },
   {
     "id": "greenhouse:block-5434325008",
@@ -276,7 +314,7 @@
       "10410 Engineering - Developer Experience"
     ],
     "postedAt": "2026-09-24T17:40:25.000Z",
-    "scrapedAt": "2026-12-28T21:56:40.998Z"
+    "scrapedAt": "2026-12-29T05:48:57.670Z"
   },
   {
     "id": "greenhouse:pinterest-8209014",
@@ -292,7 +330,7 @@
       "Oversight Engineering"
     ],
     "postedAt": "2026-09-23T18:04:05.000Z",
-    "scrapedAt": "2026-12-28T21:56:40.998Z"
+    "scrapedAt": "2026-12-29T05:48:57.670Z"
   },
   {
     "id": "greenhouse:block-5424561008",
@@ -308,7 +346,7 @@
       "10410 Engineering - Developer Experience"
     ],
     "postedAt": "2026-09-17T16:08:50.000Z",
-    "scrapedAt": "2026-12-28T21:56:40.998Z"
+    "scrapedAt": "2026-12-29T05:48:57.670Z"
   },
   {
     "id": "greenhouse:coinbase-8180833",
@@ -324,7 +362,7 @@
       "Engineering - Data"
     ],
     "postedAt": "2026-09-04T21:31:02.000Z",
-    "scrapedAt": "2026-12-28T21:56:40.998Z"
+    "scrapedAt": "2026-12-29T05:48:57.670Z"
   },
   {
     "id": "greenhouse:coinbase-8144836",
@@ -340,7 +378,7 @@
       "Engineering"
     ],
     "postedAt": "2026-08-20T21:05:21.000Z",
-    "scrapedAt": "2026-12-28T21:56:40.998Z"
+    "scrapedAt": "2026-12-29T05:48:57.670Z"
   },
   {
     "id": "greenhouse:discord-8691572002",
@@ -356,7 +394,7 @@
       "Data Science & Engineering"
     ],
     "postedAt": "2026-08-10T17:56:48.000Z",
-    "scrapedAt": "2026-12-28T21:56:40.998Z"
+    "scrapedAt": "2026-12-29T05:48:57.670Z"
   },
   {
     "id": "greenhouse:stripe-8112043",
@@ -372,7 +410,7 @@
       "8122 Data Foundations"
     ],
     "postedAt": "2026-08-06T14:27:44.000Z",
-    "scrapedAt": "2026-12-28T21:56:40.998Z"
+    "scrapedAt": "2026-12-29T05:48:57.670Z"
   },
   {
     "id": "greenhouse:lyft-8662205002",
@@ -388,7 +426,7 @@
       "SCC Tech"
     ],
     "postedAt": "2026-08-06T00:02:08.000Z",
-    "scrapedAt": "2026-12-28T21:56:40.998Z"
+    "scrapedAt": "2026-12-29T05:48:57.670Z"
   },
   {
     "id": "greenhouse:coinbase-8082199",
@@ -404,7 +442,7 @@
       "Engineering - Backend"
     ],
     "postedAt": "2026-07-24T19:33:43.000Z",
-    "scrapedAt": "2026-12-28T21:56:40.998Z"
+    "scrapedAt": "2026-12-29T05:48:57.670Z"
   },
   {
     "id": "greenhouse:cloudflare-8055118",
@@ -420,7 +458,7 @@
       "Business Intelligence"
     ],
     "postedAt": "2026-07-14T14:54:05.000Z",
-    "scrapedAt": "2026-12-28T21:56:40.998Z"
+    "scrapedAt": "2026-12-29T05:48:57.670Z"
   },
   {
     "id": "greenhouse:scaleai-4713597005",
@@ -436,7 +474,7 @@
       "Data, Technology & Systems"
     ],
     "postedAt": "2026-07-11T02:29:10.000Z",
-    "scrapedAt": "2026-12-28T21:56:40.998Z"
+    "scrapedAt": "2026-12-29T05:48:57.670Z"
   },
   {
     "id": "greenhouse:airbnb-7998356",
@@ -452,7 +490,7 @@
       "Engineering"
     ],
     "postedAt": "2026-06-10T23:39:45.000Z",
-    "scrapedAt": "2026-12-28T21:56:40.998Z"
+    "scrapedAt": "2026-12-29T05:48:57.670Z"
   },
   {
     "id": "greenhouse:robinhood-5616144",
@@ -468,7 +506,7 @@
       "ENG Data Science"
     ],
     "postedAt": "2024-01-23T00:26:13.000Z",
-    "scrapedAt": "2026-12-28T21:56:40.998Z"
+    "scrapedAt": "2026-12-29T05:48:57.670Z"
   },
   {
     "id": "workday:salesforce-JR336657",
@@ -482,7 +520,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-28T21:56:48.046Z"
+    "scrapedAt": "2026-12-29T05:49:05.407Z"
   },
   {
     "id": "workday:salesforce-JR363793",
@@ -496,7 +534,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-28T21:56:48.046Z"
+    "scrapedAt": "2026-12-29T05:49:05.407Z"
   },
   {
     "id": "workday:salesforce-JR370149",
@@ -510,7 +548,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-28T21:56:48.046Z"
+    "scrapedAt": "2026-12-29T05:49:05.407Z"
   },
   {
     "id": "workday:salesforce-JR368706",
@@ -524,7 +562,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-28T21:56:48.046Z"
+    "scrapedAt": "2026-12-29T05:49:05.407Z"
   },
   {
     "id": "workday:salesforce-JR368702",
@@ -538,7 +576,37 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-28T21:56:48.046Z"
+    "scrapedAt": "2026-12-29T05:49:05.407Z"
+  },
+  {
+    "id": "workday:workday-JR-0107830",
+    "externalId": "workday:JR-0107830",
+    "source": "workday",
+    "title": "Senior Cybersecurity Data Engineer - Data Platform & Lakehouse SME",
+    "company": "Workday",
+    "location": "2 Locations",
+    "remote": false,
+    "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/USAVAReston/Senior-Cybersecurity-Data-Engineer---Data-Platform---Lakehouse-SME_JR-0107830",
+    "description": "",
+    "tags": [
+      "Flex"
+    ],
+    "postedAt": null,
+    "scrapedAt": "2026-12-29T05:49:44.329Z"
+  },
+  {
+    "id": "workday:nvidia-JR2030586",
+    "externalId": "nvidia:JR2030586",
+    "source": "workday",
+    "title": "Senior Data Platform Engineer",
+    "company": "NVIDIA",
+    "location": "India, Pune",
+    "remote": false,
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/Senior-Data-Platform-Engineer_JR2030586",
+    "description": "",
+    "tags": [],
+    "postedAt": null,
+    "scrapedAt": "2026-12-29T05:50:06.152Z"
   },
   {
     "id": "workday:salesforce-JR359930",
@@ -552,6 +620,6 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-28T21:57:07.312Z"
+    "scrapedAt": "2026-12-29T05:50:06.152Z"
   }
 ]

@@ -1,21 +1,59 @@
 [
   {
-    "id": "arbeitnow:applied-ai-frontier-data-engineering-staff-paris-287088",
-    "externalId": "applied-ai-frontier-data-engineering-staff-paris-287088",
-    "source": "arbeitnow",
-    "title": "Applied AI, Frontier Data Engineering, Staff",
-    "company": "Mistral.ai",
-    "location": "Paris",
-    "remote": false,
-    "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/applied-ai-frontier-data-engineering-staff-paris-287088",
-    "description": "About Mistral Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare, and the public sector, co-creating customized AI systems that they can run on their terms.\n We are a dynamic, collaborative team passionate about AI and its potential to transform society. Our diverse workforce thrives in competitive environments and is committed to driving innovation. Our teams are distributed between Europe, North America, Asia and the Middle East. We are creative, low-ego and team-spirited.\n About The Job\nAs a Applied AI, Frontier Data Engineering, Staff , you will build the systems behind some of the hardest problems Mistral takes on.\nYou join our team of engineers in Applied AI. We gravitate towards hard problems, decide how to solve them, and ship fast. You work closely with our customer-facing teams, and what works goes into production with our customers and across the company. When a project needs it, you work directly on customer engagements.\nWe're looking for a strong software engineer who builds end to end and has shipped ML or GenAI systems to production. You've felt the pain of models that pass every eval and fail on real data, and of quality that drifts after launch. You've also felt the data engineering pain: pipelines that break silently, schemas that change under you, and backfills that take a weekend. Data engineering is your edge. You turn messy, large-scale data into systems that hold up.\nYou think like a founder. You start from the customer's problem, not the technology. You measure success by the value you deliver, and you care about building experiences people love to use. You like working at the edge of what AI can do today, and you push past it.\nYour scope is end to end, from first prototype to production. Your depth in data architecture helps set the standard for ho…",
+    "id": "jobicy:172948",
+    "externalId": "172948",
+    "source": "jobicy",
+    "title": "Data Engineer",
+    "company": "Oddball",
+    "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2022/02/8c034287ffd7b6474f90645b1c72e60a.jpeg",
+    "location": "USA",
+    "remote": true,
+    "url": "https://jobicy.com/jobs/172948-data-engineer",
+    "description": "Oddball believes that the best products are built when companies understand and value the things they are working on. We value learning and growth and the ability to make a big impact at a small company. We believe that we can make big changes happen and improve the daily lives of millions of people by bringing quality software to the federal space.\n We’re looking for a Data Engineer to join our CMS team, building the pipelines that move Medicare claims data between legacy systems and a modern platform.\n What you'll be doing:\n Build and maintain pipelines that move and transform claims and beneficiary data\n Map data between legacy sources and the new platform\n Reconcile source and target data to confirm accuracy and completeness\n Build data quality checks into pipelines\n Troubleshoot pipeline issues and data mismatches\n Work with integration, QA, and security teams\n What you’ll bring:\n Hands-on experience building production data pipelines in cloud environments\n Strong SQL and Python skills\n Experience with AWS data services is a plus\n General healthcare or Medicare claims data experience is a plus\n Experience with legacy or mainframe data sources is a plus\n Thrives in a remote, collaborative Agile environment and genuinely enjoys working closely with data and integration teams\n Communicates clearly and openly, whether documenting a pipeline or tracking down a data issue\n Perform other related duties as assigned\n Requirements:\n Applicants must be authorized to work in the United States. In alignment with federal contract requirements, certain roles may also require U.S. citizenship and the ability to obtain and maintain a federal background investigation and/or a security clearance.\n Education:\n Bachelor's Degree\n Benefits:\n Fully remote\n Tech & Education Stipend\n Comprehensive Benefits Package\n Company Match 401(k) plan\n Flexible PTO, Paid Holidays\n Equal Opportunity Employer/Protected Veterans/Individuals with Disabilities:\n Oddball is an Equal Opportunity Employ…",
     "tags": [
-      "Solutions",
+      "Data Science & Analytics",
+      "Any"
+    ],
+    "jobType": "Full-Time",
+    "postedAt": "2026-12-29T02:16:11.000Z",
+    "scrapedAt": "2026-12-29T05:48:04.923Z"
+  },
+  {
+    "id": "jobicy:172930",
+    "externalId": "172930",
+    "source": "jobicy",
+    "title": "Senior Software Engineer, Backend (Analytics Engineering EU)",
+    "company": "Affirm",
+    "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/fac7714c-221-1.jpg",
+    "location": "Poland",
+    "remote": true,
+    "url": "https://jobicy.com/jobs/172930-senior-software-engineer-backend-analytics-engineering-eu",
+    "description": "At Affirm , we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.\n About the Engineering team\n The Engineering team builds systems that power Affirm's mission. We take pride in our craft, building reliable, performant, and scalable solutions that touch every part of the business. Whether we're enabling new ways to pay, ensuring our platforms can scale to the most demanding levels in the industry, or developing seamless servicing experiences, our focus is on solving complex problems through exceptional engineering.\n About the team\n The Data and Storage Services team is responsible for Affirm's data infrastructure across OLTP and OLAP systems, spanning critical online checkout databases, batch orchestration, streaming infrastructure, event-driven frameworks, BI, analytics tooling, large-scale data platforms, and agentic data tools such as semantic layers and internal platform data applications. Our mission is to provide trustworthy, intuitive, and cost-efficient solutions for Affirmers to secure, store, analyze, and transform data at exceptional scale.\n The vision for our team is a data platform that takes care of governance, privacy, scaling and operations, so every team at Affirm can ship trustworthy data. We build and operate the platforms behind analytics and data engineering at Affirm, including Snowflake, Databricks, dbt, Atlan and Monte Carlo, and we own Affirm's data privacy framework and the controls that Data Protection, Security and Internal Audit rely on. As Affirm grows internationally and in data volume, we are investing in data lineage, SLOs for data pipelines and more efficient platforms. If solving data platform challenges at scale excites you, come join us!\nWhat you'll do\n · You will be responsible for owning and delivering quarterly goals for your team, leading engineers on your team through ambiguity to solve open-ended problems, and e…",
+    "tags": [
+      "Software Engineering",
+      "Senior"
+    ],
+    "jobType": "Full-Time",
+    "postedAt": "2026-12-29T01:18:05.000Z",
+    "scrapedAt": "2026-12-29T05:48:04.923Z"
+  },
+  {
+    "id": "arbeitnow:analytics-engineer-london-161912",
+    "externalId": "analytics-engineer-london-161912",
+    "source": "arbeitnow",
+    "title": "Analytics Engineer",
+    "company": "Taptapsend",
+    "location": "London",
+    "remote": false,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/taptapsend/analytics-engineer-london-161912",
+    "description": "Tired of being told “that’s not your scope”?\n Plenty of good analysts hit the same wall: you query the data but never build the pipelines, you’re boxed into one lane, and more scope means waiting your turn. Here, it’s the opposite.\n Taptap Send moves billions of dollars a month across 6 of 7 continents . We’re probably the largest, fastest-growing money movement business you’ve never heard of. Cards, wallets, business-to-business payments, institutional payments, and new markets are all launching now, and each needs its data, reconciliations and reporting built from scratch. That’s your work.\n The job You’ll own the external reports the business can’t operate without, then automate them into reliable, reusable dbt models. From day one you’ll work with Finance, Compliance, Treasury, Product and Data Engineering to make sure every number is modelled correctly.\n Own external reporting: deliver the datasets behind month-end close and regulatory reporting, on time, every cycle.\n Automate: turn multi-day manual work into scheduled pipelines, runbooks and dbt models, so it only gets done once.\n Get ahead of launches: build reports and reconciliations as each product and market goes live, before anyone asks.\n Be first line for data requests: build models so people and AI agents can answer repeat questions themselves.\n Keep data trustworthy: build tests, checks and alerts that catch reconciliation breaks and stale data before they become incidents.\n Share what you know: peer-review code and join our weekly meetups.\n Why you’ll want it Grow as fast as you’re able. We hire for potential, not years of experience. On a lean, talent-dense team, you’ll own real work early and take on more the moment you’re ready.\n Go from querying data to designing systems. Data, product or business analyst? You don’t need to be an analytics engineer yet. Build the pipelines behind the numbers, and learn dbt, testing, automation and AI tooling from senior analytics engineers.\n Don't get boxed in.…",
+    "tags": [
+      "Finance",
       "Full Time"
     ],
     "jobType": "Full Time",
-    "postedAt": "2026-12-27T21:40:18.000Z",
-    "scrapedAt": "2026-12-28T21:56:40.321Z"
+    "postedAt": "2026-12-29T00:40:11.000Z",
+    "scrapedAt": "2026-12-29T05:48:04.663Z"
   },
   {
     "id": "arbeitnow:manager-customer-data-engineering-change-it-customer-services-amsterdam-401705",
@@ -34,7 +72,7 @@
     ],
     "jobType": "Manager",
     "postedAt": "2026-12-26T09:31:33.000Z",
-    "scrapedAt": "2026-12-28T21:56:40.321Z"
+    "scrapedAt": "2026-12-29T05:48:04.663Z"
   },
   {
     "id": "greenhouse:robinhood-8464636",
@@ -50,7 +88,7 @@
       "Corporate Strategy"
     ],
     "postedAt": "2026-12-21T19:19:06.000Z",
-    "scrapedAt": "2026-12-28T21:56:40.998Z"
+    "scrapedAt": "2026-12-29T05:48:57.670Z"
   },
   {
     "id": "greenhouse:affirm-8228477003",
@@ -66,7 +104,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:05.000Z",
-    "scrapedAt": "2026-12-28T21:56:40.998Z"
+    "scrapedAt": "2026-12-29T05:48:57.670Z"
   },
   {
     "id": "greenhouse:affirm-8228475003",
@@ -82,7 +120,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:04.000Z",
-    "scrapedAt": "2026-12-28T21:56:40.998Z"
+    "scrapedAt": "2026-12-29T05:48:57.670Z"
   },
   {
     "id": "greenhouse:lyft-8979257002",
@@ -98,7 +136,7 @@
       "SCC Tech"
     ],
     "postedAt": "2026-12-11T00:13:07.000Z",
-    "scrapedAt": "2026-12-28T21:56:40.998Z"
+    "scrapedAt": "2026-12-29T05:48:57.670Z"
   },
   {
     "id": "greenhouse:reddit-8444915",
@@ -114,7 +152,7 @@
       "People & Culture"
     ],
     "postedAt": "2026-12-08T20:11:28.000Z",
-    "scrapedAt": "2026-12-28T21:56:40.998Z"
+    "scrapedAt": "2026-12-29T05:48:57.670Z"
   },
   {
     "id": "greenhouse:lyft-8971624002",
@@ -130,38 +168,6 @@
       "Corporate Engineering & IT"
     ],
     "postedAt": "2026-12-04T15:26:20.000Z",
-    "scrapedAt": "2026-12-28T21:56:40.998Z"
-  },
-  {
-    "id": "greenhouse:twilio-8393933",
-    "externalId": "twilio:8393933",
-    "source": "greenhouse",
-    "title": "Staff Data Engineer",
-    "company": "Twilio",
-    "location": "Remote - Ireland",
-    "remote": true,
-    "url": "https://job-boards.greenhouse.io/twilio/jobs/8393933",
-    "description": "Who we are\n At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences.\n Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.\n .\n Hiring and how we work\n We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!\n Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.\n .\n See yourself at Twilio\n Join the team as Twilio’s next Staff Data Engineer.\n About the job\n This position is needed to design, build, and optimize Twilio's next-generation unified data platforms and services to power strategic, data-driven business decisions.\n As a senior technical leader on our Enterprise Data Engineering team, you will drive a massive, highly visible transformation to unify disparate data lakes into a single, high-performance platform. By combining classic dimensional modeling with cutting-edge AI, you will accelerate data delivery at an immense scale. This is your chance to solve complex architectural challenges, mentor rising talent, and directly influence Twilio’s strategic direction.\n Responsibilities\n In this role, you’ll:\n Architect and scale high-performance data platforms to unify acquired data lakes, improving delivery speed by leveraging AI-driven workflows.\n Design robust ETL pipelines and data integration frameworks using Spark, dbt, and AWS to support rapidly gro…",
-    "tags": [
-      "Engineering"
-    ],
-    "postedAt": "2026-11-26T07:20:26.000Z",
-    "scrapedAt": "2026-12-28T21:56:40.998Z"
-  },
-  {
-    "id": "greenhouse:discord-8942144002",
-    "externalId": "discord:8942144002",
-    "source": "greenhouse",
-    "title": "Data Engineer",
-    "company": "Discord",
-    "location": "San Francisco Bay Area",
-    "remote": false,
-    "url": "https://job-boards.greenhouse.io/discord/jobs/8942144002",
-    "description": "Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: play video games. Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to hang out before, during, and after playing games.\n Discord is looking for a Data Engineer to join our Data Engineering team and help build the trusted data foundations that power decisions across the company. Data Engineering is the foundational layer between Discord's raw data and the teams that depend on it: Data Science, ML, Product, Engineering, and business stakeholders. You'll design, build, and maintain clean, tested, well-documented datasets that those teams can discover, trust, and self-serve from.\n You'll join one of two squads, Gaming or Ads , working alongside experienced data engineers and data scientists. This is a growth role: you'll take on well-scoped problems with guidance from senior teammates, and build toward owning a data domain end to end.\n If you enjoy data modeling, SQL, and making reliable data easy for other teams to use, read on.\n What You Will Be Doing\n Build and maintain well-modeled, tested, and documented datasets in BigQuery using dbt, with guidance from senior data engineers\n Take ownership of scoped pipelines, tables, and metric improvements within your squad, from requirements through delivery and documentation\n Write accurate, efficient SQL and Python to transform structured and unstructured data into curated datasets for analytics, experimentation, and ML\n Improve the reliability, freshness, and quality of existing datasets by adding tests, monitoring, and documentation\n Partner with data scientists, product managers, and engineers to turn clear requests into concrete data models, and ask good questions when requests are ambiguous\n Follow team standards for modeling, naming, version control, and CI/CD, and contrib…",
-    "tags": [
-      "Data Science & Engineering"
-    ],
-    "postedAt": "2026-11-26T01:13:44.000Z",
-    "scrapedAt": "2026-12-28T21:56:40.998Z"
+    "scrapedAt": "2026-12-29T05:48:57.670Z"
   }
 ]
