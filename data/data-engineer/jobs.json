@@ -1,123 +1,23 @@
 [
   {
-    "id": "arbeitnow:data-engineer-london-27657",
-    "externalId": "data-engineer-london-27657",
+    "id": "arbeitnow:senior-data-engineer-berlin-419617",
+    "externalId": "senior-data-engineer-berlin-419617",
     "source": "arbeitnow",
-    "title": "Data Engineer",
-    "company": "Janestreet",
-    "location": "London",
-    "remote": false,
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/janestreet/data-engineer-london-27657",
-    "description": "<h3>About the Position</h3>\n<p>We are looking for a Data Engineer to turn messy, real-world datasets into reliable inputs for research and trading. Jane Street depends on data from a wide variety of sources to understand markets and the global economy—think world news, decades of weather patterns, deidentified credit card spending, or packet captures of stock exchange market data feeds. Clean, well-structured data is the difference between noise and a profitable trading signal.&nbsp;</p>\n<p>You'll work closely with trading desks to identify Jane Street's data needs, evaluate datasets, and build pipelines that ingest and transform external data. You'll figure out what data means and how best to represent it. We build our own tools and software when needed, so you'll also help shape the systems you use every day.</p>\n<p>This is a collaborative role, but you'll own your work from end to end. It requires a mix of engineering, data analysis, and product sense. You'll develop deep expertise in your data domains and use that understanding to decide what's worth building next.</p>\n<h3>About You</h3>\n<ul>\n<li>Have strong programming skills in any language (Python a plus); you write clear, correct, and maintainable code</li>\n<li>Proficient with SQL or DataFrame libraries like pandas or Polars</li>\n<li>Intellectually curious with a meticulous approach to data investigation; you enjoy the detective work required to make sense of unfamiliar datasets</li>\n<li>A clear and concise communicator</li>\n<li>Fluency in English required</li>\n</ul>\n<p><em>If you're a recruiting agency and want to partner with us, please reach out to </em><a ---------- Find more English Speaking Jobs in United Kingdom on Arbeitnow",
-    "tags": [
-      "Software Engineering"
-    ],
-    "postedAt": "2026-12-31T09:55:16.000Z",
-    "scrapedAt": "2026-12-31T13:51:12.289Z"
-  },
-  {
-    "id": "arbeitnow:senior-azure-data-engineer-databricks-221478",
-    "externalId": "senior-azure-data-engineer-databricks-221478",
-    "source": "arbeitnow",
-    "title": "Senior Azure Data Engineer (Databricks)",
-    "company": "capco",
-    "location": "Unknown",
-    "remote": false,
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-azure-data-engineer-databricks-221478",
-    "description": "<p data-pm-slice=\"1 1 []\"><strong>Senior Azure Data Engineer (Databricks)</strong></p>\n<p>Location: Glasgow or Edinburgh (Hybrid) | Practice Area: Technology &amp; Engineering | Type: Permanent</p>\n<p>Successful candidates must be flexible to working 3 days per week on client site in Edinburgh or Glasgow</p>\n<p><strong>Engineer advanced data solutions at scale in a world-class consulting environment</strong></p>\n<p><strong>The Role</strong></p>\n<p>As a Senior Azure Data Engineer (Databricks) at Capco, you will play a hands-on role in designing, building, and deploying scalable and secure data engineering pipelines using the Databricks platform on Azure. You’ll partner with clients to understand their data needs and develop innovative solutions that drive business transformation. You’ll also contribute to best practice implementation and continuous improvement within cross-functional engineering teams.</p>\n<p>This role will sit in our Scotland office, with a need to potentially work in either Edinburgh or Glasgow depending on client expectations.</p>\n<p><strong>What You’ll Do</strong></p>\n<ul data-spread=\"false\">\n<li>\n<p>Design and develop robust pipelines using DeltaLake, Spark Structured Streaming, and Unity Catalog</p>\n</li>\n<li>\n<p>Build real-time event-driven solutions with tools such as Kafka and Azure Event Hubs</p>\n</li>\n<li>\n<p>Apply DevOps principles to develop CI/CD pipelines using Azure DevOps, Jenkins, or GitHub Actions</p>\n</li>\n<li>\n<p>Collaborate with clients and stakeholders to translate data needs into strategic technical solutions</p>\n</li>\n<li>\n<p>Champion clean code, data lifecycle optimisation, and software engineering best practices</p>\n</li>\n</ul>\n<p><strong>What We’re Looking For</strong></p>\n<ul data-spread=\"false\">\n<li>\n<p>Proven hands-on experience with Databricks platform and orchestration</p>\n</li>\n<li>\n<p>Strong skills in Python, PySpark, and SQL, with knowledge of distributed data systems</p>\n</li>\n<li>\n<p>Expertise in developing full…",
-    "tags": [
-      "Tech & Engineering"
-    ],
-    "postedAt": "2026-12-31T09:55:14.000Z",
-    "scrapedAt": "2026-12-31T13:51:12.289Z"
-  },
-  {
-    "id": "arbeitnow:senior-azure-data-engineer-databricks-44784",
-    "externalId": "senior-azure-data-engineer-databricks-44784",
-    "source": "arbeitnow",
-    "title": "Senior Azure Data Engineer (Databricks)",
-    "company": "capco",
-    "location": "Unknown",
-    "remote": false,
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-azure-data-engineer-databricks-44784",
-    "description": "<p data-pm-slice=\"1 1 []\"><strong>Senior Azure Data Engineer (Databricks)</strong></p>\n<p>Location: Glasgow or Edinburgh (Hybrid) | Practice Area: Technology &amp; Engineering | Type: Permanent</p>\n<p>Successful candidates must be flexible to working 3 days per week on client site in Edinburgh or Glasgow</p>\n<p><strong>Engineer advanced data solutions at scale in a world-class consulting environment</strong></p>\n<p><strong>The Role</strong></p>\n<p>As a Senior Azure Data Engineer (Databricks) at Capco, you will play a hands-on role in designing, building, and deploying scalable and secure data engineering pipelines using the Databricks platform on Azure. You’ll partner with clients to understand their data needs and develop innovative solutions that drive business transformation. You’ll also contribute to best practice implementation and continuous improvement within cross-functional engineering teams.</p>\n<p>This role will sit in our Scotland office, with a need to potentially work in either Edinburgh or Glasgow depending on client expectations.</p>\n<p><strong>What You’ll Do</strong></p>\n<ul data-spread=\"false\">\n<li>\n<p>Design and develop robust pipelines using DeltaLake, Spark Structured Streaming, and Unity Catalog</p>\n</li>\n<li>\n<p>Build real-time event-driven solutions with tools such as Kafka and Azure Event Hubs</p>\n</li>\n<li>\n<p>Apply DevOps principles to develop CI/CD pipelines using Azure DevOps, Jenkins, or GitHub Actions</p>\n</li>\n<li>\n<p>Collaborate with clients and stakeholders to translate data needs into strategic technical solutions</p>\n</li>\n<li>\n<p>Champion clean code, data lifecycle optimisation, and software engineering best practices</p>\n</li>\n</ul>\n<p><strong>What We’re Looking For</strong></p>\n<ul data-spread=\"false\">\n<li>\n<p>Proven hands-on experience with Databricks platform and orchestration</p>\n</li>\n<li>\n<p>Strong skills in Python, PySpark, and SQL, with knowledge of distributed data systems</p>\n</li>\n<li>\n<p>Expertise in developing full…",
-    "tags": [
-      "Tech & Engineering"
-    ],
-    "postedAt": "2026-12-31T09:55:14.000Z",
-    "scrapedAt": "2026-12-31T13:51:12.289Z"
-  },
-  {
-    "id": "arbeitnow:cloud-ai-data-engineer-databricks-remote-deutschlandweit-germany-487833",
-    "externalId": "cloud-ai-data-engineer-databricks-remote-deutschlandweit-germany-487833",
-    "source": "arbeitnow",
-    "title": "Cloud AI & Data Engineer – Databricks m/w/d - remote - deutschlandweit",
-    "company": "Jobgether",
-    "location": "Germany",
-    "remote": false,
-    "url": "https://www.arbeitnow.com/jobs/companies/jobgether/cloud-ai-data-engineer-databricks-remote-deutschlandweit-germany-487833",
-    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Cloud AI & Data Engineer – Databricks m/w/d - remote - deutschlandweit based in Germany.\n Join a data and technology consulting environment focused on building modern, scalable, and AI-ready cloud data platforms. As a Cloud AI & Data Engineer, you will design and deliver Databricks solutions that help organizations unlock the value of their data. You will contribute throughout the project lifecycle, from architecture and engineering to migration, governance, and production operations. Working across industries, you will collaborate directly with business stakeholders and technical teams to turn complex requirements into practical solutions. You will also develop enterprise AI use cases, support innovation, and help customers adopt emerging technologies responsibly. This fully remote opportunity is open to candidates across Germany, with occasional travel to customer sites.\n Accountabilities\n Architecture and consulting: Design Databricks-based data platforms for clients across different industries and cloud environments, including AWS, Azure, and GCP. Advise on architectures such as Lakehouse, Medallion, and Data Vault, as well as platform capabilities and best practices.\n Data engineering: Develop scalable ELT pipelines on Delta Lake for batch and near-real-time processing using tools such as Lakeflow Connect, Auto Loader, Lakeflow Spark Declarative Pipelines, and Lakeflow Jobs. Build modular, testable transformations with dbt and implement complex processing logic with PySpark.\n Enterprise AI applications: Develop AI use cases directly within Databricks, including Agent Bricks, AI Functions, AI Search, Model Serving, Supervisor Agents, and Genie Agents. Build RAG pipelines for documents and knowledge bases, enable semantic data queries, and implement AI-supported data enrichment and classification.\n Migration and modernization: Support…",
-    "tags": [
-      "IT",
-      "Full-time"
-    ],
-    "jobType": "Full-time",
-    "postedAt": "2026-12-31T09:27:11.000Z",
-    "scrapedAt": "2026-12-31T13:51:12.289Z"
-  },
-  {
-    "id": "arbeitnow:software-data-engineer-london-161138",
-    "externalId": "software-data-engineer-london-161138",
-    "source": "arbeitnow",
-    "title": "Software/Data Engineer",
-    "company": "Prima",
-    "location": "London",
-    "remote": false,
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/prima/software-data-engineer-london-161138",
-    "description": "Are you looking for a new challenge?\n Fancy helping us shape the future of motor insurance?\n Prima could be the place for you.\n Since 2015, we’ve been using our love of data and tech to rethink motor insurance and bring drivers a great experience at a great price. Our story began in Italy, where we’ve quickly become the number one online motor insurance provider. In fact, we’re trusted by over 5 million drivers. And now we’re expanding to help millions more drivers in the UK and Spain.\n To help fuel that growth, we need a Data Engineer to join our Engineering team.\n This team is the beating heart of Prima.\n You’ll be joining over 300 engineers across software development, infrastructure, operations and security. Fueled by curiosity, experimentation and collaboration, you’ll help deliver scalable, impactful solutions that shape the future of insurance.\n Excited to make an impact? Here are the details\n You’ll be joining our pricing and underwriting domain to bridge the gap between machine learning/data science and engineering. You will help build, publish, and maintain our complex data products and pipelines, key elements that have a significant impact on the company’s growth.\n What you’ll do\n Shaping the architecture of data products designed for data analytics and data science specifically focusing on use cases like forecasting, feature engineering, customer behaviour, and integration of new data sources.\n Leading the way in data transformation by setting up best practices in areas like Data modelling, performance optimisation, Data Governance etc, ensuring that the data used within Prima is consistent, available and reliable.\n Build reusable technology that enables teams to ingest, store, transform, and serve their own data products.\n Engaging with data scientists and machine learning engineers to explore the product landscape and refine data requirements for enhanced data infrastructure.\n Embrace continuous learning and experimentation to stay updated on emerging…",
-    "tags": [
-      "Engineering",
-      "Permanent Employment"
-    ],
-    "jobType": "Permanent Employment",
-    "postedAt": "2026-12-31T09:27:07.000Z",
-    "scrapedAt": "2026-12-31T13:51:12.289Z"
-  },
-  {
-    "id": "arbeitnow:data-engineer-london-419468",
-    "externalId": "data-engineer-london-419468",
-    "source": "arbeitnow",
-    "title": "Data Engineer",
-    "company": "Prima",
-    "location": "London",
-    "remote": false,
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/prima/data-engineer-london-419468",
-    "description": "Are you looking for a new challenge?\n Fancy helping us shape the future of motor insurance?\n Prima could be the place for you.\n Since 2015, we’ve been using our love of data and tech to rethink motor insurance and bring drivers a great experience at a great price. Our story began in Italy, where we’ve quickly become the number one online motor insurance provider. In fact, we’re trusted by over 5 million drivers. And now we’re expanding to help millions more drivers in the UK and Spain.\n To help fuel that growth, we need a Senior Data Engineer to join our Engineering team .\n This team is the beating heart of Prima.\n You’ll be joining over 350 engineers across software development, infrastructure, operations and security. Fueled by curiosity, experimentation and collaboration, you’ll help deliver scalable, impactful solutions that shape the future of insurance.\n Excited to make an impact? Here are the details\n You’ll be joining our pricing and underwriting domain to bridge the gap between machine learning/data science and engineering. You will help build, publish, and maintain our complex data products and pipelines, key elements that have a significant impact on the company’s growth.\n What you’ll do\n Shaping the architecture of data products designed for data analytics and data science specifically focusing on use cases like forecasting, feature engineering, customer behaviour, and integration of new data sources.\n Leading the way in data transformation by setting up best practices in areas like Data modelling, performance optimisation, Data Governance etc, ensuring that the data used within Prima is consistent, available and reliable.\n Build reusable technology that enables teams to ingest, store, transform, and serve their own data products.\n Engaging with data scientists and machine learning engineers to explore the product landscape and refine data requirements for enhanced data infrastructure.\n Embrace continuous learning and experimentation to stay updated on…",
-    "tags": [
-      "Engineering",
-      "Permanent Employment"
-    ],
-    "jobType": "Permanent Employment",
-    "postedAt": "2026-12-31T09:27:07.000Z",
-    "scrapedAt": "2026-12-31T13:51:12.289Z"
-  },
-  {
-    "id": "arbeitnow:senior-data-engineer-berlin-499360",
-    "externalId": "senior-data-engineer-berlin-499360",
-    "source": "arbeitnow",
-    "title": "(Senior) Data Engineer (m/f/d)",
-    "company": "Yoummday",
+    "title": "Senior Data Engineer (m/w/d)",
+    "company": "ANGEHEUERT GmbH Personalberatung",
     "location": "Berlin",
     "remote": false,
-    "url": "https://www.arbeitnow.com/jobs/companies/yoummday/senior-data-engineer-berlin-499360",
-    "description": "Your mission We are looking for a (Senior) Data Engineer (m/f/d) in Berlin with a hybrid work model. You will work closely with the Head of Data Products & Analytics and expert teams to develop innovative solutions and successfully implement our data strategy.\n Data Lake & Warehouse Management: You will be responsible for our Data Warehouse, Lakehouse, and associated processes. You ensure high data quality and fast, reliable data provisioning for our business stakeholders across the entire data value chain.\n Data Operations & Infrastructure: In close collaboration with our DevOps and Security teams, you will develop and implement data infrastructure in a hybrid environment (on-premise and cloud). You will actively shape the data architecture and work on programmatic provisioning of the infrastructure.\n Reporting & Analysis: You will contribute to creating detailed reports and in-depth analyses to advance our data strategy. You will quickly identify bottlenecks and sources of errors, and independently implement requirements for stable and secure data provisioning.\n Data Quality & Optimization: You will actively improve data quality and flows, identify optimization potential, and implement solutions to continuously enhance the data infrastructure.\n Data Availability & Standardization: You will implement data integrations using scripts and platform methods and be part of the team standardizing data provisioning across the organization to ensure consistent and reliable data availability. A particularly interesting part is developing processes that make it easy to integrate very different data sources and formats from our customers (e.g. with Python, Airflow, MS Fabric).\n Your skillset Academic Foundation: You hold a degree in Computer Science, IT, Mathematics, or a related field, and successfully apply your solid theoretical knowledge in practice.\n Technical Expertise: You have extensive knowledge in SQL, Python, statistics, and database design, mastering the entire da…",
+    "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh-personalberatung/senior-data-engineer-berlin-419617",
+    "description": "Ihre Aufgaben Als Senior Data Engineer (m/w/d) bei ANGEHEUERT GmbH Personalberatung in Berlin arbeiten Sie in einem hybriden Arbeitsmodell mit einer wöchentlichen Arbeitszeit von 40 Stunden und einer Probezeit von einem Monat. Sie unterstützen Fachkräfte bei der passgenauen Vermittlung zu Start-ups und innovativen Unternehmen im deutschsprachigen Raum und begleiten den gesamten Prozess durch transparente Abläufe und ehrliche Kommunikation.\n Das erwartet Sie Berufliche Bildung\n Homeoffice-Ausstattung und die Möglichkeit zum Homeoffice\n Kostenloses Parken am Standort\n Kostenlose Getränke und Snacks\n Flexible Arbeitszeiten\n Zuschuss zum ÖPNV-Ticket\n Mitarbeiterrabatte und eine lockere Kleiderordnung\n Ihre ersten Monate In Ihren ersten Monaten nehmen Sie Ihre Aufgaben in der Datenverarbeitung und im Data Engineering auf. Sie profitieren von 30 Urlaubstagen pro Jahr und erleben eine unkomplizierte, faire und menschliche Zusammenarbeit. Für jede erfolgreiche Vermittlung wird zudem gemeinsam mit Wilderness International Regenwald in Peru geschützt.\n Find Jobs in Germany on Arbeitnow",
     "tags": [
-      "Research & Development / Engineering",
-      "Full Time"
+      "Data Processing",
+      "Data Engineer",
+      "Unbefristeter arbeitsvertrag",
+      "berufserfahren"
     ],
-    "jobType": "Full Time",
-    "postedAt": "2026-12-31T06:40:16.000Z",
-    "scrapedAt": "2026-12-31T13:51:12.289Z"
+    "jobType": "Unbefristeter arbeitsvertrag",
+    "postedAt": "2026-12-31T12:30:57.000Z",
+    "scrapedAt": "2026-12-31T21:10:59.539Z"
   },
   {
     "id": "arbeitnow:junior-data-engineer-drachten-331131",
@@ -136,71 +36,7 @@
     ],
     "jobType": "Entry",
     "postedAt": "2026-12-31T06:31:51.000Z",
-    "scrapedAt": "2026-12-31T13:51:12.289Z"
-  },
-  {
-    "id": "arbeitnow:senior-data-platform-engineer-cdi-bordeaux-87498",
-    "externalId": "senior-data-platform-engineer-cdi-bordeaux-87498",
-    "source": "arbeitnow",
-    "title": "Senior Data Platform Engineer (CDI)",
-    "company": "mirakllabs",
-    "location": "Bordeaux",
-    "remote": false,
-    "url": "https://www.arbeitnow.fr/jobs/companies/mirakllabs/senior-data-platform-engineer-cdi-bordeaux-87498",
-    "description": "<div class=\"content-intro\"><p><strong>About Mirakl:</strong></p>\n<p>Founded in 2012, Mirakl has been at the forefront of marketplace innovation, empowering every business to compete in the platform economy.<br><br>Today, Mirakl’s operating system combines an enterprise marketplace solution (Mirakl Platform) that enables retailers and B2B organizations to launch, scale, and operate marketplaces and dropship, AI-powered multichannel selling (Mirakl Connect), retail media (Mirakl Ads) and an agentic commerce infrastructure (Mirakl Nexus).<br><br>With dual headquarters in Boston and Paris, Mirakl helps a global ecosystem of 450+ marketplaces (B2C and B2B) and a network of over 100k third-party marketplace sellers. Brands like Macy’s, Decathlon, Carrefour, Asos, and Airbus Helicopters use Mirakl to grow their businesses in new and remarkable ways.</p>\n<p>For more information: <a href=\"http://www.mirakl.com\">www.mirakl.com</a>.</p>\n<p><strong>Mirakl in Numbers:</strong></p>\n<ul>\n<li>🗓️ Founded in 2012 | Member of French Tech Next40</li>\n<li>👥 750+ employees in 9 offices worldwide: Paris, Barcelona, Bordeaux, Boston, London, Munich, New York, Sydney, Tokyo</li>\n<li>🇫🇷 350+ Mirakl Tech teams members mainly based in France</li>\n<li>⚙️ 5 Saas Solutions</li>\n</ul>\n<p><strong>Our Values:</strong></p>\n<p>Working at Mirakl means accelerating your career alongside ambitious, passionate, and supportive colleagues. We're proud of the diversity of backgrounds, perspectives, and experiences that make our teams unique.</p>\n<p>Our 5 values guide how we collaborate:</p>\n<ul>\n<li>💡<strong> Work Hard Together:</strong> Teamwork and collaboration are the foundation of our success</li>\n<li>🏆 <strong>Get Things Done: </strong>&nbsp;We prioritize action and efficiency for impactful results</li>\n<li>🚀 <strong>Go Above &amp; Beyond:</strong>&nbsp; We tackle challenges proactively and always aim for excellence</li>\n<li>🎓 <strong>Succeed Through Expertise:</strong> Knowledge sharing and c…",
-    "tags": [
-      "Tech"
-    ],
-    "postedAt": "2026-12-31T03:55:17.000Z",
-    "scrapedAt": "2026-12-31T13:51:12.289Z"
-  },
-  {
-    "id": "arbeitnow:senior-data-platform-engineer-cdi-paris-403105",
-    "externalId": "senior-data-platform-engineer-cdi-paris-403105",
-    "source": "arbeitnow",
-    "title": "Senior Data Platform Engineer (CDI)",
-    "company": "mirakllabs",
-    "location": "Paris",
-    "remote": false,
-    "url": "https://www.arbeitnow.fr/jobs/companies/mirakllabs/senior-data-platform-engineer-cdi-paris-403105",
-    "description": "<div class=\"content-intro\"><p><strong>About Mirakl:</strong></p>\n<p>Founded in 2012, Mirakl has been at the forefront of marketplace innovation, empowering every business to compete in the platform economy.<br><br>Today, Mirakl’s operating system combines an enterprise marketplace solution (Mirakl Platform) that enables retailers and B2B organizations to launch, scale, and operate marketplaces and dropship, AI-powered multichannel selling (Mirakl Connect), retail media (Mirakl Ads) and an agentic commerce infrastructure (Mirakl Nexus).<br><br>With dual headquarters in Boston and Paris, Mirakl helps a global ecosystem of 450+ marketplaces (B2C and B2B) and a network of over 100k third-party marketplace sellers. Brands like Macy’s, Decathlon, Carrefour, Asos, and Airbus Helicopters use Mirakl to grow their businesses in new and remarkable ways.</p>\n<p>For more information: <a href=\"http://www.mirakl.com\">www.mirakl.com</a>.</p>\n<p><strong>Mirakl in Numbers:</strong></p>\n<ul>\n<li>🗓️ Founded in 2012 | Member of French Tech Next40</li>\n<li>👥 750+ employees in 9 offices worldwide: Paris, Barcelona, Bordeaux, Boston, London, Munich, New York, Sydney, Tokyo</li>\n<li>🇫🇷 350+ Mirakl Tech teams members mainly based in France</li>\n<li>⚙️ 5 Saas Solutions</li>\n</ul>\n<p><strong>Our Values:</strong></p>\n<p>Working at Mirakl means accelerating your career alongside ambitious, passionate, and supportive colleagues. We're proud of the diversity of backgrounds, perspectives, and experiences that make our teams unique.</p>\n<p>Our 5 values guide how we collaborate:</p>\n<ul>\n<li>💡<strong> Work Hard Together:</strong> Teamwork and collaboration are the foundation of our success</li>\n<li>🏆 <strong>Get Things Done: </strong>&nbsp;We prioritize action and efficiency for impactful results</li>\n<li>🚀 <strong>Go Above &amp; Beyond:</strong>&nbsp; We tackle challenges proactively and always aim for excellence</li>\n<li>🎓 <strong>Succeed Through Expertise:</strong> Knowledge sharing and c…",
-    "tags": [
-      "Tech"
-    ],
-    "postedAt": "2026-12-31T03:55:17.000Z",
-    "scrapedAt": "2026-12-31T13:51:12.289Z"
-  },
-  {
-    "id": "arbeitnow:data-platform-engineer-cdi-bordeaux-452686",
-    "externalId": "data-platform-engineer-cdi-bordeaux-452686",
-    "source": "arbeitnow",
-    "title": "Data Platform Engineer (CDI)",
-    "company": "mirakllabs",
-    "location": "Bordeaux",
-    "remote": false,
-    "url": "https://www.arbeitnow.fr/jobs/companies/mirakllabs/data-platform-engineer-cdi-bordeaux-452686",
-    "description": "<div class=\"content-intro\"><p><strong>About Mirakl:</strong></p>\n<p>Founded in 2012, Mirakl has been at the forefront of marketplace innovation, empowering every business to compete in the platform economy.<br><br>Today, Mirakl’s operating system combines an enterprise marketplace solution (Mirakl Platform) that enables retailers and B2B organizations to launch, scale, and operate marketplaces and dropship, AI-powered multichannel selling (Mirakl Connect), retail media (Mirakl Ads) and an agentic commerce infrastructure (Mirakl Nexus).<br><br>With dual headquarters in Boston and Paris, Mirakl helps a global ecosystem of 450+ marketplaces (B2C and B2B) and a network of over 100k third-party marketplace sellers. Brands like Macy’s, Decathlon, Carrefour, Asos, and Airbus Helicopters use Mirakl to grow their businesses in new and remarkable ways.</p>\n<p>For more information: <a href=\"http://www.mirakl.com\">www.mirakl.com</a>.</p>\n<p><strong>Mirakl in Numbers:</strong></p>\n<ul>\n<li>🗓️ Founded in 2012 | Member of French Tech Next40</li>\n<li>👥 750+ employees in 9 offices worldwide: Paris, Barcelona, Bordeaux, Boston, London, Munich, New York, Sydney, Tokyo</li>\n<li>🇫🇷 350+ Mirakl Tech teams members mainly based in France</li>\n<li>⚙️ 5 Saas Solutions</li>\n</ul>\n<p><strong>Our Values:</strong></p>\n<p>Working at Mirakl means accelerating your career alongside ambitious, passionate, and supportive colleagues. We're proud of the diversity of backgrounds, perspectives, and experiences that make our teams unique.</p>\n<p>Our 5 values guide how we collaborate:</p>\n<ul>\n<li>💡<strong> Work Hard Together:</strong> Teamwork and collaboration are the foundation of our success</li>\n<li>🏆 <strong>Get Things Done: </strong>&nbsp;We prioritize action and efficiency for impactful results</li>\n<li>🚀 <strong>Go Above &amp; Beyond:</strong>&nbsp; We tackle challenges proactively and always aim for excellence</li>\n<li>🎓 <strong>Succeed Through Expertise:</strong> Knowledge sharing and c…",
-    "tags": [
-      "Tech"
-    ],
-    "postedAt": "2026-12-31T03:55:17.000Z",
-    "scrapedAt": "2026-12-31T13:51:12.289Z"
-  },
-  {
-    "id": "arbeitnow:data-platform-engineer-paris-289436",
-    "externalId": "data-platform-engineer-paris-289436",
-    "source": "arbeitnow",
-    "title": "Data Platform Engineer",
-    "company": "mirakllabs",
-    "location": "Paris",
-    "remote": false,
-    "url": "https://www.arbeitnow.fr/jobs/companies/mirakllabs/data-platform-engineer-paris-289436",
-    "description": "<div class=\"content-intro\"><p><strong>About Mirakl:</strong></p>\n<p>Founded in 2012, Mirakl has been at the forefront of marketplace innovation, empowering every business to compete in the platform economy.<br><br>Today, Mirakl’s operating system combines an enterprise marketplace solution (Mirakl Platform) that enables retailers and B2B organizations to launch, scale, and operate marketplaces and dropship, AI-powered multichannel selling (Mirakl Connect), retail media (Mirakl Ads) and an agentic commerce infrastructure (Mirakl Nexus).<br><br>With dual headquarters in Boston and Paris, Mirakl helps a global ecosystem of 450+ marketplaces (B2C and B2B) and a network of over 100k third-party marketplace sellers. Brands like Macy’s, Decathlon, Carrefour, Asos, and Airbus Helicopters use Mirakl to grow their businesses in new and remarkable ways.</p>\n<p>For more information: <a href=\"http://www.mirakl.com\">www.mirakl.com</a>.</p>\n<p><strong>Mirakl in Numbers:</strong></p>\n<ul>\n<li>🗓️ Founded in 2012 | Member of French Tech Next40</li>\n<li>👥 750+ employees in 9 offices worldwide: Paris, Barcelona, Bordeaux, Boston, London, Munich, New York, Sydney, Tokyo</li>\n<li>🇫🇷 350+ Mirakl Tech teams members mainly based in France</li>\n<li>⚙️ 5 Saas Solutions</li>\n</ul>\n<p><strong>Our Values:</strong></p>\n<p>Working at Mirakl means accelerating your career alongside ambitious, passionate, and supportive colleagues. We're proud of the diversity of backgrounds, perspectives, and experiences that make our teams unique.</p>\n<p>Our 5 values guide how we collaborate:</p>\n<ul>\n<li>💡<strong> Work Hard Together:</strong> Teamwork and collaboration are the foundation of our success</li>\n<li>🏆 <strong>Get Things Done: </strong>&nbsp;We prioritize action and efficiency for impactful results</li>\n<li>🚀 <strong>Go Above &amp; Beyond:</strong>&nbsp; We tackle challenges proactively and always aim for excellence</li>\n<li>🎓 <strong>Succeed Through Expertise:</strong> Knowledge sharing and c…",
-    "tags": [
-      "Tech"
-    ],
-    "postedAt": "2026-12-31T03:55:17.000Z",
-    "scrapedAt": "2026-12-31T13:51:12.289Z"
+    "scrapedAt": "2026-12-31T21:10:59.539Z"
   },
   {
     "id": "arbeitnow:data-engineer-rotterdam-158196",
@@ -219,7 +55,7 @@
     ],
     "jobType": "Experienced",
     "postedAt": "2026-12-31T00:31:38.000Z",
-    "scrapedAt": "2026-12-31T13:51:12.289Z"
+    "scrapedAt": "2026-12-31T21:10:59.539Z"
   },
   {
     "id": "greenhouse:robinhood-8464636",
@@ -235,7 +71,7 @@
       "Corporate Strategy"
     ],
     "postedAt": "2026-12-21T19:19:06.000Z",
-    "scrapedAt": "2026-12-31T13:51:13.171Z"
+    "scrapedAt": "2026-12-31T21:11:00.002Z"
   },
   {
     "id": "greenhouse:affirm-8228477003",
@@ -251,7 +87,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:05.000Z",
-    "scrapedAt": "2026-12-31T13:51:13.171Z"
+    "scrapedAt": "2026-12-31T21:11:00.002Z"
   },
   {
     "id": "greenhouse:affirm-8228475003",
@@ -267,7 +103,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:04.000Z",
-    "scrapedAt": "2026-12-31T13:51:13.171Z"
+    "scrapedAt": "2026-12-31T21:11:00.002Z"
   },
   {
     "id": "greenhouse:lyft-8979257002",
@@ -283,7 +119,7 @@
       "SCC Tech"
     ],
     "postedAt": "2026-12-11T00:13:07.000Z",
-    "scrapedAt": "2026-12-31T13:51:13.171Z"
+    "scrapedAt": "2026-12-31T21:11:00.002Z"
   },
   {
     "id": "greenhouse:reddit-8444915",
@@ -299,7 +135,7 @@
       "People & Culture"
     ],
     "postedAt": "2026-12-08T20:11:28.000Z",
-    "scrapedAt": "2026-12-31T13:51:13.171Z"
+    "scrapedAt": "2026-12-31T21:11:00.002Z"
   },
   {
     "id": "greenhouse:lyft-8971624002",
@@ -315,7 +151,7 @@
       "Corporate Engineering & IT"
     ],
     "postedAt": "2026-12-04T15:26:20.000Z",
-    "scrapedAt": "2026-12-31T13:51:13.171Z"
+    "scrapedAt": "2026-12-31T21:11:00.002Z"
   },
   {
     "id": "greenhouse:twilio-8393933",
@@ -331,7 +167,7 @@
       "Engineering"
     ],
     "postedAt": "2026-11-26T07:20:26.000Z",
-    "scrapedAt": "2026-12-31T13:51:13.171Z"
+    "scrapedAt": "2026-12-31T21:11:00.002Z"
   },
   {
     "id": "greenhouse:discord-8942144002",
@@ -347,7 +183,7 @@
       "Data Science & Engineering"
     ],
     "postedAt": "2026-11-26T01:13:44.000Z",
-    "scrapedAt": "2026-12-31T13:51:13.171Z"
+    "scrapedAt": "2026-12-31T21:11:00.002Z"
   },
   {
     "id": "greenhouse:cloudflare-8395358",
@@ -363,7 +199,7 @@
       "Security"
     ],
     "postedAt": "2026-11-17T21:48:13.000Z",
-    "scrapedAt": "2026-12-31T13:51:13.171Z"
+    "scrapedAt": "2026-12-31T21:11:00.002Z"
   },
   {
     "id": "greenhouse:block-5485151008",
@@ -379,7 +215,7 @@
       "20254 GTM Strat and Ops"
     ],
     "postedAt": "2026-11-17T15:46:55.000Z",
-    "scrapedAt": "2026-12-31T13:51:13.171Z"
+    "scrapedAt": "2026-12-31T21:11:00.002Z"
   },
   {
     "id": "greenhouse:block-5473605008",
@@ -395,7 +231,7 @@
       "30403 Foundational - Guidance - Corporate Finance & Strategy"
     ],
     "postedAt": "2026-11-12T21:53:17.000Z",
-    "scrapedAt": "2026-12-31T13:51:13.171Z"
+    "scrapedAt": "2026-12-31T21:11:00.002Z"
   },
   {
     "id": "ashby:notion-73a71747-28d3-4dda-a718-77336056e687",
@@ -413,7 +249,7 @@
     ],
     "jobType": "FullTime",
     "postedAt": "2026-10-28T18:42:47.956Z",
-    "scrapedAt": "2026-12-31T13:52:09.740Z"
+    "scrapedAt": "2026-12-31T21:11:58.724Z"
   },
   {
     "id": "greenhouse:anthropic-5462966008",
@@ -429,7 +265,7 @@
       "Security"
     ],
     "postedAt": "2026-10-26T22:47:43.000Z",
-    "scrapedAt": "2026-12-31T13:51:13.171Z"
+    "scrapedAt": "2026-12-31T21:11:00.002Z"
   },
   {
     "id": "greenhouse:block-5442647008",
@@ -445,7 +281,7 @@
       "10418 Engineering - Data & Data Science"
     ],
     "postedAt": "2026-10-08T21:28:47.000Z",
-    "scrapedAt": "2026-12-31T13:51:13.171Z"
+    "scrapedAt": "2026-12-31T21:11:00.002Z"
   },
   {
     "id": "greenhouse:block-5434325008",
@@ -461,7 +297,7 @@
       "10410 Engineering - Developer Experience"
     ],
     "postedAt": "2026-09-24T17:40:25.000Z",
-    "scrapedAt": "2026-12-31T13:51:13.171Z"
+    "scrapedAt": "2026-12-31T21:11:00.002Z"
   },
   {
     "id": "greenhouse:pinterest-8209014",
@@ -477,7 +313,7 @@
       "Oversight Engineering"
     ],
     "postedAt": "2026-09-23T18:04:05.000Z",
-    "scrapedAt": "2026-12-31T13:51:13.171Z"
+    "scrapedAt": "2026-12-31T21:11:00.002Z"
   },
   {
     "id": "greenhouse:block-5424561008",
@@ -493,7 +329,7 @@
       "10410 Engineering - Developer Experience"
     ],
     "postedAt": "2026-09-17T16:08:50.000Z",
-    "scrapedAt": "2026-12-31T13:51:13.171Z"
+    "scrapedAt": "2026-12-31T21:11:00.002Z"
   },
   {
     "id": "greenhouse:coinbase-8180833",
@@ -509,7 +345,7 @@
       "Engineering - Data"
     ],
     "postedAt": "2026-09-04T21:31:02.000Z",
-    "scrapedAt": "2026-12-31T13:51:13.171Z"
+    "scrapedAt": "2026-12-31T21:11:00.002Z"
   },
   {
     "id": "greenhouse:coinbase-8144836",
@@ -525,7 +361,7 @@
       "Engineering"
     ],
     "postedAt": "2026-08-20T21:05:21.000Z",
-    "scrapedAt": "2026-12-31T13:51:13.171Z"
+    "scrapedAt": "2026-12-31T21:11:00.002Z"
   },
   {
     "id": "greenhouse:discord-8691572002",
@@ -541,7 +377,7 @@
       "Data Science & Engineering"
     ],
     "postedAt": "2026-08-10T17:56:48.000Z",
-    "scrapedAt": "2026-12-31T13:51:13.171Z"
+    "scrapedAt": "2026-12-31T21:11:00.002Z"
   },
   {
     "id": "greenhouse:stripe-8112043",
@@ -557,7 +393,7 @@
       "8122 Data Foundations"
     ],
     "postedAt": "2026-08-06T14:27:44.000Z",
-    "scrapedAt": "2026-12-31T13:51:13.171Z"
+    "scrapedAt": "2026-12-31T21:11:00.002Z"
   },
   {
     "id": "greenhouse:lyft-8662205002",
@@ -573,7 +409,7 @@
       "SCC Tech"
     ],
     "postedAt": "2026-08-06T00:02:08.000Z",
-    "scrapedAt": "2026-12-31T13:51:13.171Z"
+    "scrapedAt": "2026-12-31T21:11:00.002Z"
   },
   {
     "id": "greenhouse:coinbase-8082199",
@@ -589,7 +425,7 @@
       "Engineering - Backend"
     ],
     "postedAt": "2026-07-24T19:33:43.000Z",
-    "scrapedAt": "2026-12-31T13:51:13.171Z"
+    "scrapedAt": "2026-12-31T21:11:00.002Z"
   },
   {
     "id": "greenhouse:cloudflare-8055118",
@@ -605,7 +441,7 @@
       "Business Intelligence"
     ],
     "postedAt": "2026-07-14T14:54:05.000Z",
-    "scrapedAt": "2026-12-31T13:51:13.171Z"
+    "scrapedAt": "2026-12-31T21:11:00.002Z"
   },
   {
     "id": "greenhouse:scaleai-4713597005",
@@ -621,7 +457,7 @@
       "Data, Technology & Systems"
     ],
     "postedAt": "2026-07-11T02:29:10.000Z",
-    "scrapedAt": "2026-12-31T13:51:13.171Z"
+    "scrapedAt": "2026-12-31T21:11:00.002Z"
   },
   {
     "id": "greenhouse:airbnb-7998356",
@@ -637,7 +473,7 @@
       "Engineering"
     ],
     "postedAt": "2026-06-10T23:39:45.000Z",
-    "scrapedAt": "2026-12-31T13:51:13.171Z"
+    "scrapedAt": "2026-12-31T21:11:00.002Z"
   },
   {
     "id": "greenhouse:robinhood-5616144",
@@ -653,7 +489,7 @@
       "ENG Data Science"
     ],
     "postedAt": "2024-01-23T00:26:13.000Z",
-    "scrapedAt": "2026-12-31T13:51:13.171Z"
+    "scrapedAt": "2026-12-31T21:11:00.002Z"
   },
   {
     "id": "workday:salesforce-JR336657",
@@ -667,7 +503,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-31T13:51:20.050Z"
+    "scrapedAt": "2026-12-31T21:11:06.824Z"
   },
   {
     "id": "workday:salesforce-JR363793",
@@ -681,7 +517,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-31T13:51:20.050Z"
+    "scrapedAt": "2026-12-31T21:11:06.824Z"
   },
   {
     "id": "workday:salesforce-JR370149",
@@ -695,7 +531,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-31T13:51:20.050Z"
+    "scrapedAt": "2026-12-31T21:11:06.824Z"
   },
   {
     "id": "workday:salesforce-JR368706",
@@ -709,7 +545,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-31T13:51:20.050Z"
+    "scrapedAt": "2026-12-31T21:11:06.824Z"
   },
   {
     "id": "workday:salesforce-JR368702",
@@ -723,49 +559,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-31T13:51:20.050Z"
-  },
-  {
-    "id": "workday:adobe-R171875",
-    "externalId": "adobe:R171875",
-    "source": "workday",
-    "title": "Staff Security Data Engineer",
-    "company": "Adobe",
-    "location": "2 Locations",
-    "remote": false,
-    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Staff-Security-Data-Engineer_R171875-1",
-    "description": "",
-    "tags": [],
-    "postedAt": null,
-    "scrapedAt": "2026-12-31T13:51:30.744Z"
-  },
-  {
-    "id": "workday:adobe-R173685",
-    "externalId": "adobe:R173685",
-    "source": "workday",
-    "title": "Data Engineer 3 -  PySpark, Databricks (Data & AI Governance)",
-    "company": "Adobe",
-    "location": "Noida",
-    "remote": false,
-    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Data-Engineer-3----PySpark--Databricks--Data---AI-Governance-_R173685",
-    "description": "",
-    "tags": [],
-    "postedAt": null,
-    "scrapedAt": "2026-12-31T13:51:30.744Z"
-  },
-  {
-    "id": "workday:nvidia-JR2030586",
-    "externalId": "nvidia:JR2030586",
-    "source": "workday",
-    "title": "Senior Data Platform Engineer",
-    "company": "NVIDIA",
-    "location": "India, Pune",
-    "remote": false,
-    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/Senior-Data-Platform-Engineer_JR2030586",
-    "description": "",
-    "tags": [],
-    "postedAt": null,
-    "scrapedAt": "2026-12-31T13:51:39.079Z"
+    "scrapedAt": "2026-12-31T21:11:06.824Z"
   },
   {
     "id": "workday:salesforce-JR359930",
@@ -779,6 +573,6 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2026-12-31T13:51:39.079Z"
+    "scrapedAt": "2026-12-31T21:11:41.802Z"
   }
 ]
