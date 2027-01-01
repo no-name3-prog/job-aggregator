@@ -1,5 +1,39 @@
 [
   {
+    "id": "arbeitnow:senior-data-engineer-london-2833",
+    "externalId": "senior-data-engineer-london-2833",
+    "source": "arbeitnow",
+    "title": "Senior Data Engineer",
+    "company": "Quantum",
+    "location": "London",
+    "remote": false,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/quantum/senior-data-engineer-london-2833",
+    "description": "Our Company\n At Quantum, we connect brands with the right people at the right moment, wherever the decision happens.\n We do it by understanding intent better than anyone else and building audiences that come back to us direct. Our growth is driven by data-driven affiliate marketing built for performance from day one. Every campaign is measurable, optimised in real time and designed to scale.\n With in-house tech, full-stack analytics and a compliance-first mindset, we give our partners an edge in regulated and high-growth sectors. We’ve helped ambitious brands grow faster, smarter and globally.\n The Role\n Our Data Engineering team is growing! We’re looking for a Senior Data Engineer to join our team in London.\n In this role you will build and run the pipelines behind QiCore, our new data warehouse. You’ll bring acquired businesses like Rewards into one platform and make sure the data the business runs on is reliable, governed and built to last.\n Key Responsibilities\n Build, test and maintain batch and streaming pipelines into QiCore to agreed engineering standards\n Migrate Rewards data into our warehouse and single customer view, keeping reporting running throughout\n Model data for analytics and reporting, working to the architecture and governance principles the team sets\n Monitor pipeline health and data quality, fixing issues at the root rather than patching symptoms\n Support future acquisitions and platform migrations, turning each one into a faster, repeatable process\n About You\n Several years of hands-on data engineering, writing production SQL and Python\n Experience building ETL or ELT pipelines on a modern cloud warehouse or big data platform\n Proven experience working with GCP and the Google ecosystem (BigQuery, Pub/Sub, Dataproc, Cloud Storage, etc.)\n Working knowledge of data governance, testing and data quality practices\n Comfortable with orchestration and version control, and with reviewing and being reviewed\n High standards for quality, with a can-do a…",
+    "tags": [
+      "Technology",
+      "Full Time"
+    ],
+    "jobType": "Full Time",
+    "postedAt": "2027-01-01T09:40:11.000Z",
+    "scrapedAt": "2027-01-01T14:27:22.088Z"
+  },
+  {
+    "id": "arbeitnow:data-engineer-iii-fmx-london-46445",
+    "externalId": "data-engineer-iii-fmx-london-46445",
+    "source": "arbeitnow",
+    "title": "Data Engineer III - FMX",
+    "company": "Fanaticsfbg",
+    "location": "London",
+    "remote": false,
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/fanaticsfbg/data-engineer-iii-fmx-london-46445",
+    "description": "<div class=\"content-intro\"><h2 class=\"job-details__description-header text-color-secondary font-family-secondary\" data-bind=\"i18n: 'job-details.employer-description-title'\">About Us</h2>\n<div class=\"job-details__description-content basic-formatter\" data-bind=\"html: pageData().job.corporateDescription\">\n<p>Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting &amp; Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios — maximize the presence and reach for hundreds of partners globally and create a one-stop experience that allows fans to buy, bet, collect, and earn, while engaging with sports in deeper, more immersive ways. This includes licensed fan gear and lifestyle products, sportsbook and iGaming, physical and digital trading cards, live events, premium sports entertainment content, credit card offerings and more. Together, they form a powerful, integrated ecosystem — connected by the Fanatics ONE loyalty program and FanCash, the currency of sport — delivering personalized experiences to over 100 million fans worldwide. Fanatics holds partnerships with over 900 sports properties, from professional leagues and players’ associations to teams, colleges and retail partners; over 7,000 athletes and celebrities; and over 2,000 retail locations, including all Lids stores. Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.</p>\n</div>\n<p>&nbsp;</p></div><div id=\"message-list_1784585771.303139\">\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div><strong><u>Data Engineer III</u></strong><br><br><strong>About the Role</strong><br>We're looking for a Data Engineer III to join our Data Engineering team, which builds and governs the data foundation that powers the business. You'll work within our stack — Python ingestion pipeline…",
+    "tags": [
+      "Gaming - Core Data"
+    ],
+    "postedAt": "2027-01-01T06:55:21.000Z",
+    "scrapedAt": "2027-01-01T14:27:22.088Z"
+  },
+  {
     "id": "arbeitnow:remote-data-analytics-engineer-bonn-237718",
     "externalId": "remote-data-analytics-engineer-bonn-237718",
     "source": "arbeitnow",
@@ -17,26 +51,7 @@
     ],
     "jobType": "Experienced",
     "postedAt": "2027-01-01T00:31:54.000Z",
-    "scrapedAt": "2027-01-01T05:11:10.876Z"
-  },
-  {
-    "id": "jobicy:174069",
-    "externalId": "174069",
-    "source": "jobicy",
-    "title": "Head of Analytics Engineering",
-    "company": "ClassDojo",
-    "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/656b6a00-221.png",
-    "location": "USA",
-    "remote": true,
-    "url": "https://jobicy.com/jobs/174069-head-of-analytics-engineering",
-    "description": "ClassDojo 's goal is to give every child on Earth an education they love.\n We started by building a powerful network for communication. ClassDojo’s flagship app is the #1 communication app connecting K-12 teachers, children, and families globally. Teachers use it to share what’s happening throughout the day through photos, videos, and messages that make parents feel like they’re there. It’s actively used in over 95% of US schools, reaching over 45 million children in 180 countries, with a team of just around 200 people [1]. We are now beginning to use this network to give kids the best learning experiences in the world, far beyond those a standard school can provide.\n We hire for talent density. Our team comprises the most talented, entrepreneurial, and innovative teammates from around the world, with experience in education and large scale consumer internet companies, including Instagram, Netflix, Dropbox, Stripe, Uber, Y Combinator, and more. We’re building a company where the most talented people want to work. We believe you’ll do the best work of your life here—and you’ll pioneer the future of education, too.\n What you’ll do:\n We are seeking a Head of Analytics Engineering to lead our analytics engineering team as a hands-on player-manager. You will spend roughly 70–80% of your week building the models and pipelines yourself, and the rest giving a senior team of four direction, context and support. You will run one shared roadmap with our data platform engineers so the two teams plan and ship as one, own how we define our core metrics and how we handle personal data in the warehouse, and make sure the data that people and AI tools rely on can be trusted, so it becomes a lasting advantage for ClassDojo. You will partner closely with product, engineering and executive stakeholders so that data is a core part of how decisions get made across the company.\n You will be a match if:\n 10+ years experience with data / analytics engineering, with at least 3 years leading…",
-    "tags": [
-      "Data Science & Analytics",
-      "Director"
-    ],
-    "jobType": "Full-Time",
-    "postedAt": "2027-01-01T00:11:31.000Z",
-    "scrapedAt": "2027-01-01T05:11:10.955Z"
+    "scrapedAt": "2027-01-01T14:27:22.088Z"
   },
   {
     "id": "arbeitnow:tracking-analytics-engineer-koln-278441",
@@ -61,7 +76,7 @@
     ],
     "jobType": "Experienced",
     "postedAt": "2026-12-31T21:32:40.000Z",
-    "scrapedAt": "2027-01-01T05:11:10.876Z"
+    "scrapedAt": "2027-01-01T14:27:22.088Z"
   },
   {
     "id": "arbeitnow:senior-geospatial-data-engineer-government-solutions-liveeo-gmbh-berlin-office-hybrid-450794",
@@ -80,7 +95,7 @@
     ],
     "jobType": "Experienced",
     "postedAt": "2026-12-31T21:32:38.000Z",
-    "scrapedAt": "2027-01-01T05:11:10.876Z"
+    "scrapedAt": "2027-01-01T14:27:22.088Z"
   },
   {
     "id": "arbeitnow:data-engineer-everyone-is-welcome-berlin-sgs-311340",
@@ -99,26 +114,7 @@
     ],
     "jobType": "Experienced",
     "postedAt": "2026-12-31T21:32:36.000Z",
-    "scrapedAt": "2027-01-01T05:11:10.876Z"
-  },
-  {
-    "id": "arbeitnow:remote-data-engineer-115536",
-    "externalId": "remote-data-engineer-115536",
-    "source": "arbeitnow",
-    "title": "Data Engineer",
-    "company": "Spectrum Life",
-    "location": "Remote - UK",
-    "remote": false,
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/spectrum-life/remote-data-engineer-115536",
-    "description": "About us: Spectrum.Life is a whole-of-health digital partner that guides organisations and their people to thrive, with connected mental health at the centre of what we do. We deliver clinically backed digital health, mental health and wellbeing to insurers, employers and education providers across the UK and Ireland, Australia and the Gulf. Formal tenders are a significant route to market, particularly with insurers, universities and public sector buyers, and through our reseller partners.  Our HealthTech delivers digital transformation for Insurers, Educators and Employers through Co-creation or seamlessly integrated out-of-the-box solutions, that decrease digital fragmentation and engage, empower, and transform their people’s lives. Established in 2018 by Stuart McGoldrick and Stephen Costello, Spectrum.Life provides services internationally to over 7.2m insurance members, 3,000 corporate clients, 60 universities and 650,000 university students. Spectrum.Life currently employs over 450 people. Our vision is to change and save as many lives as possible.\n Role Brief: Every clinical decision, outcome measure and client report at Spectrum.Life depends on data that people can trust. As a Data Engineer, you'll design, build and maintain the AWS data infrastructure behind it. Your work helps our clinicians, analysts and data scientists see what's working, so more people get the right care at the right time.\nYou'll work closely with data scientists, analysts and the wider tech team to keep data flowing reliably and securely across the organisation. You'll also use AI tools to work faster and smarter, with the care that health data demands.\n Responsibilities: Build pipelines.  Design, build and maintain scalable data pipelines and ETL/ELT processes on AWS, optimised for performance and cost-efficiency. Collaborate.  Work with data, analytics and the wider tech team to understand data requirements and deliver solutions. Protect data quality.  Ensure data quality and integ…",
-    "tags": [
-      "Experienced",
-      "Permanent",
-      "Full time"
-    ],
-    "jobType": "Experienced",
-    "postedAt": "2026-12-31T21:32:35.000Z",
-    "scrapedAt": "2027-01-01T05:11:10.876Z"
+    "scrapedAt": "2027-01-01T14:27:22.088Z"
   },
   {
     "id": "arbeitnow:junior-data-engineer-drachten-331131",
@@ -129,7 +125,7 @@
     "location": "Drachten, Friesland, Nederland",
     "remote": false,
     "url": "https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-data-engineer-drachten-331131",
-    "description": "Je bent vol energie om aan je carrière te beginnen. Het pad van data engineer klinkt als muziek in je oren, maar hoe je in die rol gaat groeien en waar je dat precies wilt doen, dat is nog een vraagteken. No worries, de opdracht Data Engineer is het antwoord! Samen gaan we ontdekken welke weg het beste bij jou past.\n Wat kan je verwachten?\n Met deze opdracht geven we jouw carrière als data engineer een flitsende start! In slechts twee jaar tijd haal jij niet alleen toffe certificaten binnen, maar krijg je ook volop trainingen op ons gezellige kantoor in Bunnik. En dat is nog niet alles – je groeit als een speer door aan de slag te gaan bij (één van) onze opdrachtgevers.\n Het traject is opgedeeld in twee fasen. Het eerste jaar geven we niet alleen je persoonlijke ontwikkeling een boost, maar dompelen we je ook onder in de verschillende facetten van een data engineer. Hoe we dit doen? In de eerste twee weken ben je te vinden op ons Bunnikse kantoor, waar je niet alleen je nieuwe collega’s ontmoet, maar ook toffe trainingen volgt om je hard en soft skills bij te schaven. Het tweede jaar is aan jou om in te vullen, uiteraard word je daarin begeleid door ons: we stellen samen jouw unieke ontwikkelplan op!\n Als data engineer ga je van technisch ontwerp, het opdelen van code in logische blokken tot het bouwen en inbouwen van controles. Jij houdt je dagelijks bezig met de ontwikkeling en het beheer van risicomodellen, dashboards en andere productfuncties. Dit doe je samen met vakspecialisten zoals datascientists, business analisten en functioneel beheerders. Je zorgt voor een soepele overgang van ontwikkeling naar productie. Elk product en elke productfase daagt je uit.\n Dit vragen wij van jou\n Een afgeronde HBO- of WO-opleiding, bij voorkeur op het gebied van IT of Data Science.\n Een vlotte babbel, oplossingsgerichtheid en professionaliteit\n Een goede beheersing van de Nederlandse taal\n Find more English Speaking Jobs in Netherlands on Arbeitnow",
+    "description": "Je bent vol energie om aan je carrière te beginnen. Het pad van data engineer klinkt als muziek in je oren, maar hoe je in die rol gaat groeien en waar je dat precies wilt doen, dat is nog een vraagteken. No worries, de opdracht Data Engineer is het antwoord! Samen gaan we ontdekken welke weg het beste bij jou past.\n Wat kan je verwachten?\n Met deze opdracht geven we jouw carrière als data engineer een flitsende start! In slechts twee jaar tijd haal jij niet alleen toffe certificaten binnen, maar krijg je ook volop trainingen op ons gezellige kantoor in Bunnik. En dat is nog niet alles – je groeit als een speer door aan de slag te gaan bij (één van) onze opdrachtgevers.\n Het traject is opgedeeld in twee fasen. Het eerste jaar geven we niet alleen je persoonlijke ontwikkeling een boost, maar dompelen we je ook onder in de verschillende facetten van een data engineer. Hoe we dit doen? In de eerste twee weken ben je te vinden op ons Bunnikse kantoor, waar je niet alleen je nieuwe collega’s ontmoet, maar ook toffe trainingen volgt om je hard en soft skills bij te schaven. Het tweede jaar is aan jou om in te vullen, uiteraard word je daarin begeleid door ons: we stellen samen jouw unieke ontwikkelplan op!\n Als data engineer ga je van technisch ontwerp, het opdelen van code in logische blokken tot het bouwen en inbouwen van controles. Jij houdt je dagelijks bezig met de ontwikkeling en het beheer van risicomodellen, dashboards en andere productfuncties. Dit doe je samen met vakspecialisten zoals datascientists, business analisten en functioneel beheerders. Je zorgt voor een soepele overgang van ontwikkeling naar productie. Elk product en elke productfase daagt je uit.\n Dit vragen wij van jou\n Een afgeronde HBO- of WO-opleiding, bij voorkeur op het gebied van IT of Data Science.\n Een vlotte babbel, oplossingsgerichtheid en professionaliteit\n Een goede beheersing van de Nederlandse taal\n Find Jobs in Netherlands on Arbeitnow",
     "tags": [
       "Data",
       "Entry",
@@ -137,7 +133,7 @@
     ],
     "jobType": "Entry",
     "postedAt": "2026-12-31T06:31:51.000Z",
-    "scrapedAt": "2027-01-01T05:11:10.876Z"
+    "scrapedAt": "2027-01-01T14:27:22.088Z"
   },
   {
     "id": "greenhouse:robinhood-8464636",
@@ -153,7 +149,7 @@
       "Corporate Strategy"
     ],
     "postedAt": "2026-12-21T19:19:06.000Z",
-    "scrapedAt": "2027-01-01T05:11:11.470Z"
+    "scrapedAt": "2027-01-01T14:27:22.783Z"
   },
   {
     "id": "greenhouse:affirm-8228477003",
@@ -169,7 +165,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:05.000Z",
-    "scrapedAt": "2027-01-01T05:11:11.470Z"
+    "scrapedAt": "2027-01-01T14:27:22.783Z"
   },
   {
     "id": "greenhouse:affirm-8228475003",
@@ -185,6 +181,6 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:04.000Z",
-    "scrapedAt": "2027-01-01T05:11:11.470Z"
+    "scrapedAt": "2027-01-01T14:27:22.783Z"
   }
 ]
