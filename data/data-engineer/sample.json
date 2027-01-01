@@ -1,122 +1,5 @@
 [
   {
-    "id": "arbeitnow:senior-data-engineer-london-2833",
-    "externalId": "senior-data-engineer-london-2833",
-    "source": "arbeitnow",
-    "title": "Senior Data Engineer",
-    "company": "Quantum",
-    "location": "London",
-    "remote": false,
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/quantum/senior-data-engineer-london-2833",
-    "description": "Our Company\n At Quantum, we connect brands with the right people at the right moment, wherever the decision happens.\n We do it by understanding intent better than anyone else and building audiences that come back to us direct. Our growth is driven by data-driven affiliate marketing built for performance from day one. Every campaign is measurable, optimised in real time and designed to scale.\n With in-house tech, full-stack analytics and a compliance-first mindset, we give our partners an edge in regulated and high-growth sectors. We’ve helped ambitious brands grow faster, smarter and globally.\n The Role\n Our Data Engineering team is growing! We’re looking for a Senior Data Engineer to join our team in London.\n In this role you will build and run the pipelines behind QiCore, our new data warehouse. You’ll bring acquired businesses like Rewards into one platform and make sure the data the business runs on is reliable, governed and built to last.\n Key Responsibilities\n Build, test and maintain batch and streaming pipelines into QiCore to agreed engineering standards\n Migrate Rewards data into our warehouse and single customer view, keeping reporting running throughout\n Model data for analytics and reporting, working to the architecture and governance principles the team sets\n Monitor pipeline health and data quality, fixing issues at the root rather than patching symptoms\n Support future acquisitions and platform migrations, turning each one into a faster, repeatable process\n About You\n Several years of hands-on data engineering, writing production SQL and Python\n Experience building ETL or ELT pipelines on a modern cloud warehouse or big data platform\n Proven experience working with GCP and the Google ecosystem (BigQuery, Pub/Sub, Dataproc, Cloud Storage, etc.)\n Working knowledge of data governance, testing and data quality practices\n Comfortable with orchestration and version control, and with reviewing and being reviewed\n High standards for quality, with a can-do a…",
-    "tags": [
-      "Technology",
-      "Full Time"
-    ],
-    "jobType": "Full Time",
-    "postedAt": "2027-01-01T09:40:11.000Z",
-    "scrapedAt": "2027-01-01T14:27:22.088Z"
-  },
-  {
-    "id": "arbeitnow:data-engineer-iii-fmx-london-46445",
-    "externalId": "data-engineer-iii-fmx-london-46445",
-    "source": "arbeitnow",
-    "title": "Data Engineer III - FMX",
-    "company": "Fanaticsfbg",
-    "location": "London",
-    "remote": false,
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/fanaticsfbg/data-engineer-iii-fmx-london-46445",
-    "description": "<div class=\"content-intro\"><h2 class=\"job-details__description-header text-color-secondary font-family-secondary\" data-bind=\"i18n: 'job-details.employer-description-title'\">About Us</h2>\n<div class=\"job-details__description-content basic-formatter\" data-bind=\"html: pageData().job.corporateDescription\">\n<p>Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting &amp; Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios — maximize the presence and reach for hundreds of partners globally and create a one-stop experience that allows fans to buy, bet, collect, and earn, while engaging with sports in deeper, more immersive ways. This includes licensed fan gear and lifestyle products, sportsbook and iGaming, physical and digital trading cards, live events, premium sports entertainment content, credit card offerings and more. Together, they form a powerful, integrated ecosystem — connected by the Fanatics ONE loyalty program and FanCash, the currency of sport — delivering personalized experiences to over 100 million fans worldwide. Fanatics holds partnerships with over 900 sports properties, from professional leagues and players’ associations to teams, colleges and retail partners; over 7,000 athletes and celebrities; and over 2,000 retail locations, including all Lids stores. Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.</p>\n</div>\n<p>&nbsp;</p></div><div id=\"message-list_1784585771.303139\">\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div><strong><u>Data Engineer III</u></strong><br><br><strong>About the Role</strong><br>We're looking for a Data Engineer III to join our Data Engineering team, which builds and governs the data foundation that powers the business. You'll work within our stack — Python ingestion pipeline…",
-    "tags": [
-      "Gaming - Core Data"
-    ],
-    "postedAt": "2027-01-01T06:55:21.000Z",
-    "scrapedAt": "2027-01-01T14:27:22.088Z"
-  },
-  {
-    "id": "arbeitnow:remote-data-analytics-engineer-bonn-237718",
-    "externalId": "remote-data-analytics-engineer-bonn-237718",
-    "source": "arbeitnow",
-    "title": "Data Analytics Engineer (m/w/d)",
-    "company": "virtual7 GmbH",
-    "location": "Homeoffice",
-    "remote": true,
-    "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-237718",
-    "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden einen Data Analytics Engineer (m/w/d).\n Projektstandort: Bonn\n Zeitraum: 08. Februar 2027 bis 30. Juni 2027\n Arbeitsmix: 82 Tage Remote/ 8 Tage vor Ort\n Wichtig: Remote-Arbeit nur in Deutschland möglich\n Wichtig: Projektsprache in deutsch\n Wichtig: Bereitschaft zur SÜ2 nach § 9 SÜG Geheim/Sabotageschutz\n DEINE MISSION Bei unserem Kunden wird neben der zentralen Datenspeicherung und einer Datenanalyseplattform mit aktuellen Softwaretools zur Analyse auch eine simulationsbasierte Prognosefähigkeit zur zukunftsbezogenen Nutzungssteuerung erarbeitet.\n Die Aufgaben im Detail:\n Die Anwendung auf der grundbefähigten Cloud sicherzustellen und weiterzuentwickeln\n Arbeiten mit PaaS der Data Analytics und Big Data Platform\n Es werden im Rahmen verschiedener Domänen vorhandene Datenquellen zu zentralisiert, aggregiert, aufbereitet und zu analysiert\n Aufbau und Betrieb wesentlicher Anwendungskomponenten\n Deployment-Prozesse CI/CD, Imagebestellung und Bereitstellung, Automatisierung sicherzustellen\n Schnittstellen anzubinden sowie die Nutzung der Anwendung für Analytische Aufgaben\n MUST-HAVES FÜR DIESE POSITION Abgeschlossenes Studium im Bereich Data Analytics, Mathematik, Statistik oder vergleichbare Qualifikation\n mind. 5 Jahre Erfahrung mit Python, plotly/matplotlib/seaborn, Dash, Jupyter, PySpark oder Flink, Panads, Numpy, SciPy, Statsmodels\n mind. 5 Jahre Erfahrung mit ETL/ELT Prozessen/Workflows, MinIO, Apache Airflow, Apache Iceberg, Trino\n mind. 5 Jahre Erfahrung mit Deskriptiven und induktive Statistik, Explorative Datenanalyse zur Muster- und Trenderkennung in Massendaten,\n Statistische Absicherung von Testergebnissen\n mind. 3 Jahre Erfahrung im Bereich Machine Learning, Ano…",
-    "tags": [
-      "Customer Cluster Defense & Public Security",
-      "Remote",
-      "Experienced",
-      "freelance"
-    ],
-    "jobType": "Experienced",
-    "postedAt": "2027-01-01T00:31:54.000Z",
-    "scrapedAt": "2027-01-01T14:27:22.088Z"
-  },
-  {
-    "id": "arbeitnow:tracking-analytics-engineer-koln-278441",
-    "externalId": "tracking-analytics-engineer-koln-278441",
-    "source": "arbeitnow",
-    "title": "TRACKING & ANALYTICS ENGINEER (m/w/d)",
-    "company": "Rausgegangen GmbH",
-    "location": "Köln",
-    "remote": false,
-    "url": "https://www.arbeitnow.com/jobs/companies/rausgegangen-gmbh/tracking-analytics-engineer-koln-278441",
-    "description": "Wir suchen dich! Wir bauen die großartigste unabhängige Eventplattform der Welt. Und wir glauben, dass (R)ausgehen uns zu besseren Menschen macht. Unser Ziel ist es, Menschen vom Sofa in die Venues dieser Welt zu bringen und besondere, große und kleine Momente zu schaffen.\n Für unser Tech-Team suchen wir ab sofort eine:n  Tracking & Analytics Engineer (m/w/d)  für unser Data-Team in Vollzeit.\n Damit wir Menschen zu den Events bringen, die sie lieben, müssen wir verstehen, wie sie Rausgegangen nutzen. Und damit Veranstalter:innen ihre Events erfolgreich bewerben können, brauchen sie verlässliche Daten zu ihren Ticketverkäufen.  Du hilfst uns, die technische Grundlage dafür zu schaffen .\n Du sorgst dafür, dass Daten aus Web und App zuverlässig erfasst werden und dort ankommen, wo sie gebraucht werden. So hilfst du uns, unser Produkt gezielt zu verbessern und Veranstalter:innen dabei zu unterstützen, ihre Kampagnen besser zu verstehen.\n Deine Aufgaben Du machst Nutzerverhalten sichtbar:  Gemeinsam mit Product und Development entwickelst du unser Event-Tracking für Web und App weiter: von der Definition der Events und ihrer Eigenschaften über die technische Umsetzung bis zum Test. So können wir besser verstehen, welche Funktionen Menschen nutzen und wo sie Schwierigkeiten haben. Du bringst Antworten aus unseren Daten ans Licht:  Du schreibst und überprüfst SQL-Queries und unterstützt bei Analysen, zum Beispiel zu Lotterien, Ticketing, Funnels oder Retention. So kann das Product-Team erkennen, wo Verbesserungen den größten Unterschied machen könnten. Du baust eine Datengrundlage, die das ganze Team nutzen kann:  Gemeinsam mit dem Data-Team entwickelst du nachvollziehbare Datenmodelle, klare Metrikdefinitionen und Prüfungen. Du hinterfragst auch Analysen und Queries aus KI-Tools, damit aus schnell verfügbaren Antworten keine falschen Gewissheiten werden. Du arbeitest nah am Produkt:  Du besprichst mit Product und Development, welche Fragen beantwortet werden sollen und w…",
-    "tags": [
-      "tracking",
-      "analytics",
-      "engineer",
-      "tech",
-      "data scientist",
-      "product",
-      "Experienced",
-      "Permanent",
-      "Full time"
-    ],
-    "jobType": "Experienced",
-    "postedAt": "2026-12-31T21:32:40.000Z",
-    "scrapedAt": "2027-01-01T14:27:22.088Z"
-  },
-  {
-    "id": "arbeitnow:senior-geospatial-data-engineer-government-solutions-liveeo-gmbh-berlin-office-hybrid-450794",
-    "externalId": "senior-geospatial-data-engineer-government-solutions-liveeo-gmbh-berlin-office-hybrid-450794",
-    "source": "arbeitnow",
-    "title": "Senior Geospatial Data Engineer - Government Solutions (f/m/x)",
-    "company": "LiveEO GmbH",
-    "location": "LiveEO GmbH Berlin Office (Hybrid)",
-    "remote": false,
-    "url": "https://www.arbeitnow.com/jobs/companies/liveeo-gmbh/senior-geospatial-data-engineer-government-solutions-liveeo-gmbh-berlin-office-hybrid-450794",
-    "description": "Build the Market Leader in Satellite Analytics with us at LiveEO We are looking for a highly skilled Senior Geospatial Data Engineer (f/m/x) to join Sektion 4 , LiveEO’s government solutions team. LiveEO leverages satellite imagery and AI to provide actionable insights that drive decision-making. Within Sektion 4 team, we develop geospatial AI solutions for governmental and defence customers, including object and change detection in high-resolution satellite imagery, as well as the fusion of optical and Synthetic Aperture Radar (SAR) data.\n You will build the pipelines and catalogues that transform terabytes of optical, SAR and elevation data into machine learning-ready datasets and customer deliverables, while helping to select and order the imagery required for our projects.\n In this role you will work closely with Sektion 4’s machine learning engineers, who train models using the datasets you prepare, and collaborate with LiveEO’s Infrastructure team on the platforms that support your pipelines. For labelling, you will work with machine learning engineers across several projects to define what needs to be labelled and the required quality standards.\n You will have the ability to make a large personal impact on the development of Sektion 4 and make a significant contribution to LiveEO's foundational geospatial AI solutions. You don't need to be an expert in every area above. If you're curious, learn quickly and are excited by hard technical problems, we'd love to hear from you.\n Tech stack & tools you will work with:\n Python: Rasterio, NumPy, GDAL, GeoPandas\n Orchestration: Prefect, Anyscale/Ray\n Databases: PostgreSQL, PostGIS\n Infrastructure: Docker, AWS\n GIS: QGIS, GDAL\n Your challenge Design, implement and maintain pipelines for large volumes of geospatial raster and elevation data (optical, SAR, DSM/DTM, LiDAR). Select scenes from imagery archives and support the tasking and ordering of new imagery. Build and maintain imagery catalogues in PostgreSQL/PostGIS,…",
-    "tags": [
-      "Experienced",
-      "Permanent",
-      "Full time"
-    ],
-    "jobType": "Experienced",
-    "postedAt": "2026-12-31T21:32:38.000Z",
-    "scrapedAt": "2027-01-01T14:27:22.088Z"
-  },
-  {
-    "id": "arbeitnow:data-engineer-everyone-is-welcome-berlin-sgs-311340",
-    "externalId": "data-engineer-everyone-is-welcome-berlin-sgs-311340",
-    "source": "arbeitnow",
-    "title": "Data Engineer (everyone is welcome)",
-    "company": "Sirius Facilities GmbH",
-    "location": "Berlin SGS",
-    "remote": false,
-    "url": "https://www.arbeitnow.com/jobs/companies/sirius-facilities-gmbh/data-engineer-everyone-is-welcome-berlin-sgs-311340",
-    "description": "Deine Aufgaben Verantwortung für die produktive Datenversorgung von Business Analytics und weiteren Fachbereichen Sicherstellung eines stabilen Betriebs der Datenpipelines aus SAP und Salesforce, sowohl während der Übergabe von MIS an Business Analytics als auch danach im laufenden Betrieb Integration von Daten aus SAP und Salesforce, einschließlich inkrementeller Ladeprozesse und Prüfung der Datenqualität Überwachung der produktiven Datenpipelines, Analyse von Störungen und Sicherstellung des Wiederanlaufs Abstimmung der technischen Übergabe mit MIS sowie Dokumentation von Betriebsabläufen, Abhängigkeiten und Zuständigkeiten\n Dein Profil Fundierte Erfahrung mit SQL und Python, insbesondere in der Entwicklung robuster ETL/ELT-Transformationen mit Datenvalidierung, Logging und Fehlerbehandlung Erfahrung mit Azure bzw. Microsoft Fabric oder einer vergleichbaren Datenplattform, von der Orchestrierung über die Speicherung bis zum Berechtigungsmanagement Praxis in der Anbindung von SAP und Salesforce, einschließlich Kenntnis der jeweiligen Datenmodelle sowie Erfahrung mit REST, OData, Pagination und inkrementellen Ladevorgängen Sicherer Umgang mit Datenmodellierung (Star Schema, Historisierung), Data Contracts, Datenkatalogen und Lineage Erfahrung mit modernen Engineering-Praktiken wie Git, CI/CD, Unit- und Integrationstests, Monitoring und Incident Response sowie Kostenoptimierung Gutes Verständnis von Datensicherheit und Datenschutz: Least Privilege, Secrets Management und DSGVO-konforme Verarbeitung personenbezogener Daten\n Was wir Dir bieten Ein attraktives Gehalt sowie flexible Arbeitszeiten und teilweise Homeoffice Überdurchschnittlicher Zuschuss zur betrieblichen Altersversorgung  Betriebliche Krankenzusatzversicherung Mitarbeiterrabatte Du-Kultur auf allen Ebenen Hoher Gestaltungsspielraum, ein wertschätzendes Arbeitsklima und eine offene Unternehmenskultur Attraktive Entwicklungsmöglichkeit in einem modernen, zukunftsorientierten Unternehmen Interne Weiterbildu…",
-    "tags": [
-      "Experienced",
-      "Permanent",
-      "Full time"
-    ],
-    "jobType": "Experienced",
-    "postedAt": "2026-12-31T21:32:36.000Z",
-    "scrapedAt": "2027-01-01T14:27:22.088Z"
-  },
-  {
     "id": "arbeitnow:junior-data-engineer-drachten-331131",
     "externalId": "junior-data-engineer-drachten-331131",
     "source": "arbeitnow",
@@ -133,7 +16,7 @@
     ],
     "jobType": "Entry",
     "postedAt": "2026-12-31T06:31:51.000Z",
-    "scrapedAt": "2027-01-01T14:27:22.088Z"
+    "scrapedAt": "2027-01-01T21:34:17.518Z"
   },
   {
     "id": "greenhouse:robinhood-8464636",
@@ -149,7 +32,7 @@
       "Corporate Strategy"
     ],
     "postedAt": "2026-12-21T19:19:06.000Z",
-    "scrapedAt": "2027-01-01T14:27:22.783Z"
+    "scrapedAt": "2027-01-01T21:34:18.828Z"
   },
   {
     "id": "greenhouse:affirm-8228477003",
@@ -165,7 +48,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:05.000Z",
-    "scrapedAt": "2027-01-01T14:27:22.783Z"
+    "scrapedAt": "2027-01-01T21:34:18.828Z"
   },
   {
     "id": "greenhouse:affirm-8228475003",
@@ -181,6 +64,102 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:04.000Z",
-    "scrapedAt": "2027-01-01T14:27:22.783Z"
+    "scrapedAt": "2027-01-01T21:34:18.828Z"
+  },
+  {
+    "id": "greenhouse:lyft-8979257002",
+    "externalId": "lyft:8979257002",
+    "source": "greenhouse",
+    "title": "Data Engineer, Safety & Customer Care",
+    "company": "Lyft",
+    "location": "Mexico City, Mexico",
+    "remote": false,
+    "url": "https://app.careerpuck.com/job-board/lyft/job/8979257002?gh_jid=8979257002",
+    "description": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.\n The Safety and Customer Care (SCC) team at Lyft manages over 1.7 million monthly human and AI interactions and serves as Lyft's primary direct touchpoint with riders and drivers. We handle critical infrastructure that powers both human associates and AI agents to make riders and drivers feel safe and comfortable while riding or driving with Lyft, transforming every support interaction into a moment of genuine connection.\n As a Data Engineer on the SCC team, you will have ownership over the data modeling and pipelines that power SCC’s Associate and AI Agent Platform . Your efforts will be critical to the reliability of our pipelines, execution of third party data integrations, accurate reporting of agents performance, and efficiency improvements that can save millions of dollars / year. You will work cross-functionally to bridge Lyft's business goals with data engineering. Your efforts will allow access to business and user behavior insights, using huge amounts of Lyft data to fuel several teams such as Analytics, Data Science, Engineering, and many others.\n Responsibilities:\n Owner of the core data pipeline, responsible for scaling up data processing flow to meet the rapid data growth at Lyft\n Evolve data model and data schema based on business and engineering needs\n Implement systems tracking data quality and consistency\n Develop tools supporting self-service data pipeline management (ETL)\n SQL and MapReduce job tuning to improve data processing performance\n Write well-crafted, well-tested, readable, maintainable code\n Participate in code reviews to ensure code quality and distribute knowledge\n Collaborate cross-functionally with product, engineering, data science, and marketing teams to understand business problems and align on prioritization and solutions\n Experience:\n Bachelor's degree in Compu…",
+    "tags": [
+      "SCC Tech"
+    ],
+    "postedAt": "2026-12-11T00:13:07.000Z",
+    "scrapedAt": "2027-01-01T21:34:18.828Z"
+  },
+  {
+    "id": "greenhouse:reddit-8444915",
+    "externalId": "reddit:8444915",
+    "source": "greenhouse",
+    "title": "Staff People Analytics Engineer",
+    "company": "Reddit",
+    "location": "Remote - United States",
+    "remote": true,
+    "url": "https://job-boards.greenhouse.io/reddit/jobs/8444915",
+    "description": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com .\n Location: Remote - United States\n We are looking for a People Analytics Engineer to own the People Data pipeline end to end within Reddit’s People and Culture Platform and Data Team. You will set the technical strategy and architectural direction for our People Data foundation and personally design, build, and operate the data warehouse schemas, pipelines, integrations, and data models that bring it to life including workflow orchestration and data access controls.\n Your work will empower People and Culture teams to shape data-informed strategy, build and evaluate impactful programs, and operate more efficiently. From building trusted workforce metrics to enabling future AI-supported capabilities for the People team and the business, you will help transform how Reddit uses People Data to make decisions and get work done. This is an opportunity to co-build the future of People Data at Reddit, with meaningful ownership of both the technical foundation and the capabilities it makes possible.\n Working at the intersection of People Analytics and Data Science, People Systems, and Data Engineering, you will connect our data foundation to the workforce questions that matter most. In partnership with analytics stakeholders, you will also define and build metrics, develop dashboards, and translate complex business needs into analytical tools.\n Responsibilities:\n Own the end-to-end People Data architecture and technical roadmap, anticipating growth in data volume, source systems, and analytical needs. Assess and communicate trad…",
+    "tags": [
+      "People & Culture"
+    ],
+    "postedAt": "2026-12-08T20:11:28.000Z",
+    "scrapedAt": "2027-01-01T21:34:18.828Z"
+  },
+  {
+    "id": "greenhouse:lyft-8971624002",
+    "externalId": "lyft:8971624002",
+    "source": "greenhouse",
+    "title": "Data Engineer - Corporate Data, Analytics & AI",
+    "company": "Lyft",
+    "location": "Toronto, Canada",
+    "remote": false,
+    "url": "https://app.careerpuck.com/job-board/lyft/job/8971624002?gh_jid=8971624002",
+    "description": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.\n We believe that our data is one of our greatest assets, and the insights we derive from it are crucial to our success. The Corporate Data and Analytics team’s mission is to enable trusted Analytics, Data Science, and AI for all Corporate functions, including Finance, Marketing, People, and Enterprise.\n As a Data Engineer , you will be responsible for independently owning and delivering features and small projects that support our team's goals. You will own key components of our data systems, ensuring they are reliable, scalable, and well-maintained.\n What You’ll Do\n Feature and Project Ownership\n Independently own and deliver features and small projects on data engineering, from design to deployment, that advance the team's goals.\n Take responsibility for the development, operation, and maintenance of specific components within our data ecosystem.\n Engineering & Operational Excellence\n Contribute to investments that improve code quality, reduce technical debt, and modernize our technology stack.\n Write reliable, performant, and scalable code.\n Ensure comprehensive testing for your features, including unit and end-to-end tests.\n Monitor the stability of your deployed code, proactively identifying and fixing bugs.\n Contribute to the team's operational responsibilities, including on-call rotations and SEV handling, and propose improvements to processes.\n Develop and optimize DAGs for reliability, performance, and maintainability using Apache Airflow 2.0 and Astronomer.\n Planning & Collaboration\n Accurately evaluate and estimate the effort for assigned tasks and features.\n Participate in roadmapping discussions and provide valuable feedback.\n Write clear technical documentation and runbooks for your work.\n Lead with support as needed in code reviews, post-mortems, and planning discussions.\n Collaborate…",
+    "tags": [
+      "Corporate Engineering & IT"
+    ],
+    "postedAt": "2026-12-04T15:26:20.000Z",
+    "scrapedAt": "2027-01-01T21:34:18.828Z"
+  },
+  {
+    "id": "greenhouse:twilio-8393933",
+    "externalId": "twilio:8393933",
+    "source": "greenhouse",
+    "title": "Staff Data Engineer",
+    "company": "Twilio",
+    "location": "Remote - Ireland",
+    "remote": true,
+    "url": "https://job-boards.greenhouse.io/twilio/jobs/8393933",
+    "description": "Who we are\n At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences.\n Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.\n .\n Hiring and how we work\n We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!\n Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.\n .\n See yourself at Twilio\n Join the team as Twilio’s next Staff Data Engineer.\n About the job\n This position is needed to design, build, and optimize Twilio's next-generation unified data platforms and services to power strategic, data-driven business decisions.\n As a senior technical leader on our Enterprise Data Engineering team, you will drive a massive, highly visible transformation to unify disparate data lakes into a single, high-performance platform. By combining classic dimensional modeling with cutting-edge AI, you will accelerate data delivery at an immense scale. This is your chance to solve complex architectural challenges, mentor rising talent, and directly influence Twilio’s strategic direction.\n Responsibilities\n In this role, you’ll:\n Architect and scale high-performance data platforms to unify acquired data lakes, improving delivery speed by leveraging AI-driven workflows.\n Design robust ETL pipelines and data integration frameworks using Spark, dbt, and AWS to support rapidly gro…",
+    "tags": [
+      "Engineering"
+    ],
+    "postedAt": "2026-11-26T07:20:26.000Z",
+    "scrapedAt": "2027-01-01T21:34:18.828Z"
+  },
+  {
+    "id": "greenhouse:discord-8942144002",
+    "externalId": "discord:8942144002",
+    "source": "greenhouse",
+    "title": "Data Engineer",
+    "company": "Discord",
+    "location": "San Francisco Bay Area",
+    "remote": false,
+    "url": "https://job-boards.greenhouse.io/discord/jobs/8942144002",
+    "description": "Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: play video games. Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to hang out before, during, and after playing games.\n Discord is looking for a Data Engineer to join our Data Engineering team and help build the trusted data foundations that power decisions across the company. Data Engineering is the foundational layer between Discord's raw data and the teams that depend on it: Data Science, ML, Product, Engineering, and business stakeholders. You'll design, build, and maintain clean, tested, well-documented datasets that those teams can discover, trust, and self-serve from.\n You'll join one of two squads, Gaming or Ads , working alongside experienced data engineers and data scientists. This is a growth role: you'll take on well-scoped problems with guidance from senior teammates, and build toward owning a data domain end to end.\n If you enjoy data modeling, SQL, and making reliable data easy for other teams to use, read on.\n What You Will Be Doing\n Build and maintain well-modeled, tested, and documented datasets in BigQuery using dbt, with guidance from senior data engineers\n Take ownership of scoped pipelines, tables, and metric improvements within your squad, from requirements through delivery and documentation\n Write accurate, efficient SQL and Python to transform structured and unstructured data into curated datasets for analytics, experimentation, and ML\n Improve the reliability, freshness, and quality of existing datasets by adding tests, monitoring, and documentation\n Partner with data scientists, product managers, and engineers to turn clear requests into concrete data models, and ask good questions when requests are ambiguous\n Follow team standards for modeling, naming, version control, and CI/CD, and contrib…",
+    "tags": [
+      "Data Science & Engineering"
+    ],
+    "postedAt": "2026-11-26T01:13:44.000Z",
+    "scrapedAt": "2027-01-01T21:34:18.828Z"
+  },
+  {
+    "id": "greenhouse:cloudflare-8395358",
+    "externalId": "cloudflare:8395358",
+    "source": "greenhouse",
+    "title": "Senior Data Engineer, Cloudforce One",
+    "company": "Cloudflare",
+    "location": "Hybrid",
+    "remote": false,
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8395358?gh_jid=8395358",
+    "description": "About Us\n At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and accelerates any Internet application online without adding hardware, installing software, or changing a line of code. Internet properties powered by Cloudflare all have web traffic routed through its intelligent global network, which gets smarter with every request. As a result, they see significant improvement in performance and a decrease in spam and other attacks. Cloudflare was named to Entrepreneur Magazine’s Top Company Cultures list and ranked among the World’s Most Innovative Companies by Fast Company.\n At Cloudflare, we’re not looking for people who wait for a polished roadmap; we’re looking for the builders who see the cracks in the Internet that everyone else has simply learned to live with. We value candidates who have the instinct to spot a \"normalized\" problem and the AI-native curiosity to create a solution using the latest tools. Our culture is built on iteration, leveraging AI to ship faster today to make it better tomorrow, while ensuring that every improvement, no matter how small, is shared across the team to lift everyone up. If you’re the type of person who values curiosity over bureaucracy, and that AI is a partner in solving tough problems to keep the Internet moving forward, you’ll fit right in.\n Available Locations: London, UK\n About the role\n Cloudforce One is Cloudflare’s threat operations and research team, responsible for identifying and disrupting cyber threats ranging from sophisticated cyber criminal activity to nation-state sponsored advanced persistent threats (APTs). Members of Cloudforce One are at the helm of leveraging an incredibly vast and varied set of data points that only one of the world’s largest global networks can prov…",
+    "tags": [
+      "Security"
+    ],
+    "postedAt": "2026-11-17T21:48:13.000Z",
+    "scrapedAt": "2027-01-01T21:34:18.828Z"
   }
 ]

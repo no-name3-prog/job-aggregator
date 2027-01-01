@@ -1,122 +1,5 @@
 [
   {
-    "id": "arbeitnow:senior-data-engineer-london-2833",
-    "externalId": "senior-data-engineer-london-2833",
-    "source": "arbeitnow",
-    "title": "Senior Data Engineer",
-    "company": "Quantum",
-    "location": "London",
-    "remote": false,
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/quantum/senior-data-engineer-london-2833",
-    "description": "Our Company\n At Quantum, we connect brands with the right people at the right moment, wherever the decision happens.\n We do it by understanding intent better than anyone else and building audiences that come back to us direct. Our growth is driven by data-driven affiliate marketing built for performance from day one. Every campaign is measurable, optimised in real time and designed to scale.\n With in-house tech, full-stack analytics and a compliance-first mindset, we give our partners an edge in regulated and high-growth sectors. We’ve helped ambitious brands grow faster, smarter and globally.\n The Role\n Our Data Engineering team is growing! We’re looking for a Senior Data Engineer to join our team in London.\n In this role you will build and run the pipelines behind QiCore, our new data warehouse. You’ll bring acquired businesses like Rewards into one platform and make sure the data the business runs on is reliable, governed and built to last.\n Key Responsibilities\n Build, test and maintain batch and streaming pipelines into QiCore to agreed engineering standards\n Migrate Rewards data into our warehouse and single customer view, keeping reporting running throughout\n Model data for analytics and reporting, working to the architecture and governance principles the team sets\n Monitor pipeline health and data quality, fixing issues at the root rather than patching symptoms\n Support future acquisitions and platform migrations, turning each one into a faster, repeatable process\n About You\n Several years of hands-on data engineering, writing production SQL and Python\n Experience building ETL or ELT pipelines on a modern cloud warehouse or big data platform\n Proven experience working with GCP and the Google ecosystem (BigQuery, Pub/Sub, Dataproc, Cloud Storage, etc.)\n Working knowledge of data governance, testing and data quality practices\n Comfortable with orchestration and version control, and with reviewing and being reviewed\n High standards for quality, with a can-do a…",
-    "tags": [
-      "Technology",
-      "Full Time"
-    ],
-    "jobType": "Full Time",
-    "postedAt": "2027-01-01T09:40:11.000Z",
-    "scrapedAt": "2027-01-01T14:27:22.088Z"
-  },
-  {
-    "id": "arbeitnow:data-engineer-iii-fmx-london-46445",
-    "externalId": "data-engineer-iii-fmx-london-46445",
-    "source": "arbeitnow",
-    "title": "Data Engineer III - FMX",
-    "company": "Fanaticsfbg",
-    "location": "London",
-    "remote": false,
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/fanaticsfbg/data-engineer-iii-fmx-london-46445",
-    "description": "<div class=\"content-intro\"><h2 class=\"job-details__description-header text-color-secondary font-family-secondary\" data-bind=\"i18n: 'job-details.employer-description-title'\">About Us</h2>\n<div class=\"job-details__description-content basic-formatter\" data-bind=\"html: pageData().job.corporateDescription\">\n<p>Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting &amp; Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios — maximize the presence and reach for hundreds of partners globally and create a one-stop experience that allows fans to buy, bet, collect, and earn, while engaging with sports in deeper, more immersive ways. This includes licensed fan gear and lifestyle products, sportsbook and iGaming, physical and digital trading cards, live events, premium sports entertainment content, credit card offerings and more. Together, they form a powerful, integrated ecosystem — connected by the Fanatics ONE loyalty program and FanCash, the currency of sport — delivering personalized experiences to over 100 million fans worldwide. Fanatics holds partnerships with over 900 sports properties, from professional leagues and players’ associations to teams, colleges and retail partners; over 7,000 athletes and celebrities; and over 2,000 retail locations, including all Lids stores. Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.</p>\n</div>\n<p>&nbsp;</p></div><div id=\"message-list_1784585771.303139\">\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div><strong><u>Data Engineer III</u></strong><br><br><strong>About the Role</strong><br>We're looking for a Data Engineer III to join our Data Engineering team, which builds and governs the data foundation that powers the business. You'll work within our stack — Python ingestion pipeline…",
-    "tags": [
-      "Gaming - Core Data"
-    ],
-    "postedAt": "2027-01-01T06:55:21.000Z",
-    "scrapedAt": "2027-01-01T14:27:22.088Z"
-  },
-  {
-    "id": "arbeitnow:remote-data-analytics-engineer-bonn-237718",
-    "externalId": "remote-data-analytics-engineer-bonn-237718",
-    "source": "arbeitnow",
-    "title": "Data Analytics Engineer (m/w/d)",
-    "company": "virtual7 GmbH",
-    "location": "Homeoffice",
-    "remote": true,
-    "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-237718",
-    "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden einen Data Analytics Engineer (m/w/d).\n Projektstandort: Bonn\n Zeitraum: 08. Februar 2027 bis 30. Juni 2027\n Arbeitsmix: 82 Tage Remote/ 8 Tage vor Ort\n Wichtig: Remote-Arbeit nur in Deutschland möglich\n Wichtig: Projektsprache in deutsch\n Wichtig: Bereitschaft zur SÜ2 nach § 9 SÜG Geheim/Sabotageschutz\n DEINE MISSION Bei unserem Kunden wird neben der zentralen Datenspeicherung und einer Datenanalyseplattform mit aktuellen Softwaretools zur Analyse auch eine simulationsbasierte Prognosefähigkeit zur zukunftsbezogenen Nutzungssteuerung erarbeitet.\n Die Aufgaben im Detail:\n Die Anwendung auf der grundbefähigten Cloud sicherzustellen und weiterzuentwickeln\n Arbeiten mit PaaS der Data Analytics und Big Data Platform\n Es werden im Rahmen verschiedener Domänen vorhandene Datenquellen zu zentralisiert, aggregiert, aufbereitet und zu analysiert\n Aufbau und Betrieb wesentlicher Anwendungskomponenten\n Deployment-Prozesse CI/CD, Imagebestellung und Bereitstellung, Automatisierung sicherzustellen\n Schnittstellen anzubinden sowie die Nutzung der Anwendung für Analytische Aufgaben\n MUST-HAVES FÜR DIESE POSITION Abgeschlossenes Studium im Bereich Data Analytics, Mathematik, Statistik oder vergleichbare Qualifikation\n mind. 5 Jahre Erfahrung mit Python, plotly/matplotlib/seaborn, Dash, Jupyter, PySpark oder Flink, Panads, Numpy, SciPy, Statsmodels\n mind. 5 Jahre Erfahrung mit ETL/ELT Prozessen/Workflows, MinIO, Apache Airflow, Apache Iceberg, Trino\n mind. 5 Jahre Erfahrung mit Deskriptiven und induktive Statistik, Explorative Datenanalyse zur Muster- und Trenderkennung in Massendaten,\n Statistische Absicherung von Testergebnissen\n mind. 3 Jahre Erfahrung im Bereich Machine Learning, Ano…",
-    "tags": [
-      "Customer Cluster Defense & Public Security",
-      "Remote",
-      "Experienced",
-      "freelance"
-    ],
-    "jobType": "Experienced",
-    "postedAt": "2027-01-01T00:31:54.000Z",
-    "scrapedAt": "2027-01-01T14:27:22.088Z"
-  },
-  {
-    "id": "arbeitnow:tracking-analytics-engineer-koln-278441",
-    "externalId": "tracking-analytics-engineer-koln-278441",
-    "source": "arbeitnow",
-    "title": "TRACKING & ANALYTICS ENGINEER (m/w/d)",
-    "company": "Rausgegangen GmbH",
-    "location": "Köln",
-    "remote": false,
-    "url": "https://www.arbeitnow.com/jobs/companies/rausgegangen-gmbh/tracking-analytics-engineer-koln-278441",
-    "description": "Wir suchen dich! Wir bauen die großartigste unabhängige Eventplattform der Welt. Und wir glauben, dass (R)ausgehen uns zu besseren Menschen macht. Unser Ziel ist es, Menschen vom Sofa in die Venues dieser Welt zu bringen und besondere, große und kleine Momente zu schaffen.\n Für unser Tech-Team suchen wir ab sofort eine:n  Tracking & Analytics Engineer (m/w/d)  für unser Data-Team in Vollzeit.\n Damit wir Menschen zu den Events bringen, die sie lieben, müssen wir verstehen, wie sie Rausgegangen nutzen. Und damit Veranstalter:innen ihre Events erfolgreich bewerben können, brauchen sie verlässliche Daten zu ihren Ticketverkäufen.  Du hilfst uns, die technische Grundlage dafür zu schaffen .\n Du sorgst dafür, dass Daten aus Web und App zuverlässig erfasst werden und dort ankommen, wo sie gebraucht werden. So hilfst du uns, unser Produkt gezielt zu verbessern und Veranstalter:innen dabei zu unterstützen, ihre Kampagnen besser zu verstehen.\n Deine Aufgaben Du machst Nutzerverhalten sichtbar:  Gemeinsam mit Product und Development entwickelst du unser Event-Tracking für Web und App weiter: von der Definition der Events und ihrer Eigenschaften über die technische Umsetzung bis zum Test. So können wir besser verstehen, welche Funktionen Menschen nutzen und wo sie Schwierigkeiten haben. Du bringst Antworten aus unseren Daten ans Licht:  Du schreibst und überprüfst SQL-Queries und unterstützt bei Analysen, zum Beispiel zu Lotterien, Ticketing, Funnels oder Retention. So kann das Product-Team erkennen, wo Verbesserungen den größten Unterschied machen könnten. Du baust eine Datengrundlage, die das ganze Team nutzen kann:  Gemeinsam mit dem Data-Team entwickelst du nachvollziehbare Datenmodelle, klare Metrikdefinitionen und Prüfungen. Du hinterfragst auch Analysen und Queries aus KI-Tools, damit aus schnell verfügbaren Antworten keine falschen Gewissheiten werden. Du arbeitest nah am Produkt:  Du besprichst mit Product und Development, welche Fragen beantwortet werden sollen und w…",
-    "tags": [
-      "tracking",
-      "analytics",
-      "engineer",
-      "tech",
-      "data scientist",
-      "product",
-      "Experienced",
-      "Permanent",
-      "Full time"
-    ],
-    "jobType": "Experienced",
-    "postedAt": "2026-12-31T21:32:40.000Z",
-    "scrapedAt": "2027-01-01T14:27:22.088Z"
-  },
-  {
-    "id": "arbeitnow:senior-geospatial-data-engineer-government-solutions-liveeo-gmbh-berlin-office-hybrid-450794",
-    "externalId": "senior-geospatial-data-engineer-government-solutions-liveeo-gmbh-berlin-office-hybrid-450794",
-    "source": "arbeitnow",
-    "title": "Senior Geospatial Data Engineer - Government Solutions (f/m/x)",
-    "company": "LiveEO GmbH",
-    "location": "LiveEO GmbH Berlin Office (Hybrid)",
-    "remote": false,
-    "url": "https://www.arbeitnow.com/jobs/companies/liveeo-gmbh/senior-geospatial-data-engineer-government-solutions-liveeo-gmbh-berlin-office-hybrid-450794",
-    "description": "Build the Market Leader in Satellite Analytics with us at LiveEO We are looking for a highly skilled Senior Geospatial Data Engineer (f/m/x) to join Sektion 4 , LiveEO’s government solutions team. LiveEO leverages satellite imagery and AI to provide actionable insights that drive decision-making. Within Sektion 4 team, we develop geospatial AI solutions for governmental and defence customers, including object and change detection in high-resolution satellite imagery, as well as the fusion of optical and Synthetic Aperture Radar (SAR) data.\n You will build the pipelines and catalogues that transform terabytes of optical, SAR and elevation data into machine learning-ready datasets and customer deliverables, while helping to select and order the imagery required for our projects.\n In this role you will work closely with Sektion 4’s machine learning engineers, who train models using the datasets you prepare, and collaborate with LiveEO’s Infrastructure team on the platforms that support your pipelines. For labelling, you will work with machine learning engineers across several projects to define what needs to be labelled and the required quality standards.\n You will have the ability to make a large personal impact on the development of Sektion 4 and make a significant contribution to LiveEO's foundational geospatial AI solutions. You don't need to be an expert in every area above. If you're curious, learn quickly and are excited by hard technical problems, we'd love to hear from you.\n Tech stack & tools you will work with:\n Python: Rasterio, NumPy, GDAL, GeoPandas\n Orchestration: Prefect, Anyscale/Ray\n Databases: PostgreSQL, PostGIS\n Infrastructure: Docker, AWS\n GIS: QGIS, GDAL\n Your challenge Design, implement and maintain pipelines for large volumes of geospatial raster and elevation data (optical, SAR, DSM/DTM, LiDAR). Select scenes from imagery archives and support the tasking and ordering of new imagery. Build and maintain imagery catalogues in PostgreSQL/PostGIS,…",
-    "tags": [
-      "Experienced",
-      "Permanent",
-      "Full time"
-    ],
-    "jobType": "Experienced",
-    "postedAt": "2026-12-31T21:32:38.000Z",
-    "scrapedAt": "2027-01-01T14:27:22.088Z"
-  },
-  {
-    "id": "arbeitnow:data-engineer-everyone-is-welcome-berlin-sgs-311340",
-    "externalId": "data-engineer-everyone-is-welcome-berlin-sgs-311340",
-    "source": "arbeitnow",
-    "title": "Data Engineer (everyone is welcome)",
-    "company": "Sirius Facilities GmbH",
-    "location": "Berlin SGS",
-    "remote": false,
-    "url": "https://www.arbeitnow.com/jobs/companies/sirius-facilities-gmbh/data-engineer-everyone-is-welcome-berlin-sgs-311340",
-    "description": "Deine Aufgaben Verantwortung für die produktive Datenversorgung von Business Analytics und weiteren Fachbereichen Sicherstellung eines stabilen Betriebs der Datenpipelines aus SAP und Salesforce, sowohl während der Übergabe von MIS an Business Analytics als auch danach im laufenden Betrieb Integration von Daten aus SAP und Salesforce, einschließlich inkrementeller Ladeprozesse und Prüfung der Datenqualität Überwachung der produktiven Datenpipelines, Analyse von Störungen und Sicherstellung des Wiederanlaufs Abstimmung der technischen Übergabe mit MIS sowie Dokumentation von Betriebsabläufen, Abhängigkeiten und Zuständigkeiten\n Dein Profil Fundierte Erfahrung mit SQL und Python, insbesondere in der Entwicklung robuster ETL/ELT-Transformationen mit Datenvalidierung, Logging und Fehlerbehandlung Erfahrung mit Azure bzw. Microsoft Fabric oder einer vergleichbaren Datenplattform, von der Orchestrierung über die Speicherung bis zum Berechtigungsmanagement Praxis in der Anbindung von SAP und Salesforce, einschließlich Kenntnis der jeweiligen Datenmodelle sowie Erfahrung mit REST, OData, Pagination und inkrementellen Ladevorgängen Sicherer Umgang mit Datenmodellierung (Star Schema, Historisierung), Data Contracts, Datenkatalogen und Lineage Erfahrung mit modernen Engineering-Praktiken wie Git, CI/CD, Unit- und Integrationstests, Monitoring und Incident Response sowie Kostenoptimierung Gutes Verständnis von Datensicherheit und Datenschutz: Least Privilege, Secrets Management und DSGVO-konforme Verarbeitung personenbezogener Daten\n Was wir Dir bieten Ein attraktives Gehalt sowie flexible Arbeitszeiten und teilweise Homeoffice Überdurchschnittlicher Zuschuss zur betrieblichen Altersversorgung  Betriebliche Krankenzusatzversicherung Mitarbeiterrabatte Du-Kultur auf allen Ebenen Hoher Gestaltungsspielraum, ein wertschätzendes Arbeitsklima und eine offene Unternehmenskultur Attraktive Entwicklungsmöglichkeit in einem modernen, zukunftsorientierten Unternehmen Interne Weiterbildu…",
-    "tags": [
-      "Experienced",
-      "Permanent",
-      "Full time"
-    ],
-    "jobType": "Experienced",
-    "postedAt": "2026-12-31T21:32:36.000Z",
-    "scrapedAt": "2027-01-01T14:27:22.088Z"
-  },
-  {
     "id": "arbeitnow:junior-data-engineer-drachten-331131",
     "externalId": "junior-data-engineer-drachten-331131",
     "source": "arbeitnow",
@@ -133,7 +16,7 @@
     ],
     "jobType": "Entry",
     "postedAt": "2026-12-31T06:31:51.000Z",
-    "scrapedAt": "2027-01-01T14:27:22.088Z"
+    "scrapedAt": "2027-01-01T21:34:17.518Z"
   },
   {
     "id": "greenhouse:robinhood-8464636",
@@ -149,7 +32,7 @@
       "Corporate Strategy"
     ],
     "postedAt": "2026-12-21T19:19:06.000Z",
-    "scrapedAt": "2027-01-01T14:27:22.783Z"
+    "scrapedAt": "2027-01-01T21:34:18.828Z"
   },
   {
     "id": "greenhouse:affirm-8228477003",
@@ -165,7 +48,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:05.000Z",
-    "scrapedAt": "2027-01-01T14:27:22.783Z"
+    "scrapedAt": "2027-01-01T21:34:18.828Z"
   },
   {
     "id": "greenhouse:affirm-8228475003",
@@ -181,7 +64,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:04.000Z",
-    "scrapedAt": "2027-01-01T14:27:22.783Z"
+    "scrapedAt": "2027-01-01T21:34:18.828Z"
   },
   {
     "id": "greenhouse:lyft-8979257002",
@@ -197,7 +80,7 @@
       "SCC Tech"
     ],
     "postedAt": "2026-12-11T00:13:07.000Z",
-    "scrapedAt": "2027-01-01T14:27:22.783Z"
+    "scrapedAt": "2027-01-01T21:34:18.828Z"
   },
   {
     "id": "greenhouse:reddit-8444915",
@@ -213,7 +96,7 @@
       "People & Culture"
     ],
     "postedAt": "2026-12-08T20:11:28.000Z",
-    "scrapedAt": "2027-01-01T14:27:22.783Z"
+    "scrapedAt": "2027-01-01T21:34:18.828Z"
   },
   {
     "id": "greenhouse:lyft-8971624002",
@@ -229,7 +112,7 @@
       "Corporate Engineering & IT"
     ],
     "postedAt": "2026-12-04T15:26:20.000Z",
-    "scrapedAt": "2027-01-01T14:27:22.783Z"
+    "scrapedAt": "2027-01-01T21:34:18.828Z"
   },
   {
     "id": "greenhouse:twilio-8393933",
@@ -245,7 +128,7 @@
       "Engineering"
     ],
     "postedAt": "2026-11-26T07:20:26.000Z",
-    "scrapedAt": "2027-01-01T14:27:22.783Z"
+    "scrapedAt": "2027-01-01T21:34:18.828Z"
   },
   {
     "id": "greenhouse:discord-8942144002",
@@ -261,7 +144,7 @@
       "Data Science & Engineering"
     ],
     "postedAt": "2026-11-26T01:13:44.000Z",
-    "scrapedAt": "2027-01-01T14:27:22.783Z"
+    "scrapedAt": "2027-01-01T21:34:18.828Z"
   },
   {
     "id": "greenhouse:cloudflare-8395358",
@@ -277,7 +160,7 @@
       "Security"
     ],
     "postedAt": "2026-11-17T21:48:13.000Z",
-    "scrapedAt": "2027-01-01T14:27:22.783Z"
+    "scrapedAt": "2027-01-01T21:34:18.828Z"
   },
   {
     "id": "greenhouse:block-5485151008",
@@ -293,7 +176,7 @@
       "20254 GTM Strat and Ops"
     ],
     "postedAt": "2026-11-17T15:46:55.000Z",
-    "scrapedAt": "2027-01-01T14:27:22.783Z"
+    "scrapedAt": "2027-01-01T21:34:18.828Z"
   },
   {
     "id": "greenhouse:block-5473605008",
@@ -309,7 +192,7 @@
       "30403 Foundational - Guidance - Corporate Finance & Strategy"
     ],
     "postedAt": "2026-11-12T21:53:17.000Z",
-    "scrapedAt": "2027-01-01T14:27:22.783Z"
+    "scrapedAt": "2027-01-01T21:34:18.828Z"
   },
   {
     "id": "ashby:notion-73a71747-28d3-4dda-a718-77336056e687",
@@ -327,7 +210,7 @@
     ],
     "jobType": "FullTime",
     "postedAt": "2026-10-28T18:42:47.956Z",
-    "scrapedAt": "2027-01-01T14:28:01.087Z"
+    "scrapedAt": "2027-01-01T21:35:45.439Z"
   },
   {
     "id": "greenhouse:anthropic-5462966008",
@@ -343,23 +226,7 @@
       "Security"
     ],
     "postedAt": "2026-10-26T22:47:43.000Z",
-    "scrapedAt": "2027-01-01T14:27:22.783Z"
-  },
-  {
-    "id": "greenhouse:block-5442647008",
-    "externalId": "block:5442647008",
-    "source": "greenhouse",
-    "title": "Senior Data Engineer, Product",
-    "company": "Block",
-    "location": "Bay Area, CA, United States of America",
-    "remote": false,
-    "url": "http://block.xyz/careers/jobs/5442647008?gh_jid=5442647008",
-    "description": "It all started with an idea at Block in 2013. Initially built to take the pain out of peer-to-peer payments, Cash App has gone from a simple product with a single purpose to a dynamic ecosystem, developing unique financial products, including Afterpay/Clearpay, to provide a better way to send, spend, invest, borrow and save to our 50+ million monthly active customers. We want to redefine the world’s relationship with money to make it more relatable, instantly available, and universally accessible.\nToday, Cash App has thousands of employees working globally across office and remote locations, with a culture geared toward innovation, collaboration and impact. We’ve been a distributed team since day one, and many of our roles can be done remotely from the countries where Cash App operates. No matter the location, we tailor our experience to ensure our employees are creative, productive, and happy.\n The Role\n As a Data Engineer, you will handle everything from data architecture and modeling to data pipeline tooling and dashboarding. You will enable a range of other engineering and business teams to make impactful business decisions by laying the foundation of our large and unique datasets that span across multiple products. This role will support the product data engineering team.\n The Product Data Engineering Team at Block builds and maintains the curated data foundation that powers all of Block's product lines — Cash App, Square, Afterpay, and Tidal. We transform raw event streams, transactional systems, and operational data into governed, tested, and reliable analytical assets across domains including banking, lending, commerce, investing, checkout, and AI assistants. We partner with Product, Engineering, Data Science, Machine Learning, and Applied AI teams to deliver the metrics, experimentation frameworks, and ML-ready datasets that enable Block's products to grow, improve, and serve customers at scale.\n You Will\n Lead the creation and optimization of data models…",
-    "tags": [
-      "10418 Engineering - Data & Data Science"
-    ],
-    "postedAt": "2026-10-08T21:28:47.000Z",
-    "scrapedAt": "2027-01-01T14:27:22.783Z"
+    "scrapedAt": "2027-01-01T21:34:18.828Z"
   },
   {
     "id": "greenhouse:block-5434325008",
@@ -375,7 +242,7 @@
       "10410 Engineering - Developer Experience"
     ],
     "postedAt": "2026-09-24T17:40:25.000Z",
-    "scrapedAt": "2027-01-01T14:27:22.783Z"
+    "scrapedAt": "2027-01-01T21:34:18.828Z"
   },
   {
     "id": "greenhouse:pinterest-8209014",
@@ -391,7 +258,7 @@
       "Oversight Engineering"
     ],
     "postedAt": "2026-09-23T18:04:05.000Z",
-    "scrapedAt": "2027-01-01T14:27:22.783Z"
+    "scrapedAt": "2027-01-01T21:34:18.828Z"
   },
   {
     "id": "greenhouse:block-5424561008",
@@ -407,7 +274,7 @@
       "10410 Engineering - Developer Experience"
     ],
     "postedAt": "2026-09-17T16:08:50.000Z",
-    "scrapedAt": "2027-01-01T14:27:22.783Z"
+    "scrapedAt": "2027-01-01T21:34:18.828Z"
   },
   {
     "id": "greenhouse:coinbase-8180833",
@@ -423,7 +290,7 @@
       "Engineering - Data"
     ],
     "postedAt": "2026-09-04T21:31:02.000Z",
-    "scrapedAt": "2027-01-01T14:27:22.783Z"
+    "scrapedAt": "2027-01-01T21:34:18.828Z"
   },
   {
     "id": "greenhouse:coinbase-8144836",
@@ -439,7 +306,7 @@
       "Engineering"
     ],
     "postedAt": "2026-08-20T21:05:21.000Z",
-    "scrapedAt": "2027-01-01T14:27:22.783Z"
+    "scrapedAt": "2027-01-01T21:34:18.828Z"
   },
   {
     "id": "greenhouse:discord-8691572002",
@@ -455,7 +322,7 @@
       "Data Science & Engineering"
     ],
     "postedAt": "2026-08-10T17:56:48.000Z",
-    "scrapedAt": "2027-01-01T14:27:22.783Z"
+    "scrapedAt": "2027-01-01T21:34:18.828Z"
   },
   {
     "id": "greenhouse:stripe-8112043",
@@ -471,7 +338,7 @@
       "8122 Data Foundations"
     ],
     "postedAt": "2026-08-06T14:27:44.000Z",
-    "scrapedAt": "2027-01-01T14:27:22.783Z"
+    "scrapedAt": "2027-01-01T21:34:18.828Z"
   },
   {
     "id": "greenhouse:lyft-8662205002",
@@ -487,7 +354,7 @@
       "SCC Tech"
     ],
     "postedAt": "2026-08-06T00:02:08.000Z",
-    "scrapedAt": "2027-01-01T14:27:22.783Z"
+    "scrapedAt": "2027-01-01T21:34:18.828Z"
   },
   {
     "id": "greenhouse:coinbase-8082199",
@@ -503,7 +370,7 @@
       "Engineering - Backend"
     ],
     "postedAt": "2026-07-24T19:33:43.000Z",
-    "scrapedAt": "2027-01-01T14:27:22.783Z"
+    "scrapedAt": "2027-01-01T21:34:18.828Z"
   },
   {
     "id": "greenhouse:cloudflare-8055118",
@@ -519,7 +386,7 @@
       "Business Intelligence"
     ],
     "postedAt": "2026-07-14T14:54:05.000Z",
-    "scrapedAt": "2027-01-01T14:27:22.783Z"
+    "scrapedAt": "2027-01-01T21:34:18.828Z"
   },
   {
     "id": "greenhouse:scaleai-4713597005",
@@ -535,7 +402,7 @@
       "Data, Technology & Systems"
     ],
     "postedAt": "2026-07-11T02:29:10.000Z",
-    "scrapedAt": "2027-01-01T14:27:22.783Z"
+    "scrapedAt": "2027-01-01T21:34:18.828Z"
   },
   {
     "id": "greenhouse:airbnb-7998356",
@@ -551,7 +418,7 @@
       "Engineering"
     ],
     "postedAt": "2026-06-10T23:39:45.000Z",
-    "scrapedAt": "2027-01-01T14:27:22.783Z"
+    "scrapedAt": "2027-01-01T21:34:18.828Z"
   },
   {
     "id": "greenhouse:robinhood-5616144",
@@ -567,7 +434,7 @@
       "ENG Data Science"
     ],
     "postedAt": "2024-01-23T00:26:13.000Z",
-    "scrapedAt": "2027-01-01T14:27:22.783Z"
+    "scrapedAt": "2027-01-01T21:34:18.828Z"
   },
   {
     "id": "workday:salesforce-JR336657",
@@ -581,7 +448,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2027-01-01T14:27:30.082Z"
+    "scrapedAt": "2027-01-01T21:34:26.111Z"
   },
   {
     "id": "workday:salesforce-JR363793",
@@ -595,7 +462,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2027-01-01T14:27:30.082Z"
+    "scrapedAt": "2027-01-01T21:34:26.111Z"
   },
   {
     "id": "workday:salesforce-JR370149",
@@ -609,7 +476,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2027-01-01T14:27:30.082Z"
+    "scrapedAt": "2027-01-01T21:34:26.111Z"
   },
   {
     "id": "workday:salesforce-JR368706",
@@ -623,7 +490,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2027-01-01T14:27:30.082Z"
+    "scrapedAt": "2027-01-01T21:34:26.111Z"
   },
   {
     "id": "workday:salesforce-JR368702",
@@ -637,7 +504,21 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2027-01-01T14:27:30.082Z"
+    "scrapedAt": "2027-01-01T21:34:26.111Z"
+  },
+  {
+    "id": "workday:nvidia-JR2030586",
+    "externalId": "nvidia:JR2030586",
+    "source": "workday",
+    "title": "Senior Data Platform Engineer",
+    "company": "NVIDIA",
+    "location": "India, Pune",
+    "remote": false,
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/Senior-Data-Platform-Engineer_JR2030586",
+    "description": "",
+    "tags": [],
+    "postedAt": null,
+    "scrapedAt": "2027-01-01T21:34:58.953Z"
   },
   {
     "id": "workday:salesforce-JR359930",
@@ -651,6 +532,48 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2027-01-01T14:27:46.961Z"
+    "scrapedAt": "2027-01-01T21:34:58.953Z"
+  },
+  {
+    "id": "workday:adobe-R173685",
+    "externalId": "adobe:R173685",
+    "source": "workday",
+    "title": "Data Engineer 3 -  PySpark, Databricks (Data & AI Governance)",
+    "company": "Adobe",
+    "location": "Noida",
+    "remote": false,
+    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Data-Engineer-3----PySpark--Databricks--Data---AI-Governance-_R173685",
+    "description": "",
+    "tags": [],
+    "postedAt": null,
+    "scrapedAt": "2027-01-01T21:34:58.953Z"
+  },
+  {
+    "id": "workday:adobe-R171875",
+    "externalId": "adobe:R171875",
+    "source": "workday",
+    "title": "Staff Security Data Engineer",
+    "company": "Adobe",
+    "location": "2 Locations",
+    "remote": false,
+    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Staff-Security-Data-Engineer_R171875-1",
+    "description": "",
+    "tags": [],
+    "postedAt": null,
+    "scrapedAt": "2027-01-01T21:35:06.828Z"
+  },
+  {
+    "id": "workday:adobe-R170588",
+    "externalId": "adobe:R170588",
+    "source": "workday",
+    "title": "Senior Scientist - Data Pipeline Engineer",
+    "company": "Adobe",
+    "location": "3 Locations",
+    "remote": false,
+    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Principal-Scientist---Data-Pipeline-Engineer_R170588",
+    "description": "",
+    "tags": [],
+    "postedAt": null,
+    "scrapedAt": "2027-01-01T21:35:06.828Z"
   }
 ]
