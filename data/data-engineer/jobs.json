@@ -1,78 +1,5 @@
 [
   {
-    "id": "jobicy:174440",
-    "externalId": "174440",
-    "source": "jobicy",
-    "title": "AWS Data Engineer (Senior) (Freelancer)",
-    "company": "Mactores",
-    "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/cea77a13-221.jpeg",
-    "location": "APAC",
-    "remote": true,
-    "url": "https://jobicy.com/jobs/174440-aws-data-engineer-senior-freelancer",
-    "description": "Mactores is the agent-native AWS modernization firm. Most modernization work doesn't ship, it stalls in pilots, slips a year, or lands at three times the budget. We exist to ship it: production systems running, legacy retired, outcomes measured. Our delivery is built on Aedeon, the agent platform built by Mactores' founders' sister company, which absorbs the repetitive 60–70% of engagement work, discovery, dependency mapping, validation, test generation, that traditional consulting bills human hours against. Forward-deployed engineers own the rest: architecture, judgment, and cutover, on dates we commit to in the contract.\n This is a senior freelance role in our Data Platform Modernization pillar: consolidating and migrating customer data infrastructure on AWS in weeks, not quarters. Customers come to us after a data program has stalled — pipelines nobody trusts, warehouses nobody runs new workloads on, a modernization that produced diagrams instead of production systems.\n Aedeon handles automated source discovery, schema mapping, lineage extraction, and parallel-run validation. You take the work that needs a senior engineer's judgment: pipeline builds on EMR and Glue, data models for Redshift, Snowflake, Athena, and Presto, Airflow orchestration, and the troubleshooting that gets a system stable enough to cut over. Freelance here means real delivery work on real engagements — not staff augmentation into someone else's backlog.\n What you will do?\n Build and maintain data pipelines on Amazon EMR or Amazon Glue that run in production.\n Design data models and end-user querying on Amazon Redshift or Snowflake, Amazon Athena, and Presto.\n Build and maintain pipeline orchestration with Airflow.\n Work with other teams to understand data needs and design the solutions that meet them.\n Troubleshoot and optimize pipelines and data models until they hold up under real load.\n Write and maintain PySpark and SQL scripts to extract, transform, and load data.\n Document and communi…",
-    "tags": [
-      "Data Science & Analytics",
-      "Senior"
-    ],
-    "jobType": "Contract",
-    "postedAt": "2027-01-01T22:41:23.000Z",
-    "scrapedAt": "2027-01-02T04:43:07.704Z"
-  },
-  {
-    "id": "jobicy:174437",
-    "externalId": "174437",
-    "source": "jobicy",
-    "title": "AWS Data Engineer (Senior)",
-    "company": "Mactores",
-    "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/cea77a13-221.jpeg",
-    "location": "USA",
-    "remote": true,
-    "url": "https://jobicy.com/jobs/174437-aws-data-engineer-senior-2",
-    "description": "Mactores is the agent-native AWS modernization firm. Most modernization work doesn't ship, it stalls in pilots, slips a year, or lands at three times the budget. We exist to ship it: production systems running, legacy retired, outcomes measured. Our delivery is built on Aedeon, the agent platform built by Mactores' founders' sister company, which absorbs the repetitive 60–70% of engagement work, discovery, dependency mapping, validation, test generation, that traditional consulting bills human hours against. Forward-deployed engineers own the rest: architecture, judgment, and cutover, on dates we commit to in the contract.\n This is a senior role in our Data Platform Modernization pillar: consolidating and migrating customer data infrastructure on AWS in weeks, not quarters, at meaningfully lower engagement cost than traditional data consulting. Customers come to us after a data program has stalled pipelines nobody trusts, warehouses nobody runs new workloads on, a modernization that produced diagrams instead of production systems.\n Aedeon handles automated source discovery, schema mapping, lineage extraction, and parallel-run validation. You own what agents can't: target architecture, data model decisions, pipeline design under real constraints, and the calls that make a cutover safe. You'll build with PySpark and SQL on EMR and Glue, model for Redshift, Snowflake, Athena, and Presto, orchestrate with Airflow and your work will reach production, not a slide deck.\n What you will do?\n Build and maintain data pipelines on Amazon EMR or Amazon Glue that run in production.\n Design data models and end-user querying on Amazon Redshift or Snowflake, Amazon Athena, and Presto.\n Build and maintain pipeline orchestration with Airflow.\n Work with customer and internal teams to understand data needs and design the solutions that meet them.\n Troubleshoot and optimize pipelines and data models until they hold up under real load.\n Write and maintain PySpark and SQL scripts to extr…",
-    "tags": [
-      "Data Science & Analytics",
-      "Senior"
-    ],
-    "jobType": "Full-Time",
-    "postedAt": "2027-01-01T22:41:19.000Z",
-    "scrapedAt": "2027-01-02T04:43:07.704Z"
-  },
-  {
-    "id": "jobicy:174431",
-    "externalId": "174431",
-    "source": "jobicy",
-    "title": "AWS Data Engineer (Associate)",
-    "company": "Mactores",
-    "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/cea77a13-221.jpeg",
-    "location": "USA",
-    "remote": true,
-    "url": "https://jobicy.com/jobs/174431-aws-data-engineer-associate-2",
-    "description": "Mactores is the agent-native AWS modernization firm. Most modernization work doesn't ship, it stalls in pilots, slips a year, or lands at three times the budget. We exist to ship it: production systems running, legacy retired, outcomes measured. Our delivery is built on Aedeon, the agent platform built by Mactores' founders' sister company, which absorbs the repetitive 60–70% of engagement work, discovery, dependency mapping, validation, test generation, that traditional consulting bills human hours against. Forward-deployed engineers own the rest: architecture, judgment, and cutover, on dates we commit to in the contract.\n This role sits in our Data Platform Modernization pillar: consolidating and migrating customer data infrastructure on AWS in weeks, not quarters. Customers come to us with pipelines nobody trusts, metrics nobody agrees on, and warehouses that stall every new business question. You'll build the data products that fix that — working with business leads, analysts, and data scientists to understand the domain, then shipping pipelines and models that hold up in production.\n Because Aedeon handles the repetitive layer source discovery, schema mapping, validation harnesses — you won't spend your early career grinding through spreadsheet audits. You'll spend it writing code that reaches production and learning judgment from engineers who own cutovers. Data quality isn't a checkbox here; it's the product.\n What you will do?\n Write efficient PySpark and Amazon Glue code that ships to production.\n Write SQL in Amazon Athena and Amazon Redshift.\n Pick up new technologies and techniques and put them to work on real business problems.\n Work across engineering and business teams to build data products and services people actually use.\n Deliver projects with the team and land customer updates on time.\n What are we looking for?\n 1 to 3 years of experience in Apache Spark, PySpark, and Amazon Glue.\n 2+ years of experience writing ETL jobs using PySpark and SparkS…",
-    "tags": [
-      "Data Science & Analytics",
-      "Senior"
-    ],
-    "jobType": "Full-Time",
-    "postedAt": "2027-01-01T22:40:45.000Z",
-    "scrapedAt": "2027-01-02T04:43:07.704Z"
-  },
-  {
-    "id": "arbeitnow:data-platform-engineer-edinburgh-284055",
-    "externalId": "data-platform-engineer-edinburgh-284055",
-    "source": "arbeitnow",
-    "title": "Data Platform Engineer",
-    "company": "Fanduel",
-    "location": "Edinburgh",
-    "remote": false,
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/fanduel/data-platform-engineer-edinburgh-284055",
-    "description": "<p>FanDuel Group is a world-class team of brands and products that deliver sports betting, gaming and entertainment to millions of US sports fans every day. That’s no easy task and wouldn't be possible without a fantastic team who have helped us pioneer new products and innovative features that make us a leader in the industry. <br><br>The company is based in New York with US offices in Los Angeles, Atlanta, and Jersey City, as well as global offices in Canada and Scotland. The company’s affiliates have offices worldwide, including in Ireland, Portugal, Romania, and Australia.<br><br>FanDuel Group is a subsidiary of Flutter Entertainment, the world's largest sports betting and gaming operator with a portfolio of globally recognized brands and traded on the New York Stock Exchange (NYSE: FLUT).<br><br>THE POSITION<br><br>Our roster has an opening with your name on it<br><br>We are seeking a&nbsp;Data Engineer&nbsp;to help lead the technical design and implementation of our most critical data infrastructure and products. You’ll be responsible for designing scalable systems, setting data architecture standards, and solving complex technical challenges that power analytics, data science, and business function use cases across the company.<br><br>You will work closely with engineers, product managers, and business stakeholders to architect data solutions that are performant, reliable, and built with a long-term, customer-centric mindset.<br><br>If you’re excited by this challenge and want to work within a dynamic company, then we’d love to hear from you.<br><br>THE GAME PLAN<br>Everyone on our team has a part to play<br><br>Implement High-Impact Data Systems</p>\n<ul>\n<li>Implement and help design scalable, maintainable, and secure real-time and streaming data infrastructure and architectures that support enterprise-wide data needs</li>\n<li>Define standards for real-time system design and real-time tooling using modern tools and cloud-native technologies, and driving tec…",
-    "tags": [
-      "Data Engineering"
-    ],
-    "postedAt": "2027-01-01T21:55:16.000Z",
-    "scrapedAt": "2027-01-02T04:43:07.424Z"
-  },
-  {
     "id": "greenhouse:robinhood-8464636",
     "externalId": "robinhood:8464636",
     "source": "greenhouse",
@@ -86,7 +13,7 @@
       "Corporate Strategy"
     ],
     "postedAt": "2026-12-21T19:19:06.000Z",
-    "scrapedAt": "2027-01-02T04:43:08.209Z"
+    "scrapedAt": "2027-01-02T12:57:47.531Z"
   },
   {
     "id": "greenhouse:affirm-8228477003",
@@ -102,7 +29,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:05.000Z",
-    "scrapedAt": "2027-01-02T04:43:08.209Z"
+    "scrapedAt": "2027-01-02T12:57:47.531Z"
   },
   {
     "id": "greenhouse:affirm-8228475003",
@@ -118,7 +45,7 @@
       "Infrastructure Platform Eng"
     ],
     "postedAt": "2026-12-16T10:38:04.000Z",
-    "scrapedAt": "2027-01-02T04:43:08.209Z"
+    "scrapedAt": "2027-01-02T12:57:47.531Z"
   },
   {
     "id": "greenhouse:lyft-8979257002",
@@ -134,7 +61,7 @@
       "SCC Tech"
     ],
     "postedAt": "2026-12-11T00:13:07.000Z",
-    "scrapedAt": "2027-01-02T04:43:08.209Z"
+    "scrapedAt": "2027-01-02T12:57:47.531Z"
   },
   {
     "id": "greenhouse:reddit-8444915",
@@ -150,7 +77,7 @@
       "People & Culture"
     ],
     "postedAt": "2026-12-08T20:11:28.000Z",
-    "scrapedAt": "2027-01-02T04:43:08.209Z"
+    "scrapedAt": "2027-01-02T12:57:47.531Z"
   },
   {
     "id": "greenhouse:lyft-8971624002",
@@ -166,7 +93,7 @@
       "Corporate Engineering & IT"
     ],
     "postedAt": "2026-12-04T15:26:20.000Z",
-    "scrapedAt": "2027-01-02T04:43:08.209Z"
+    "scrapedAt": "2027-01-02T12:57:47.531Z"
   },
   {
     "id": "greenhouse:twilio-8393933",
@@ -182,7 +109,7 @@
       "Engineering"
     ],
     "postedAt": "2026-11-26T07:20:26.000Z",
-    "scrapedAt": "2027-01-02T04:43:08.209Z"
+    "scrapedAt": "2027-01-02T12:57:47.531Z"
   },
   {
     "id": "greenhouse:discord-8942144002",
@@ -198,7 +125,7 @@
       "Data Science & Engineering"
     ],
     "postedAt": "2026-11-26T01:13:44.000Z",
-    "scrapedAt": "2027-01-02T04:43:08.209Z"
+    "scrapedAt": "2027-01-02T12:57:47.531Z"
   },
   {
     "id": "greenhouse:cloudflare-8395358",
@@ -214,7 +141,7 @@
       "Security"
     ],
     "postedAt": "2026-11-17T21:48:13.000Z",
-    "scrapedAt": "2027-01-02T04:43:08.209Z"
+    "scrapedAt": "2027-01-02T12:57:47.531Z"
   },
   {
     "id": "greenhouse:block-5485151008",
@@ -230,7 +157,7 @@
       "20254 GTM Strat and Ops"
     ],
     "postedAt": "2026-11-17T15:46:55.000Z",
-    "scrapedAt": "2027-01-02T04:43:08.209Z"
+    "scrapedAt": "2027-01-02T12:57:47.531Z"
   },
   {
     "id": "greenhouse:block-5473605008",
@@ -246,7 +173,7 @@
       "30403 Foundational - Guidance - Corporate Finance & Strategy"
     ],
     "postedAt": "2026-11-12T21:53:17.000Z",
-    "scrapedAt": "2027-01-02T04:43:08.209Z"
+    "scrapedAt": "2027-01-02T12:57:47.531Z"
   },
   {
     "id": "ashby:notion-73a71747-28d3-4dda-a718-77336056e687",
@@ -264,7 +191,7 @@
     ],
     "jobType": "FullTime",
     "postedAt": "2026-10-28T18:42:47.956Z",
-    "scrapedAt": "2027-01-02T04:43:45.211Z"
+    "scrapedAt": "2027-01-02T12:58:19.884Z"
   },
   {
     "id": "greenhouse:anthropic-5462966008",
@@ -280,7 +207,7 @@
       "Security"
     ],
     "postedAt": "2026-10-26T22:47:43.000Z",
-    "scrapedAt": "2027-01-02T04:43:08.209Z"
+    "scrapedAt": "2027-01-02T12:57:47.531Z"
   },
   {
     "id": "greenhouse:block-5434325008",
@@ -296,7 +223,7 @@
       "10410 Engineering - Developer Experience"
     ],
     "postedAt": "2026-09-24T17:40:25.000Z",
-    "scrapedAt": "2027-01-02T04:43:08.209Z"
+    "scrapedAt": "2027-01-02T12:57:47.531Z"
   },
   {
     "id": "greenhouse:pinterest-8209014",
@@ -312,7 +239,7 @@
       "Oversight Engineering"
     ],
     "postedAt": "2026-09-23T18:04:05.000Z",
-    "scrapedAt": "2027-01-02T04:43:08.209Z"
+    "scrapedAt": "2027-01-02T12:57:47.531Z"
   },
   {
     "id": "greenhouse:block-5424561008",
@@ -328,7 +255,7 @@
       "10410 Engineering - Developer Experience"
     ],
     "postedAt": "2026-09-17T16:08:50.000Z",
-    "scrapedAt": "2027-01-02T04:43:08.209Z"
+    "scrapedAt": "2027-01-02T12:57:47.531Z"
   },
   {
     "id": "greenhouse:coinbase-8180833",
@@ -344,7 +271,7 @@
       "Engineering - Data"
     ],
     "postedAt": "2026-09-04T21:31:02.000Z",
-    "scrapedAt": "2027-01-02T04:43:08.209Z"
+    "scrapedAt": "2027-01-02T12:57:47.531Z"
   },
   {
     "id": "greenhouse:coinbase-8144836",
@@ -360,7 +287,7 @@
       "Engineering"
     ],
     "postedAt": "2026-08-20T21:05:21.000Z",
-    "scrapedAt": "2027-01-02T04:43:08.209Z"
+    "scrapedAt": "2027-01-02T12:57:47.531Z"
   },
   {
     "id": "greenhouse:discord-8691572002",
@@ -376,7 +303,7 @@
       "Data Science & Engineering"
     ],
     "postedAt": "2026-08-10T17:56:48.000Z",
-    "scrapedAt": "2027-01-02T04:43:08.209Z"
+    "scrapedAt": "2027-01-02T12:57:47.531Z"
   },
   {
     "id": "greenhouse:stripe-8112043",
@@ -392,7 +319,7 @@
       "8122 Data Foundations"
     ],
     "postedAt": "2026-08-06T14:27:44.000Z",
-    "scrapedAt": "2027-01-02T04:43:08.209Z"
+    "scrapedAt": "2027-01-02T12:57:47.531Z"
   },
   {
     "id": "greenhouse:lyft-8662205002",
@@ -408,7 +335,7 @@
       "SCC Tech"
     ],
     "postedAt": "2026-08-06T00:02:08.000Z",
-    "scrapedAt": "2027-01-02T04:43:08.209Z"
+    "scrapedAt": "2027-01-02T12:57:47.531Z"
   },
   {
     "id": "greenhouse:coinbase-8082199",
@@ -424,7 +351,7 @@
       "Engineering - Backend"
     ],
     "postedAt": "2026-07-24T19:33:43.000Z",
-    "scrapedAt": "2027-01-02T04:43:08.209Z"
+    "scrapedAt": "2027-01-02T12:57:47.531Z"
   },
   {
     "id": "greenhouse:cloudflare-8055118",
@@ -440,7 +367,7 @@
       "Business Intelligence"
     ],
     "postedAt": "2026-07-14T14:54:05.000Z",
-    "scrapedAt": "2027-01-02T04:43:08.209Z"
+    "scrapedAt": "2027-01-02T12:57:47.531Z"
   },
   {
     "id": "greenhouse:scaleai-4713597005",
@@ -456,7 +383,7 @@
       "Data, Technology & Systems"
     ],
     "postedAt": "2026-07-11T02:29:10.000Z",
-    "scrapedAt": "2027-01-02T04:43:08.209Z"
+    "scrapedAt": "2027-01-02T12:57:47.531Z"
   },
   {
     "id": "greenhouse:airbnb-7998356",
@@ -472,7 +399,7 @@
       "Engineering"
     ],
     "postedAt": "2026-06-10T23:39:45.000Z",
-    "scrapedAt": "2027-01-02T04:43:08.209Z"
+    "scrapedAt": "2027-01-02T12:57:47.531Z"
   },
   {
     "id": "greenhouse:robinhood-5616144",
@@ -488,7 +415,7 @@
       "ENG Data Science"
     ],
     "postedAt": "2024-01-23T00:26:13.000Z",
-    "scrapedAt": "2027-01-02T04:43:08.209Z"
+    "scrapedAt": "2027-01-02T12:57:47.531Z"
   },
   {
     "id": "workday:salesforce-JR336657",
@@ -502,7 +429,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2027-01-02T04:43:15.112Z"
+    "scrapedAt": "2027-01-02T12:57:54.622Z"
   },
   {
     "id": "workday:salesforce-JR363793",
@@ -516,7 +443,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2027-01-02T04:43:15.112Z"
+    "scrapedAt": "2027-01-02T12:57:54.622Z"
   },
   {
     "id": "workday:salesforce-JR370149",
@@ -530,7 +457,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2027-01-02T04:43:15.112Z"
+    "scrapedAt": "2027-01-02T12:57:54.622Z"
   },
   {
     "id": "workday:salesforce-JR368706",
@@ -544,7 +471,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2027-01-02T04:43:15.112Z"
+    "scrapedAt": "2027-01-02T12:57:54.622Z"
   },
   {
     "id": "workday:salesforce-JR368702",
@@ -558,7 +485,7 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2027-01-02T04:43:15.112Z"
+    "scrapedAt": "2027-01-02T12:57:54.622Z"
   },
   {
     "id": "workday:salesforce-JR359930",
@@ -572,6 +499,6 @@
     "description": "",
     "tags": [],
     "postedAt": null,
-    "scrapedAt": "2027-01-02T04:43:31.794Z"
+    "scrapedAt": "2027-01-02T12:58:08.439Z"
   }
 ]
